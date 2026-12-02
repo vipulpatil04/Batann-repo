@@ -1,0 +1,13 @@
+BatANN (authors' code, github.com/namanhboi/rdma_anns) - smoke test, 2 servers + 1 client on ONE 2-core VM
+Data: 100K synthetic 128-d uint8 vectors, 1000 queries, beam width 8. Absolute QPS/latency meaningless on 2 cores;
+compare the two systems only relative to each other.
+
+BatANN (STATE_SEND)
+     L   I/O Width         QPS  AvgLat(us)     P99 Lat   Mean Hops  Mean inter    Mean IOs   Mean cmps   Recall@10
+    40           8     3263.60   143497.85   266915.00        6.97        0.50       49.15     2952.93       55.60
+   160           8      913.21   534532.87  1064071.00       21.25        0.50      166.70     8818.04       85.50
+   320           8      480.03  1068897.38  2046673.00       41.07        0.50      325.02    14798.84       94.97
+ScatterGather baseline
+    40           8     1623.21   309863.47   574037.00       14.78        0.00      100.92     6036.30       62.06
+   160           8      482.90  1102243.28  2033857.00       43.07        0.00      334.87    18037.93       88.85
+   320           8      243.96  2285247.98  4054602.00       82.75        0.00      652.39    31315.04       96.79

@@ -1,0 +1,22 @@
+{
+ "naive": {
+  "edge_cut": 0.18389020412720203,
+  "imbalance": 1.05248,
+  "moved": 0
+ },
+ "neighbor+rebalance": {
+  "edge_cut": 0.15255131622544568,
+  "imbalance": 1.1,
+  "moved": 3775
+ },
+ "full-repartition": {
+  "edge_cut": 0.13793824938411375,
+  "imbalance": 1.00004,
+  "moved": 221566
+ },
+ "random": {
+  "edge_cut": 0.7501526332109925,
+  "imbalance": 1.0082,
+  "moved": null
+ }
+}

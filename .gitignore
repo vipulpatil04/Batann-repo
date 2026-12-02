@@ -1,0 +1,12 @@
+# never commit data, graphs or indices
+*.bin
+*.u8bin
+*.fbin
+*.index
+*.index.*
+*_graph
+vamana_*
+gt
+data/
+exp/
+__pycache__/
