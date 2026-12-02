@@ -18,5 +18,10 @@
   "edge_cut": 0.15365364090373912,
   "imbalance": 1.000004,
   "moved": 691329
+ },
+ "neighbor+rebalance@0.5": {
+  "edge_cut": 0.15864884305380203,
+  "imbalance": 1.052908,
+  "moved": 47877
  }
 }

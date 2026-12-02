@@ -19,6 +19,9 @@ ap.add_argument("--out", required=True); ap.add_argument("--size", required=True
 ap.add_argument("--base"); ap.add_argument("--query"); ap.add_argument("--synthetic", type=int)
 ap.add_argument("--servers", type=int, default=4); ap.add_argument("--clusters", type=int, default=10)
 ap.add_argument("--new_frac", type=float, default=0.2); ap.add_argument("--seed", type=int, default=0)
+ap.add_argument("--policies", default="random,naive,neighbor+rebalance,full-repartition",
+                help="comma list; neighbor+rebalance@B sets rebalance budget B (moves per inserted node, default 0.2)")
+ap.add_argument("--cap", type=float, default=1.1, help="load cap: max partition size / average")
 a = ap.parse_args()
 D = os.path.expanduser(a.out); os.makedirs(D, exist_ok=True)
 W = os.path.expanduser("~/workspace/rdma_anns"); P = a.servers
@@ -81,35 +84,39 @@ new_ids = rng.permutation(np.nonzero(is_new)[0]); base = ~is_new
 print(f"arriving later: {is_new.sum()} ({is_new.mean():.1%})", flush=True)
 part0 = metis_partition(adj, np.nonzero(base)[0], P)
 batches = np.array_split(new_ids, 5)
-allm = np.ones(N, bool); summary = {}
+allm = np.ones(N, bool)
+SUMF = f"{D}/partition_summary.json"
+summary = json.load(open(SUMF)) if os.path.exists(SUMF) else {}
+POLS = a.policies.split(",")
 def write_policy(pol, part, mv):
     out = f"{D}/{pol}/global_partitions_{P}"; os.makedirs(out, exist_ok=True)
     for s in range(P):
         wbin(f"{out}/pipeann_{a.size}_partition{s}_ids_uint32.bin", np.sort(np.nonzero(part == s)[0]).astype(np.uint32))
     wbin(f"{out}/pipeann_{a.size}_partition_assignment.bin", part.astype(np.uint8))
     summary[pol] = dict(edge_cut=float(edge_cut(adj, part, allm)), imbalance=float(imbalance(part, allm, P)), moved=mv)
-    json.dump(summary, open(f"{D}/partition_summary.json", "w"), indent=1)
+    json.dump(summary, open(SUMF, "w"), indent=1)
     print(f"{pol:20s} cross-server edges {summary[pol]['edge_cut']:.3f}  imbalance {summary[pol]['imbalance']:.2f}  moved {mv}", flush=True)
 
-parts, moved = {}, {}
-write_policy('random', rng.integers(0, P, N), None)
-for pol in ["naive", "neighbor+rebalance"]:
+if "random" in POLS: write_policy('random', rng.integers(0, P, N), None)
+for pol in [p for p in POLS if p == "naive" or p.startswith("neighbor")]:
+    budget = float(pol.split("@")[1]) if "@" in pol else 0.2
     part = part0.copy(); usable = base.copy(); mv = 0
     for b in batches:
         prev = usable.copy(); usable[b] = True
-        cap = 1.1 * usable.sum() / P
+        cap = a.cap * usable.sum() / P
         sizes = np.bincount(part[prev], minlength=P).astype(float)
         cents = centroids(Xf, part, prev, P); placed = prev.copy()
         for v in b:
             s = place_neighbor_aware(v, adj, radj, part, placed, sizes, cap) if pol != "naive" else -1
             if s < 0: s = place_nearest_centroid(v, Xf, cents)
             part[v] = s; placed[v] = True; sizes[s] += 1
-        if pol == "neighbor+rebalance":
-            mv += local_rebalance(adj, radj, part, usable, P, int(0.2 * len(b)), cap)
+        if pol.startswith("neighbor+rebalance"):
+            mv += local_rebalance(adj, radj, part, usable, P, int(budget * len(b)), cap)
     write_policy(pol, part, mv)
-part = part0.copy(); usable = base.copy(); mv = 0
-for b in batches:
-    prev = usable.copy(); usable[b] = True
-    new = metis_partition(adj, np.nonzero(usable)[0], P)
-    m, part = matched_moves(part, new, prev, P); mv += m
-write_policy("full-repartition", part, mv)
+if "full-repartition" in POLS:
+    part = part0.copy(); usable = base.copy(); mv = 0
+    for b in batches:
+        prev = usable.copy(); usable[b] = True
+        new = metis_partition(adj, np.nonzero(usable)[0], P)
+        m, part = matched_moves(part, new, prev, P); mv += m
+    write_policy("full-repartition", part, mv)

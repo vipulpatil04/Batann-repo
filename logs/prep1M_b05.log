@@ -1,0 +1,4 @@
+data: 1000000 x 128 uint8, 10000 queries
+graph: 1000000 nodes, avg degree 54.2
+arriving later: 190095 (19.0%)
+neighbor+rebalance@0.5 cross-server edges 0.159  imbalance 1.05  moved 47877

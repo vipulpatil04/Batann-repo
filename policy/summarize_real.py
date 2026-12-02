@@ -14,7 +14,7 @@ for f in sorted(glob.glob(f"{R}/*_rep*.txt")):
     rows = [v for v in map(num, open(f)) if v]
     if rows: runs[pol].append(np.array(rows))
 summ = json.load(open(f"{R}/partition_summary.json")) if os.path.exists(f"{R}/partition_summary.json") else {}
-order = [p for p in ["full-repartition", "neighbor+rebalance", "naive", "random"] if p in runs]
+order = [p for p in ["full-repartition", "neighbor+rebalance@0.5", "neighbor+rebalance", "naive", "random"] if p in runs]
 out = ["| Policy | L | Recall@10 | Handoffs/query | QPS (mean ± sd) | Mean latency (ms) | Cross-server edges | Moved |",
        "|---|---|---|---|---|---|---|---|"]
 for p in order:
@@ -28,9 +28,10 @@ open(f"{R}/summary.md", "w").write("\n".join(out) + f"\n\nReps per policy: { {p:
 print("\n".join(out))
 
 # chart: handoffs per query and QPS, three main policies
-main = [p for p in ["full-repartition", "neighbor+rebalance", "naive"] if p in runs]
-lab = {"full-repartition": "Full re-partition", "neighbor+rebalance": "Ours: neighbor + rebalance", "naive": "Naive placement"}
-col = {"full-repartition": "#9aa5b8", "neighbor+rebalance": "#2F6DB0", "naive": "#E8833A"}
+main = [p for p in ["full-repartition", "neighbor+rebalance@0.5", "neighbor+rebalance", "naive"] if p in runs]
+lab = {"full-repartition": "Full re-partition", "neighbor+rebalance@0.5": "Ours, rebalance budget 0.5",
+       "neighbor+rebalance": "Ours, rebalance budget 0.2", "naive": "Naive placement"}
+col = {"full-repartition": "#9aa5b8", "neighbor+rebalance@0.5": "#1f4e8a", "neighbor+rebalance": "#7fa7d6", "naive": "#E8833A"}
 fig, axes = plt.subplots(1, 2, figsize=(16, 5.6), dpi=150, facecolor="#FDFCF9")
 for ax, c, yl in [(axes[0], 6, "Server handoffs per query"), (axes[1], 2, "Queries per second")]:
     ax.set_facecolor("#FDFCF9"); w = 0.8 / max(1, len(main))

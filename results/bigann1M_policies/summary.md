@@ -4,6 +4,10 @@
 | full-repartition | 80 | 99.5% | 2.57 | 21701 ± 196 | 251.45 | 15.4% | 691329 |
 | full-repartition | 160 | 99.9% | 4.67 | 11043 ± 100 | 549.58 | 15.4% | 691329 |
 | full-repartition | 320 | 100.0% | 9.47 | 4820 ± 204 | 1308.36 | 15.4% | 691329 |
+| neighbor+rebalance@0.5 | 40 | 97.9% | 1.76 | 35763 ± 599 | 98.55 | 15.9% | 47877 |
+| neighbor+rebalance@0.5 | 80 | 99.5% | 2.66 | 21071 ± 549 | 243.53 | 15.9% | 47877 |
+| neighbor+rebalance@0.5 | 160 | 99.9% | 4.87 | 10819 ± 352 | 550.70 | 15.9% | 47877 |
+| neighbor+rebalance@0.5 | 320 | 100.0% | 9.96 | 4847 ± 259 | 1286.05 | 15.9% | 47877 |
 | neighbor+rebalance | 40 | 97.9% | 1.76 | 36239 ± 976 | 116.35 | 15.9% | 38015 |
 | neighbor+rebalance | 80 | 99.5% | 2.67 | 21263 ± 331 | 254.28 | 15.9% | 38015 |
 | neighbor+rebalance | 160 | 99.9% | 4.90 | 10728 ± 331 | 557.35 | 15.9% | 38015 |
@@ -17,4 +21,4 @@
 | random | 160 | 99.9% | 31.05 | 8539 ± 89 | 1023.05 | 75.0% | None |
 | random | 320 | 100.0% | 60.62 | 2944 ± 58 | 3130.35 | 75.0% | None |
 
-Reps per policy: {'full-repartition': 3, 'neighbor+rebalance': 3, 'naive': 3, 'random': 3}
+Reps per policy: {'full-repartition': 3, 'neighbor+rebalance@0.5': 3, 'neighbor+rebalance': 3, 'naive': 3, 'random': 3}
