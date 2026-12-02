@@ -12,7 +12,7 @@ stage() { echo; echo "################ $1   $(date)"; }
 mkdir -p logs
 
 stage "0. build BatANN + python deps"
-pip3 install --user -q numpy faiss-cpu pymetis scipy matplotlib 2>/dev/null || \
+sudo apt-get install -y -q python3-pip >/dev/null; pip3 install --user -q numpy faiss-cpu pymetis scipy matplotlib 2>/dev/null || \
   pip3 install --user -q --break-system-packages numpy faiss-cpu pymetis scipy matplotlib
 [ -x $HOME/workspace/rdma_anns/build/src/state_send/state_send_server ] || bash scripts/setup_batann.sh > logs/setup.log 2>&1
 [ -x $HOME/workspace/rdma_anns/build/src/state_send/state_send_server ] || { echo "BUILD FAILED, see logs/setup.log"; tail -40 logs/setup.log; push "build failed log"; exit 1; }
