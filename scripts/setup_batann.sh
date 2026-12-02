@@ -8,7 +8,7 @@ J=$(nproc)
 sudo DEBIAN_FRONTEND=noninteractive apt-get update -y
 sudo DEBIAN_FRONTEND=noninteractive apt-get install -y autoconf automake libtool pkg-config make g++ git wget \
   libaio-dev libgoogle-perftools-dev libboost-all-dev libjemalloc-dev libssl-dev \
-  nlohmann-json3-dev libsparsehash-dev python3-pip python3-venv libmkl-full-dev
+  nlohmann-json3-dev libsparsehash-dev python3-pip python3-venv libmkl-full-dev libtbb-dev
 
 # BatANN needs CMake >= 3.29 (apt ships older) -> install via pip
 sudo pip3 install --break-system-packages "cmake>=3.29,<4" 2>/dev/null || sudo pip3 install "cmake>=3.29,<4"
