@@ -1,0 +1,68 @@
+[
+ {
+  "strategy": "partition-aware \u03bb=0.1",
+  "deleted": 0.0,
+  "recall": 0.8650000000000017,
+  "hops": 60.93666666666667,
+  "passes": 2.8266666666666667,
+  "wasted": 0.0,
+  "local_ratio": 0.9536130408620973,
+  "edge_cut": 0.0628625,
+  "repair_msgs": 0
+ },
+ {
+  "strategy": "partition-aware \u03bb=0.1",
+  "deleted": 0.04,
+  "recall": 0.8600000000000015,
+  "hops": 61.306666666666665,
+  "passes": 1.5233333333333334,
+  "wasted": 0.0,
+  "local_ratio": 0.9751522401043932,
+  "edge_cut": 0.025649188859974532,
+  "repair_msgs": 2948
+ },
+ {
+  "strategy": "partition-aware \u03bb=0.1",
+  "deleted": 0.08,
+  "recall": 0.856333333333335,
+  "hops": 61.22666666666667,
+  "passes": 0.71,
+  "wasted": 0.0,
+  "local_ratio": 0.9884037456445993,
+  "edge_cut": 0.01250918606182379,
+  "repair_msgs": 3953
+ },
+ {
+  "strategy": "partition-aware \u03bb=0.1",
+  "deleted": 0.12,
+  "recall": 0.8470000000000016,
+  "hops": 61.31666666666667,
+  "passes": 0.43333333333333335,
+  "wasted": 0.0,
+  "local_ratio": 0.9929328621908127,
+  "edge_cut": 0.006999894317758968,
+  "repair_msgs": 4459
+ },
+ {
+  "strategy": "partition-aware \u03bb=0.1",
+  "deleted": 0.16,
+  "recall": 0.8413333333333348,
+  "hops": 61.32,
+  "passes": 0.2833333333333333,
+  "wasted": 0.0,
+  "local_ratio": 0.9953794303109371,
+  "edge_cut": 0.00425599607052953,
+  "repair_msgs": 4791
+ },
+ {
+  "strategy": "partition-aware \u03bb=0.1",
+  "deleted": 0.2,
+  "recall": 0.8423333333333349,
+  "hops": 61.36333333333334,
+  "passes": 0.23,
+  "wasted": 0.0,
+  "local_ratio": 0.9962518333423869,
+  "edge_cut": 0.00286670365219022,
+  "repair_msgs": 5002
+ }
+]
