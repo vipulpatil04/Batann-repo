@@ -1,0 +1,13 @@
++ D=/home/cc/data/bigann/1M
++ mkdir -p /home/cc/data/bigann/1M
++ cd /home/cc/data/bigann/1M
++ U=https://dl.fbaipublicfiles.com/billion-scale-ann-benchmarks/bigann
++ N=1000000
++ '[' -f base.1M.u8bin ']'
++ '[' -f query.public.10K.u8bin ']'
++ ls -la
+total 126264
+drwxrwxr-x 2 cc cc      4096 Dec  2 01:15 .
+drwxrwxr-x 3 cc cc      4096 Dec  2 01:15 ..
+-rw-rw-r-- 1 cc cc 128000008 Dec  2 01:15 base.1M.u8bin
+-rw-rw-r-- 1 cc cc   1280008 Dec  2 01:15 query.public.10K.u8bin

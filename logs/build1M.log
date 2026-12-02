@@ -1,0 +1,388 @@
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition0_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 250220, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts250220
+Graph: detected 1000000 points with max degree 64
+Total edges read from file: 54172182
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition0_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 250220, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/exp/bigann1M/base.u8bin. #points: 1000000. #dim: 128.
+[cached_io.h:37:INFO] Opened: /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition0.bin, size: 32028168, cache_size: 32028168
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition0_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition0_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition0_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 25022
+[aux_utils.cpp:578:INFO] Sector #0written
+[cached_io.h:141:INFO] Finished writing 102494208B
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition0_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition0_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 102494208B
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition1_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 249476, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts249476
+Graph: detected 1000000 points with max degree 64
+Total edges read from file: 54172182
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition1_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 249476, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/exp/bigann1M/base.u8bin. #points: 1000000. #dim: 128.
+[cached_io.h:37:INFO] Opened: /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition1.bin, size: 31932936, cache_size: 31932936
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition1_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition1_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition1_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 24948
+[aux_utils.cpp:578:INFO] Sector #0written
+[cached_io.h:141:INFO] Finished writing 102191104B
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition1_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition1_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 102191104B
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition2_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 250076, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts250076
+Graph: detected 1000000 points with max degree 64
+Total edges read from file: 54172182
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition2_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 250076, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/exp/bigann1M/base.u8bin. #points: 1000000. #dim: 128.
+[cached_io.h:37:INFO] Opened: /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition2.bin, size: 32009736, cache_size: 32009736
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition2_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition2_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition2_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 25008
+[aux_utils.cpp:578:INFO] Sector #0written
+[cached_io.h:141:INFO] Finished writing 102436864B
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition2_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition2_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 102436864B
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition3_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 250228, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts250228
+Graph: detected 1000000 points with max degree 64
+Total edges read from file: 54172182
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition3_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 250228, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/exp/bigann1M/base.u8bin. #points: 1000000. #dim: 128.
+[cached_io.h:37:INFO] Opened: /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition3.bin, size: 32029192, cache_size: 32029192
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition3_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition3_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition3_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 25023
+[aux_utils.cpp:578:INFO] Sector #0written
+[cached_io.h:141:INFO] Finished writing 102498304B
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition3_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/exp/bigann1M/random/global_partitions_4/pipeann_1M_partition3_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 102498304B
+built random
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition0_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 287319, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts287319
+Graph: detected 1000000 points with max degree 64
+Total edges read from file: 54172182
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition0_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 287319, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/exp/bigann1M/base.u8bin. #points: 1000000. #dim: 128.
+[cached_io.h:37:INFO] Opened: /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition0.bin, size: 36776840, cache_size: 36776840
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition0_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition0_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition0_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 28732
+[aux_utils.cpp:578:INFO] Sector #0written
+[cached_io.h:141:INFO] Finished writing 117690368B
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition0_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition0_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 117690368B
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition1_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 223435, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts223435
+Graph: detected 1000000 points with max degree 64
+Total edges read from file: 54172182
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition1_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 223435, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/exp/bigann1M/base.u8bin. #points: 1000000. #dim: 128.
+[cached_io.h:37:INFO] Opened: /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition1.bin, size: 28599688, cache_size: 28599688
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition1_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition1_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition1_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 22344
+[aux_utils.cpp:578:INFO] Sector #0written
+[cached_io.h:141:INFO] Finished writing 91525120B
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition1_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition1_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 91525120B
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition2_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 223675, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts223675
+Graph: detected 1000000 points with max degree 64
+Total edges read from file: 54172182
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition2_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 223675, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/exp/bigann1M/base.u8bin. #points: 1000000. #dim: 128.
+[cached_io.h:37:INFO] Opened: /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition2.bin, size: 28630408, cache_size: 28630408
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition2_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition2_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition2_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 22368
+[aux_utils.cpp:578:INFO] Sector #0written
+[cached_io.h:141:INFO] Finished writing 91623424B
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition2_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition2_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 91623424B
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition3_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 265571, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts265571
+Graph: detected 1000000 points with max degree 64
+Total edges read from file: 54172182
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition3_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 265571, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/exp/bigann1M/base.u8bin. #points: 1000000. #dim: 128.
+[cached_io.h:37:INFO] Opened: /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition3.bin, size: 33993096, cache_size: 33993096
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition3_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition3_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition3_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 26558
+[aux_utils.cpp:578:INFO] Sector #0written
+[cached_io.h:141:INFO] Finished writing 108785664B
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition3_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/exp/bigann1M/naive/global_partitions_4/pipeann_1M_partition3_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 108785664B
+built naive
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition0_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 258687, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts258687
+Graph: detected 1000000 points with max degree 64
+Total edges read from file: 54172182
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition0_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 258687, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/exp/bigann1M/base.u8bin. #points: 1000000. #dim: 128.
+[cached_io.h:37:INFO] Opened: /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition0.bin, size: 33111944, cache_size: 33111944
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition0_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition0_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition0_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 25869
+[aux_utils.cpp:578:INFO] Sector #0written
+[cached_io.h:141:INFO] Finished writing 105963520B
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition0_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition0_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 105963520B
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition1_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 242044, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts242044
+Graph: detected 1000000 points with max degree 64
+Total edges read from file: 54172182
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition1_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 242044, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/exp/bigann1M/base.u8bin. #points: 1000000. #dim: 128.
+[cached_io.h:37:INFO] Opened: /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition1.bin, size: 30981640, cache_size: 30981640
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition1_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition1_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition1_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 24205
+[aux_utils.cpp:578:INFO] Sector #0written
+[cached_io.h:141:INFO] Finished writing 99147776B
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition1_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition1_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 99147776B
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition2_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 235598, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts235598
+Graph: detected 1000000 points with max degree 64
+Total edges read from file: 54172182
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition2_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 235598, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/exp/bigann1M/base.u8bin. #points: 1000000. #dim: 128.
+[cached_io.h:37:INFO] Opened: /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition2.bin, size: 30156552, cache_size: 30156552
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition2_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition2_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition2_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 23560
+[aux_utils.cpp:578:INFO] Sector #0written
+[cached_io.h:141:INFO] Finished writing 96505856B
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition2_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition2_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 96505856B
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition3_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 263671, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts263671
+Graph: detected 1000000 points with max degree 64
+Total edges read from file: 54172182
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition3_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 263671, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/exp/bigann1M/base.u8bin. #points: 1000000. #dim: 128.
+[cached_io.h:37:INFO] Opened: /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition3.bin, size: 33749896, cache_size: 33749896
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition3_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition3_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition3_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 26368
+[aux_utils.cpp:578:INFO] Sector #0written
+[cached_io.h:141:INFO] Finished writing 108007424B
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition3_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/exp/bigann1M/neighbor+rebalance/global_partitions_4/pipeann_1M_partition3_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 108007424B
+built neighbor+rebalance
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition0_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 249999, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts249999
+Graph: detected 1000000 points with max degree 64
+Total edges read from file: 54172182
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition0_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 249999, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/exp/bigann1M/base.u8bin. #points: 1000000. #dim: 128.
+[cached_io.h:37:INFO] Opened: /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition0.bin, size: 31999880, cache_size: 31999880
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition0_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition0_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition0_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 25000
+[aux_utils.cpp:578:INFO] Sector #0written
+[cached_io.h:141:INFO] Finished writing 102404096B
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition0_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition0_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 102404096B
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition1_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 250000, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts250000
+Graph: detected 1000000 points with max degree 64
+Total edges read from file: 54172182
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition1_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 250000, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/exp/bigann1M/base.u8bin. #points: 1000000. #dim: 128.
+[cached_io.h:37:INFO] Opened: /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition1.bin, size: 32000008, cache_size: 32000008
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition1_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition1_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition1_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 25000
+[aux_utils.cpp:578:INFO] Sector #0written
+[cached_io.h:141:INFO] Finished writing 102404096B
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition1_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition1_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 102404096B
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition2_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 250001, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts250001
+Graph: detected 1000000 points with max degree 64
+Total edges read from file: 54172182
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition2_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 250001, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/exp/bigann1M/base.u8bin. #points: 1000000. #dim: 128.
+[cached_io.h:37:INFO] Opened: /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition2.bin, size: 32000136, cache_size: 32000136
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition2_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition2_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition2_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 25001
+[aux_utils.cpp:578:INFO] Sector #0written
+[cached_io.h:141:INFO] Finished writing 102408192B
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition2_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition2_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 102408192B
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition3_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 250000, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts250000
+Graph: detected 1000000 points with max degree 64
+Total edges read from file: 54172182
+[utils.h:259:INFO] Reading bin file /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition3_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 250000, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/exp/bigann1M/base.u8bin. #points: 1000000. #dim: 128.
+[cached_io.h:37:INFO] Opened: /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition3.bin, size: 32000008, cache_size: 32000008
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition3_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition3_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition3_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 25000
+[aux_utils.cpp:578:INFO] Sector #0written
+[cached_io.h:141:INFO] Finished writing 102404096B
+[utils.h:71:INFO]  Stat(/home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition3_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/exp/bigann1M/full-repartition/global_partitions_4/pipeann_1M_partition3_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 102404096B
+built full-repartition

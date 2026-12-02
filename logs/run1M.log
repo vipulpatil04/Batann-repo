@@ -1,0 +1,12 @@
+02:20:07 full-repartition rep1: 4 rows
+02:20:39 neighbor+rebalance rep1: 4 rows
+02:21:12 naive rep1: 4 rows
+02:21:46 random rep1: 4 rows
+02:22:18 full-repartition rep2: 4 rows
+02:22:49 neighbor+rebalance rep2: 4 rows
+02:23:21 naive rep2: 4 rows
+02:23:54 random rep2: 4 rows
+02:24:26 full-repartition rep3: 4 rows
+02:24:58 neighbor+rebalance rep3: 4 rows
+02:25:30 naive rep3: 4 rows
+02:26:03 random rep3: 4 rows

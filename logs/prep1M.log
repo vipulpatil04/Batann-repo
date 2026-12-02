@@ -1,0 +1,7 @@
+data: 1000000 x 128 uint8, 10000 queries
+graph: 1000000 nodes, avg degree 54.2
+arriving later: 190095 (19.0%)
+random               cross-server edges 0.750  imbalance 1.00  moved None
+naive                cross-server edges 0.172  imbalance 1.15  moved 0
+neighbor+rebalance   cross-server edges 0.159  imbalance 1.05  moved 38015
+full-repartition     cross-server edges 0.154  imbalance 1.00  moved 691329
