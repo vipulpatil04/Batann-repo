@@ -16,6 +16,9 @@ else PREFIX=$DATA/clusters_${P}/pipeann_${SIZE}_cluster; fi
 OUT=$HOME/batann_logs/${MODE}_${SIZE}_${P}srv_$(date +%H%M%S); mkdir -p "$OUT"
 ADDR=""; for i in $(seq 0 $P); do ADDR+="tcp://127.0.0.1:$((8000+i)) "; done
 
+# serve disk indices from RAM (the node's disk is an HDD; see ramdisk.sh)
+bash "$(dirname "$0")/ramdisk.sh" $(for i in $(seq 0 $((P-1))); do echo ${PREFIX}${i}_disk.index; done)
+
 pids=()
 for i in $(seq 0 $((P-1))); do
   "$SRV" --server_peer_id=$i --address_list $ADDR --data_type=uint8 \

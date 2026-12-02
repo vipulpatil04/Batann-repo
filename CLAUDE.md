@@ -23,3 +23,6 @@ BatANN = Dang, Landrum, Birman, VecDB 2026 (arXiv 2512.09331), code github.com/n
 
 ## Machine
 Chameleon bare metal: 2× Xeon E5-2670 v3 (48 threads), 125 GiB RAM, 218 GB disk, Ubuntu 22.04, no GPU.
+The only disk is a 7200rpm HDD; BatANN reads disk indices with O_DIRECT, which gave ~7 QPS. `run_local.sh` therefore
+serves `*_disk.index` from a RAM block device (`scripts/ramdisk.sh`, brd at /mnt/batann_ram; originals kept as `.hdd`).
+Report this when quoting QPS/latency: storage is RAM, not the paper's NVMe SSDs. Handoffs and recall are unaffected.
