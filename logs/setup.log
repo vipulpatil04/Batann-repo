@@ -1,0 +1,2678 @@
++ export DEBIAN_FRONTEND=noninteractive
++ DEBIAN_FRONTEND=noninteractive
+++ nproc
++ J=48
++ sudo DEBIAN_FRONTEND=noninteractive apt-get update -y
+Hit:1 http://security.ubuntu.com/ubuntu jammy-security InRelease
+Hit:2 http://nova.clouds.archive.ubuntu.com/ubuntu jammy InRelease
+Hit:3 http://nova.clouds.archive.ubuntu.com/ubuntu jammy-updates InRelease
+Hit:4 http://nova.clouds.archive.ubuntu.com/ubuntu jammy-backports InRelease
+Reading package lists...
++ sudo DEBIAN_FRONTEND=noninteractive apt-get install -y autoconf automake libtool pkg-config make g++ git wget libaio-dev libgoogle-perftools-dev libboost-all-dev libjemalloc-dev libssl-dev nlohmann-json3-dev libsparsehash-dev python3-pip python3-venv libmkl-full-dev
+Reading package lists...
+Building dependency tree...
+Reading state information...
+g++ is already the newest version (4:11.2.0-1ubuntu1).
+g++ set to manually installed.
+make is already the newest version (4.3-4.1build1).
+make set to manually installed.
+wget is already the newest version (1.21.2-2ubuntu1.5).
+wget set to manually installed.
+python3-pip is already the newest version (22.0.2+dfsg-1ubuntu0.7).
+python3-venv is already the newest version (3.10.6-1~22.04.1).
+The following additional packages will be installed:
+  autotools-dev gfortran-11 ibverbs-providers icu-devtools libblas-dev
+  libblas3 libboost-atomic-dev libboost-atomic1.74-dev libboost-atomic1.74.0
+  libboost-chrono-dev libboost-chrono1.74-dev libboost-chrono1.74.0
+  libboost-container-dev libboost-container1.74-dev libboost-container1.74.0
+  libboost-context-dev libboost-context1.74-dev libboost-context1.74.0
+  libboost-coroutine-dev libboost-coroutine1.74-dev libboost-coroutine1.74.0
+  libboost-date-time-dev libboost-date-time1.74-dev libboost-date-time1.74.0
+  libboost-dev libboost-exception-dev libboost-exception1.74-dev
+  libboost-fiber-dev libboost-fiber1.74-dev libboost-fiber1.74.0
+  libboost-filesystem-dev libboost-filesystem1.74-dev
+  libboost-filesystem1.74.0 libboost-graph-dev libboost-graph-parallel-dev
+  libboost-graph-parallel1.74-dev libboost-graph-parallel1.74.0
+  libboost-graph1.74-dev libboost-graph1.74.0 libboost-iostreams-dev
+  libboost-iostreams1.74-dev libboost-iostreams1.74.0 libboost-locale-dev
+  libboost-locale1.74-dev libboost-locale1.74.0 libboost-log-dev
+  libboost-log1.74-dev libboost-log1.74.0 libboost-math-dev
+  libboost-math1.74-dev libboost-math1.74.0 libboost-mpi-dev
+  libboost-mpi-python-dev libboost-mpi-python1.74-dev
+  libboost-mpi-python1.74.0 libboost-mpi1.74-dev libboost-mpi1.74.0
+  libboost-nowide-dev libboost-nowide1.74-dev libboost-nowide1.74.0
+  libboost-numpy-dev libboost-numpy1.74-dev libboost-numpy1.74.0
+  libboost-program-options-dev libboost-program-options1.74-dev
+  libboost-program-options1.74.0 libboost-python-dev libboost-python1.74-dev
+  libboost-python1.74.0 libboost-random-dev libboost-random1.74-dev
+  libboost-random1.74.0 libboost-regex-dev libboost-regex1.74-dev
+  libboost-regex1.74.0 libboost-serialization-dev
+  libboost-serialization1.74-dev libboost-serialization1.74.0
+  libboost-stacktrace-dev libboost-stacktrace1.74-dev
+  libboost-stacktrace1.74.0 libboost-system-dev libboost-system1.74-dev
+  libboost-system1.74.0 libboost-test-dev libboost-test1.74-dev
+  libboost-test1.74.0 libboost-thread-dev libboost-thread1.74-dev
+  libboost-thread1.74.0 libboost-timer-dev libboost-timer1.74-dev
+  libboost-timer1.74.0 libboost-tools-dev libboost-type-erasure-dev
+  libboost-type-erasure1.74-dev libboost-type-erasure1.74.0 libboost-wave-dev
+  libboost-wave1.74-dev libboost-wave1.74.0 libboost1.74-dev
+  libboost1.74-tools-dev libevent-2.1-7 libevent-core-2.1-7 libevent-dev
+  libevent-extra-2.1-7 libevent-openssl-2.1-7 libevent-pthreads-2.1-7
+  libfabric1 libgfortran-11-dev libgfortran5 libgoogle-perftools4 libhwloc-dev
+  libhwloc-plugins libhwloc15 libibverbs-dev libicu-dev libicu70 libjemalloc2
+  libjs-jquery-ui liblapack-dev liblapack3 libltdl-dev libltdl7 liblzma-dev
+  libmkl-avx libmkl-avx2 libmkl-avx512 libmkl-avx512-mic
+  libmkl-computational-dev libmkl-core libmkl-def libmkl-dev libmkl-gf-ilp64
+  libmkl-gf-lp64 libmkl-gnu-thread libmkl-intel-ilp64 libmkl-intel-lp64
+  libmkl-intel-thread libmkl-interface-dev libmkl-locale libmkl-mc libmkl-mc3
+  libmkl-meta-computational libmkl-meta-interface libmkl-meta-threading
+  libmkl-pgi-thread libmkl-rt libmkl-sequential libmkl-tbb-thread
+  libmkl-threading-dev libmkl-vml-avx libmkl-vml-avx2 libmkl-vml-avx512
+  libmkl-vml-avx512-mic libmkl-vml-cmpt libmkl-vml-def libmkl-vml-mc
+  libmkl-vml-mc2 libmkl-vml-mc3 libnl-3-dev libnl-route-3-dev libnuma-dev
+  libopenmpi-dev libopenmpi3 libpciaccess0 libpmix-dev libpmix2
+  libpsm-infinipath1 libpsm2-2 libtcmalloc-minimal4 libucx0 libunwind-dev
+  libxnvctrl0 m4 mpi-default-bin mpi-default-dev ocl-icd-libopencl1
+  openmpi-bin openmpi-common
+Suggested packages:
+  autoconf-archive gnu-standards autoconf-doc gettext gfortran-11-multilib
+  gfortran-11-doc libcoarrays-dev git-daemon-run | git-daemon-sysvinit git-doc
+  git-email git-gui gitk gitweb git-cvs git-mediawiki git-svn liblapack-doc
+  libboost-doc graphviz libboost1.74-doc gccxml libboost-contract1.74-dev
+  libmpfrc++-dev libntl-dev xsltproc doxygen docbook-xml docbook-xsl
+  default-jdk fop libhwloc-contrib-plugins icu-doc libjs-jquery-ui-docs
+  libtool-doc liblzma-doc intel-mkl-doc openmpi-doc libssl-doc gcj-jdk m4-doc
+  opencl-icd gfortran | fortran-compiler
+Recommended packages:
+  javascript-common libomp-dev | libomp-11-dev | libomp-12-dev | libomp-13-dev
+  | libomp-14-dev | libomp-x.y-dev libtbb2-dev intel-mkl-doc libmkl-rt:i386
+  libmkl-interface-dev:i386 libmkl-threading-dev:i386
+  libmkl-computational-dev:i386 libomp-dev | libomp-x.y-dev
+  libcoarrays-openmpi-dev
+The following NEW packages will be installed:
+  autoconf automake autotools-dev gfortran-11 ibverbs-providers icu-devtools
+  libaio-dev libblas-dev libblas3 libboost-all-dev libboost-atomic-dev
+  libboost-atomic1.74-dev libboost-atomic1.74.0 libboost-chrono-dev
+  libboost-chrono1.74-dev libboost-chrono1.74.0 libboost-container-dev
+  libboost-container1.74-dev libboost-container1.74.0 libboost-context-dev
+  libboost-context1.74-dev libboost-context1.74.0 libboost-coroutine-dev
+  libboost-coroutine1.74-dev libboost-coroutine1.74.0 libboost-date-time-dev
+  libboost-date-time1.74-dev libboost-date-time1.74.0 libboost-dev
+  libboost-exception-dev libboost-exception1.74-dev libboost-fiber-dev
+  libboost-fiber1.74-dev libboost-fiber1.74.0 libboost-filesystem-dev
+  libboost-filesystem1.74-dev libboost-filesystem1.74.0 libboost-graph-dev
+  libboost-graph-parallel-dev libboost-graph-parallel1.74-dev
+  libboost-graph-parallel1.74.0 libboost-graph1.74-dev libboost-graph1.74.0
+  libboost-iostreams-dev libboost-iostreams1.74-dev libboost-iostreams1.74.0
+  libboost-locale-dev libboost-locale1.74-dev libboost-locale1.74.0
+  libboost-log-dev libboost-log1.74-dev libboost-log1.74.0 libboost-math-dev
+  libboost-math1.74-dev libboost-math1.74.0 libboost-mpi-dev
+  libboost-mpi-python-dev libboost-mpi-python1.74-dev
+  libboost-mpi-python1.74.0 libboost-mpi1.74-dev libboost-mpi1.74.0
+  libboost-nowide-dev libboost-nowide1.74-dev libboost-nowide1.74.0
+  libboost-numpy-dev libboost-numpy1.74-dev libboost-numpy1.74.0
+  libboost-program-options-dev libboost-program-options1.74-dev
+  libboost-program-options1.74.0 libboost-python-dev libboost-python1.74-dev
+  libboost-python1.74.0 libboost-random-dev libboost-random1.74-dev
+  libboost-random1.74.0 libboost-regex-dev libboost-regex1.74-dev
+  libboost-regex1.74.0 libboost-serialization-dev
+  libboost-serialization1.74-dev libboost-serialization1.74.0
+  libboost-stacktrace-dev libboost-stacktrace1.74-dev
+  libboost-stacktrace1.74.0 libboost-system-dev libboost-system1.74-dev
+  libboost-system1.74.0 libboost-test-dev libboost-test1.74-dev
+  libboost-test1.74.0 libboost-thread-dev libboost-thread1.74-dev
+  libboost-thread1.74.0 libboost-timer-dev libboost-timer1.74-dev
+  libboost-timer1.74.0 libboost-tools-dev libboost-type-erasure-dev
+  libboost-type-erasure1.74-dev libboost-type-erasure1.74.0 libboost-wave-dev
+  libboost-wave1.74-dev libboost-wave1.74.0 libboost1.74-dev
+  libboost1.74-tools-dev libevent-2.1-7 libevent-dev libevent-extra-2.1-7
+  libevent-openssl-2.1-7 libevent-pthreads-2.1-7 libfabric1 libgfortran-11-dev
+  libgfortran5 libgoogle-perftools-dev libgoogle-perftools4 libhwloc-dev
+  libhwloc-plugins libhwloc15 libibverbs-dev libicu-dev libjemalloc-dev
+  libjemalloc2 libjs-jquery-ui liblapack-dev liblapack3 libltdl-dev libltdl7
+  liblzma-dev libmkl-avx libmkl-avx2 libmkl-avx512 libmkl-avx512-mic
+  libmkl-computational-dev libmkl-core libmkl-def libmkl-dev libmkl-full-dev
+  libmkl-gf-ilp64 libmkl-gf-lp64 libmkl-gnu-thread libmkl-intel-ilp64
+  libmkl-intel-lp64 libmkl-intel-thread libmkl-interface-dev libmkl-locale
+  libmkl-mc libmkl-mc3 libmkl-meta-computational libmkl-meta-interface
+  libmkl-meta-threading libmkl-pgi-thread libmkl-rt libmkl-sequential
+  libmkl-tbb-thread libmkl-threading-dev libmkl-vml-avx libmkl-vml-avx2
+  libmkl-vml-avx512 libmkl-vml-avx512-mic libmkl-vml-cmpt libmkl-vml-def
+  libmkl-vml-mc libmkl-vml-mc2 libmkl-vml-mc3 libnl-3-dev libnl-route-3-dev
+  libnuma-dev libopenmpi-dev libopenmpi3 libpciaccess0 libpmix-dev libpmix2
+  libpsm-infinipath1 libpsm2-2 libsparsehash-dev libssl-dev
+  libtcmalloc-minimal4 libtool libucx0 libunwind-dev libxnvctrl0 m4
+  mpi-default-bin mpi-default-dev nlohmann-json3-dev ocl-icd-libopencl1
+  openmpi-bin openmpi-common pkg-config
+The following packages will be upgraded:
+  git libevent-core-2.1-7 libicu70
+Preconfiguring packages ...
+3 upgraded, 190 newly installed, 0 to remove and 31 not upgraded.
+Need to get 0 B/408 MB of archives.
+After this operation, 2444 MB of additional disk space will be used.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 85886 files and directories currently installed.)
+Preparing to unpack .../000-libicu70_70.1-2ubuntu1.1_amd64.deb ...
+Unpacking libicu70:amd64 (70.1-2ubuntu1.1) over (70.1-2) ...
+Selecting previously unselected package m4.
+Preparing to unpack .../001-m4_1.4.18-5ubuntu2_amd64.deb ...
+Unpacking m4 (1.4.18-5ubuntu2) ...
+Selecting previously unselected package autoconf.
+Preparing to unpack .../002-autoconf_2.71-2_all.deb ...
+Unpacking autoconf (2.71-2) ...
+Selecting previously unselected package autotools-dev.
+Preparing to unpack .../003-autotools-dev_20220109.1_all.deb ...
+Unpacking autotools-dev (20220109.1) ...
+Selecting previously unselected package automake.
+Preparing to unpack .../004-automake_1%3a1.16.5-1.3_all.deb ...
+Unpacking automake (1:1.16.5-1.3) ...
+Selecting previously unselected package libgfortran5:amd64.
+Preparing to unpack .../005-libgfortran5_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking libgfortran5:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+Selecting previously unselected package libgfortran-11-dev:amd64.
+Preparing to unpack .../006-libgfortran-11-dev_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking libgfortran-11-dev:amd64 (11.4.0-1ubuntu1~22.04.3) ...
+Selecting previously unselected package gfortran-11.
+Preparing to unpack .../007-gfortran-11_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking gfortran-11 (11.4.0-1ubuntu1~22.04.3) ...
+Preparing to unpack .../008-git_1%3a2.34.1-1ubuntu1.20_amd64.deb ...
+Unpacking git (1:2.34.1-1ubuntu1.20) over (1:2.34.1-1ubuntu1.18) ...
+Selecting previously unselected package ibverbs-providers:amd64.
+Preparing to unpack .../009-ibverbs-providers_39.0-1_amd64.deb ...
+Unpacking ibverbs-providers:amd64 (39.0-1) ...
+Selecting previously unselected package icu-devtools.
+Preparing to unpack .../010-icu-devtools_70.1-2ubuntu1.1_amd64.deb ...
+Unpacking icu-devtools (70.1-2ubuntu1.1) ...
+Selecting previously unselected package libaio-dev:amd64.
+Preparing to unpack .../011-libaio-dev_0.3.112-13build1_amd64.deb ...
+Unpacking libaio-dev:amd64 (0.3.112-13build1) ...
+Selecting previously unselected package libblas3:amd64.
+Preparing to unpack .../012-libblas3_3.10.0-2ubuntu1_amd64.deb ...
+Unpacking libblas3:amd64 (3.10.0-2ubuntu1) ...
+Selecting previously unselected package libblas-dev:amd64.
+Preparing to unpack .../013-libblas-dev_3.10.0-2ubuntu1_amd64.deb ...
+Unpacking libblas-dev:amd64 (3.10.0-2ubuntu1) ...
+Selecting previously unselected package libboost1.74-dev:amd64.
+Preparing to unpack .../014-libboost1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-dev:amd64.
+Preparing to unpack .../015-libboost-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost1.74-tools-dev.
+Preparing to unpack .../016-libboost1.74-tools-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost1.74-tools-dev (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-tools-dev.
+Preparing to unpack .../017-libboost-tools-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-tools-dev (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-atomic1.74.0:amd64.
+Preparing to unpack .../018-libboost-atomic1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-atomic1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-atomic1.74-dev:amd64.
+Preparing to unpack .../019-libboost-atomic1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-atomic1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-atomic-dev:amd64.
+Preparing to unpack .../020-libboost-atomic-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-atomic-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-chrono1.74.0:amd64.
+Preparing to unpack .../021-libboost-chrono1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-chrono1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-chrono1.74-dev:amd64.
+Preparing to unpack .../022-libboost-chrono1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-chrono1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-chrono-dev:amd64.
+Preparing to unpack .../023-libboost-chrono-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-chrono-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-container1.74.0:amd64.
+Preparing to unpack .../024-libboost-container1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-container1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-container1.74-dev:amd64.
+Preparing to unpack .../025-libboost-container1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-container1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-container-dev:amd64.
+Preparing to unpack .../026-libboost-container-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-container-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-date-time1.74.0:amd64.
+Preparing to unpack .../027-libboost-date-time1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-date-time1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-serialization1.74.0:amd64.
+Preparing to unpack .../028-libboost-serialization1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-serialization1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-serialization1.74-dev:amd64.
+Preparing to unpack .../029-libboost-serialization1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-serialization1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-date-time1.74-dev:amd64.
+Preparing to unpack .../030-libboost-date-time1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-date-time1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-system1.74.0:amd64.
+Preparing to unpack .../031-libboost-system1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-system1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-system1.74-dev:amd64.
+Preparing to unpack .../032-libboost-system1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-system1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-thread1.74.0:amd64.
+Preparing to unpack .../033-libboost-thread1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-thread1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-thread1.74-dev:amd64.
+Preparing to unpack .../034-libboost-thread1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-thread1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-context1.74.0:amd64.
+Preparing to unpack .../035-libboost-context1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-context1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-context1.74-dev:amd64.
+Preparing to unpack .../036-libboost-context1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-context1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-context-dev:amd64.
+Preparing to unpack .../037-libboost-context-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-context-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-coroutine1.74.0:amd64.
+Preparing to unpack .../038-libboost-coroutine1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-coroutine1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-coroutine1.74-dev:amd64.
+Preparing to unpack .../039-libboost-coroutine1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-coroutine1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-coroutine-dev:amd64.
+Preparing to unpack .../040-libboost-coroutine-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-coroutine-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-date-time-dev:amd64.
+Preparing to unpack .../041-libboost-date-time-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-date-time-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-exception1.74-dev:amd64.
+Preparing to unpack .../042-libboost-exception1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-exception1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-exception-dev:amd64.
+Preparing to unpack .../043-libboost-exception-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-exception-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-filesystem1.74.0:amd64.
+Preparing to unpack .../044-libboost-filesystem1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-filesystem1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-filesystem1.74-dev:amd64.
+Preparing to unpack .../045-libboost-filesystem1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-filesystem1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-fiber1.74.0:amd64.
+Preparing to unpack .../046-libboost-fiber1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-fiber1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-fiber1.74-dev:amd64.
+Preparing to unpack .../047-libboost-fiber1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-fiber1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-fiber-dev:amd64.
+Preparing to unpack .../048-libboost-fiber-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-fiber-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-filesystem-dev:amd64.
+Preparing to unpack .../049-libboost-filesystem-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-filesystem-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-regex1.74.0:amd64.
+Preparing to unpack .../050-libboost-regex1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-regex1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-graph1.74.0:amd64.
+Preparing to unpack .../051-libboost-graph1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-graph1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libicu-dev:amd64.
+Preparing to unpack .../052-libicu-dev_70.1-2ubuntu1.1_amd64.deb ...
+Unpacking libicu-dev:amd64 (70.1-2ubuntu1.1) ...
+Selecting previously unselected package libboost-regex1.74-dev:amd64.
+Preparing to unpack .../053-libboost-regex1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-regex1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-test1.74.0:amd64.
+Preparing to unpack .../054-libboost-test1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-test1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-test1.74-dev:amd64.
+Preparing to unpack .../055-libboost-test1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-test1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-graph1.74-dev:amd64.
+Preparing to unpack .../056-libboost-graph1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-graph1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-graph-dev:amd64.
+Preparing to unpack .../057-libboost-graph-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-graph-dev:amd64 (1.74.0.3ubuntu7) ...
+Preparing to unpack .../058-libevent-core-2.1-7_2.1.12-stable-1ubuntu0.3_amd64.deb ...
+Unpacking libevent-core-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) over (2.1.12-stable-1ubuntu0.2) ...
+Selecting previously unselected package libevent-pthreads-2.1-7:amd64.
+Preparing to unpack .../059-libevent-pthreads-2.1-7_2.1.12-stable-1ubuntu0.3_amd64.deb ...
+Unpacking libevent-pthreads-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+Selecting previously unselected package libpsm-infinipath1.
+Preparing to unpack .../060-libpsm-infinipath1_3.3+20.604758e7-6.1_amd64.deb ...
+Unpacking libpsm-infinipath1 (3.3+20.604758e7-6.1) ...
+Selecting previously unselected package libpsm2-2.
+Preparing to unpack .../061-libpsm2-2_11.2.185-1_amd64.deb ...
+Unpacking libpsm2-2 (11.2.185-1) ...
+Selecting previously unselected package libfabric1:amd64.
+Preparing to unpack .../062-libfabric1_1.11.0-3_amd64.deb ...
+Unpacking libfabric1:amd64 (1.11.0-3) ...
+Selecting previously unselected package libhwloc15:amd64.
+Preparing to unpack .../063-libhwloc15_2.7.0-2ubuntu1_amd64.deb ...
+Unpacking libhwloc15:amd64 (2.7.0-2ubuntu1) ...
+Selecting previously unselected package libpciaccess0:amd64.
+Preparing to unpack .../064-libpciaccess0_0.16-3_amd64.deb ...
+Unpacking libpciaccess0:amd64 (0.16-3) ...
+Selecting previously unselected package libxnvctrl0:amd64.
+Preparing to unpack .../065-libxnvctrl0_510.47.03-0ubuntu1.22.04.1_amd64.deb ...
+Unpacking libxnvctrl0:amd64 (510.47.03-0ubuntu1.22.04.1) ...
+Selecting previously unselected package ocl-icd-libopencl1:amd64.
+Preparing to unpack .../066-ocl-icd-libopencl1_2.2.14-3_amd64.deb ...
+Unpacking ocl-icd-libopencl1:amd64 (2.2.14-3) ...
+Selecting previously unselected package libhwloc-plugins:amd64.
+Preparing to unpack .../067-libhwloc-plugins_2.7.0-2ubuntu1_amd64.deb ...
+Unpacking libhwloc-plugins:amd64 (2.7.0-2ubuntu1) ...
+Selecting previously unselected package libpmix2:amd64.
+Preparing to unpack .../068-libpmix2_4.1.2-2ubuntu1_amd64.deb ...
+Unpacking libpmix2:amd64 (4.1.2-2ubuntu1) ...
+Selecting previously unselected package libucx0:amd64.
+Preparing to unpack .../069-libucx0_1.12.1~rc2-1_amd64.deb ...
+Unpacking libucx0:amd64 (1.12.1~rc2-1) ...
+Selecting previously unselected package libopenmpi3:amd64.
+Preparing to unpack .../070-libopenmpi3_4.1.2-2ubuntu1_amd64.deb ...
+Unpacking libopenmpi3:amd64 (4.1.2-2ubuntu1) ...
+Selecting previously unselected package libboost-mpi1.74.0.
+Preparing to unpack .../071-libboost-mpi1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-mpi1.74.0 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-graph-parallel1.74.0.
+Preparing to unpack .../072-libboost-graph-parallel1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-graph-parallel1.74.0 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-graph-parallel1.74-dev.
+Preparing to unpack .../073-libboost-graph-parallel1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-graph-parallel1.74-dev (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-graph-parallel-dev.
+Preparing to unpack .../074-libboost-graph-parallel-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-graph-parallel-dev (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-iostreams1.74.0:amd64.
+Preparing to unpack .../075-libboost-iostreams1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-iostreams1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-iostreams1.74-dev:amd64.
+Preparing to unpack .../076-libboost-iostreams1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-iostreams1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-iostreams-dev:amd64.
+Preparing to unpack .../077-libboost-iostreams-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-iostreams-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-locale1.74.0:amd64.
+Preparing to unpack .../078-libboost-locale1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-locale1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-locale1.74-dev:amd64.
+Preparing to unpack .../079-libboost-locale1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-locale1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-locale-dev:amd64.
+Preparing to unpack .../080-libboost-locale-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-locale-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-log1.74.0.
+Preparing to unpack .../081-libboost-log1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-log1.74.0 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-log1.74-dev.
+Preparing to unpack .../082-libboost-log1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-log1.74-dev (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-log-dev.
+Preparing to unpack .../083-libboost-log-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-log-dev (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-math1.74.0:amd64.
+Preparing to unpack .../084-libboost-math1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-math1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-math1.74-dev:amd64.
+Preparing to unpack .../085-libboost-math1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-math1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-math-dev:amd64.
+Preparing to unpack .../086-libboost-math-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-math-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package openmpi-common.
+Preparing to unpack .../087-openmpi-common_4.1.2-2ubuntu1_all.deb ...
+Unpacking openmpi-common (4.1.2-2ubuntu1) ...
+Selecting previously unselected package libnl-3-dev:amd64.
+Preparing to unpack .../088-libnl-3-dev_3.5.0-0.1_amd64.deb ...
+Unpacking libnl-3-dev:amd64 (3.5.0-0.1) ...
+Selecting previously unselected package libnl-route-3-dev:amd64.
+Preparing to unpack .../089-libnl-route-3-dev_3.5.0-0.1_amd64.deb ...
+Unpacking libnl-route-3-dev:amd64 (3.5.0-0.1) ...
+Selecting previously unselected package libibverbs-dev:amd64.
+Preparing to unpack .../090-libibverbs-dev_39.0-1_amd64.deb ...
+Unpacking libibverbs-dev:amd64 (39.0-1) ...
+Selecting previously unselected package libnuma-dev:amd64.
+Preparing to unpack .../091-libnuma-dev_2.0.14-3ubuntu2_amd64.deb ...
+Unpacking libnuma-dev:amd64 (2.0.14-3ubuntu2) ...
+Selecting previously unselected package libltdl7:amd64.
+Preparing to unpack .../092-libltdl7_2.4.6-15build2_amd64.deb ...
+Unpacking libltdl7:amd64 (2.4.6-15build2) ...
+Selecting previously unselected package libltdl-dev:amd64.
+Preparing to unpack .../093-libltdl-dev_2.4.6-15build2_amd64.deb ...
+Unpacking libltdl-dev:amd64 (2.4.6-15build2) ...
+Selecting previously unselected package libhwloc-dev:amd64.
+Preparing to unpack .../094-libhwloc-dev_2.7.0-2ubuntu1_amd64.deb ...
+Unpacking libhwloc-dev:amd64 (2.7.0-2ubuntu1) ...
+Selecting previously unselected package libevent-2.1-7:amd64.
+Preparing to unpack .../095-libevent-2.1-7_2.1.12-stable-1ubuntu0.3_amd64.deb ...
+Unpacking libevent-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+Selecting previously unselected package libevent-extra-2.1-7:amd64.
+Preparing to unpack .../096-libevent-extra-2.1-7_2.1.12-stable-1ubuntu0.3_amd64.deb ...
+Unpacking libevent-extra-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+Selecting previously unselected package libevent-openssl-2.1-7:amd64.
+Preparing to unpack .../097-libevent-openssl-2.1-7_2.1.12-stable-1ubuntu0.3_amd64.deb ...
+Unpacking libevent-openssl-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+Selecting previously unselected package libevent-dev.
+Preparing to unpack .../098-libevent-dev_2.1.12-stable-1ubuntu0.3_amd64.deb ...
+Unpacking libevent-dev (2.1.12-stable-1ubuntu0.3) ...
+Selecting previously unselected package libpmix-dev:amd64.
+Preparing to unpack .../099-libpmix-dev_4.1.2-2ubuntu1_amd64.deb ...
+Unpacking libpmix-dev:amd64 (4.1.2-2ubuntu1) ...
+Selecting previously unselected package libjs-jquery-ui.
+Preparing to unpack .../100-libjs-jquery-ui_1.13.1+dfsg-1_all.deb ...
+Unpacking libjs-jquery-ui (1.13.1+dfsg-1) ...
+Selecting previously unselected package openmpi-bin.
+Preparing to unpack .../101-openmpi-bin_4.1.2-2ubuntu1_amd64.deb ...
+Unpacking openmpi-bin (4.1.2-2ubuntu1) ...
+Selecting previously unselected package libopenmpi-dev:amd64.
+Preparing to unpack .../102-libopenmpi-dev_4.1.2-2ubuntu1_amd64.deb ...
+Unpacking libopenmpi-dev:amd64 (4.1.2-2ubuntu1) ...
+Selecting previously unselected package mpi-default-dev.
+Preparing to unpack .../103-mpi-default-dev_1.14_amd64.deb ...
+Unpacking mpi-default-dev (1.14) ...
+Selecting previously unselected package libboost-mpi1.74-dev.
+Preparing to unpack .../104-libboost-mpi1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-mpi1.74-dev (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-mpi-dev.
+Preparing to unpack .../105-libboost-mpi-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-mpi-dev (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-python1.74.0.
+Preparing to unpack .../106-libboost-python1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-python1.74.0 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package mpi-default-bin.
+Preparing to unpack .../107-mpi-default-bin_1.14_amd64.deb ...
+Unpacking mpi-default-bin (1.14) ...
+Selecting previously unselected package libboost-mpi-python1.74.0.
+Preparing to unpack .../108-libboost-mpi-python1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-mpi-python1.74.0 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-mpi-python1.74-dev.
+Preparing to unpack .../109-libboost-mpi-python1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-mpi-python1.74-dev (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-mpi-python-dev.
+Preparing to unpack .../110-libboost-mpi-python-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-mpi-python-dev (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-numpy1.74.0.
+Preparing to unpack .../111-libboost-numpy1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-numpy1.74.0 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-numpy1.74-dev.
+Preparing to unpack .../112-libboost-numpy1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-numpy1.74-dev (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-numpy-dev.
+Preparing to unpack .../113-libboost-numpy-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-numpy-dev (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-program-options1.74.0:amd64.
+Preparing to unpack .../114-libboost-program-options1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-program-options1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-program-options1.74-dev:amd64.
+Preparing to unpack .../115-libboost-program-options1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-program-options1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-program-options-dev:amd64.
+Preparing to unpack .../116-libboost-program-options-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-program-options-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-python1.74-dev.
+Preparing to unpack .../117-libboost-python1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-python1.74-dev (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-python-dev.
+Preparing to unpack .../118-libboost-python-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-python-dev (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-random1.74.0:amd64.
+Preparing to unpack .../119-libboost-random1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-random1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-random1.74-dev:amd64.
+Preparing to unpack .../120-libboost-random1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-random1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-random-dev:amd64.
+Preparing to unpack .../121-libboost-random-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-random-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-regex-dev:amd64.
+Preparing to unpack .../122-libboost-regex-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-regex-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-serialization-dev:amd64.
+Preparing to unpack .../123-libboost-serialization-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-serialization-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-stacktrace1.74.0:amd64.
+Preparing to unpack .../124-libboost-stacktrace1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-stacktrace1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-stacktrace1.74-dev:amd64.
+Preparing to unpack .../125-libboost-stacktrace1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-stacktrace1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-stacktrace-dev:amd64.
+Preparing to unpack .../126-libboost-stacktrace-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-stacktrace-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-system-dev:amd64.
+Preparing to unpack .../127-libboost-system-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-system-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-test-dev:amd64.
+Preparing to unpack .../128-libboost-test-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-test-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-thread-dev:amd64.
+Preparing to unpack .../129-libboost-thread-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-thread-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-timer1.74.0:amd64.
+Preparing to unpack .../130-libboost-timer1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-timer1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-timer1.74-dev:amd64.
+Preparing to unpack .../131-libboost-timer1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-timer1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-timer-dev:amd64.
+Preparing to unpack .../132-libboost-timer-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-timer-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-type-erasure1.74.0:amd64.
+Preparing to unpack .../133-libboost-type-erasure1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-type-erasure1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-type-erasure1.74-dev:amd64.
+Preparing to unpack .../134-libboost-type-erasure1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-type-erasure1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-type-erasure-dev:amd64.
+Preparing to unpack .../135-libboost-type-erasure-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-type-erasure-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-wave1.74.0:amd64.
+Preparing to unpack .../136-libboost-wave1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-wave1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-wave1.74-dev:amd64.
+Preparing to unpack .../137-libboost-wave1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-wave1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-wave-dev:amd64.
+Preparing to unpack .../138-libboost-wave-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-wave-dev:amd64 (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-nowide1.74.0.
+Preparing to unpack .../139-libboost-nowide1.74.0_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-nowide1.74.0 (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-nowide1.74-dev.
+Preparing to unpack .../140-libboost-nowide1.74-dev_1.74.0-14ubuntu3_amd64.deb ...
+Unpacking libboost-nowide1.74-dev (1.74.0-14ubuntu3) ...
+Selecting previously unselected package libboost-nowide-dev.
+Preparing to unpack .../141-libboost-nowide-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-nowide-dev (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libboost-all-dev.
+Preparing to unpack .../142-libboost-all-dev_1.74.0.3ubuntu7_amd64.deb ...
+Unpacking libboost-all-dev (1.74.0.3ubuntu7) ...
+Selecting previously unselected package libtcmalloc-minimal4:amd64.
+Preparing to unpack .../143-libtcmalloc-minimal4_2.9.1-0ubuntu3_amd64.deb ...
+Unpacking libtcmalloc-minimal4:amd64 (2.9.1-0ubuntu3) ...
+Selecting previously unselected package libgoogle-perftools4:amd64.
+Preparing to unpack .../144-libgoogle-perftools4_2.9.1-0ubuntu3_amd64.deb ...
+Unpacking libgoogle-perftools4:amd64 (2.9.1-0ubuntu3) ...
+Selecting previously unselected package liblzma-dev:amd64.
+Preparing to unpack .../145-liblzma-dev_5.2.5-2ubuntu1.2_amd64.deb ...
+Unpacking liblzma-dev:amd64 (5.2.5-2ubuntu1.2) ...
+Selecting previously unselected package libunwind-dev:amd64.
+Preparing to unpack .../146-libunwind-dev_1.3.2-2build2.1_amd64.deb ...
+Unpacking libunwind-dev:amd64 (1.3.2-2build2.1) ...
+Selecting previously unselected package libgoogle-perftools-dev:amd64.
+Preparing to unpack .../147-libgoogle-perftools-dev_2.9.1-0ubuntu3_amd64.deb ...
+Unpacking libgoogle-perftools-dev:amd64 (2.9.1-0ubuntu3) ...
+Selecting previously unselected package libjemalloc2:amd64.
+Preparing to unpack .../148-libjemalloc2_5.2.1-4ubuntu1_amd64.deb ...
+Unpacking libjemalloc2:amd64 (5.2.1-4ubuntu1) ...
+Selecting previously unselected package liblapack3:amd64.
+Preparing to unpack .../149-liblapack3_3.10.0-2ubuntu1_amd64.deb ...
+Unpacking liblapack3:amd64 (3.10.0-2ubuntu1) ...
+Selecting previously unselected package liblapack-dev:amd64.
+Preparing to unpack .../150-liblapack-dev_3.10.0-2ubuntu1_amd64.deb ...
+Unpacking liblapack-dev:amd64 (3.10.0-2ubuntu1) ...
+Selecting previously unselected package libmkl-locale.
+Preparing to unpack .../151-libmkl-locale_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-locale (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-avx:amd64.
+Preparing to unpack .../152-libmkl-avx_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-avx:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-avx2:amd64.
+Preparing to unpack .../153-libmkl-avx2_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-avx2:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-avx512:amd64.
+Preparing to unpack .../154-libmkl-avx512_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-avx512:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-avx512-mic:amd64.
+Preparing to unpack .../155-libmkl-avx512-mic_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-avx512-mic:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-def:amd64.
+Preparing to unpack .../156-libmkl-def_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-def:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-vml-def:amd64.
+Preparing to unpack .../157-libmkl-vml-def_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-vml-def:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-core:amd64.
+Preparing to unpack .../158-libmkl-core_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-core:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-mc:amd64.
+Preparing to unpack .../159-libmkl-mc_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-mc:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-mc3:amd64.
+Preparing to unpack .../160-libmkl-mc3_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-mc3:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-vml-avx:amd64.
+Preparing to unpack .../161-libmkl-vml-avx_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-vml-avx:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-vml-avx2:amd64.
+Preparing to unpack .../162-libmkl-vml-avx2_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-vml-avx2:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-vml-avx512:amd64.
+Preparing to unpack .../163-libmkl-vml-avx512_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-vml-avx512:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-vml-avx512-mic:amd64.
+Preparing to unpack .../164-libmkl-vml-avx512-mic_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-vml-avx512-mic:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-vml-cmpt:amd64.
+Preparing to unpack .../165-libmkl-vml-cmpt_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-vml-cmpt:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-vml-mc:amd64.
+Preparing to unpack .../166-libmkl-vml-mc_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-vml-mc:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-vml-mc2:amd64.
+Preparing to unpack .../167-libmkl-vml-mc2_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-vml-mc2:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-vml-mc3:amd64.
+Preparing to unpack .../168-libmkl-vml-mc3_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-vml-mc3:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-meta-computational:amd64.
+Preparing to unpack .../169-libmkl-meta-computational_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-meta-computational:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-computational-dev:amd64.
+Preparing to unpack .../170-libmkl-computational-dev_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-computational-dev:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-intel-lp64:amd64.
+Preparing to unpack .../171-libmkl-intel-lp64_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-intel-lp64:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-intel-ilp64:amd64.
+Preparing to unpack .../172-libmkl-intel-ilp64_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-intel-ilp64:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-gf-lp64:amd64.
+Preparing to unpack .../173-libmkl-gf-lp64_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-gf-lp64:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-gf-ilp64:amd64.
+Preparing to unpack .../174-libmkl-gf-ilp64_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-gf-ilp64:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-meta-interface:amd64.
+Preparing to unpack .../175-libmkl-meta-interface_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-meta-interface:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-intel-thread:amd64.
+Preparing to unpack .../176-libmkl-intel-thread_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-intel-thread:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-gnu-thread:amd64.
+Preparing to unpack .../177-libmkl-gnu-thread_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-gnu-thread:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-sequential:amd64.
+Preparing to unpack .../178-libmkl-sequential_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-sequential:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-tbb-thread:amd64.
+Preparing to unpack .../179-libmkl-tbb-thread_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-tbb-thread:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-pgi-thread:amd64.
+Preparing to unpack .../180-libmkl-pgi-thread_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-pgi-thread:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-meta-threading:amd64.
+Preparing to unpack .../181-libmkl-meta-threading_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-meta-threading:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-rt:amd64.
+Preparing to unpack .../182-libmkl-rt_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-rt:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-interface-dev:amd64.
+Preparing to unpack .../183-libmkl-interface-dev_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-interface-dev:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-threading-dev:amd64.
+Preparing to unpack .../184-libmkl-threading-dev_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-threading-dev:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package pkg-config.
+Preparing to unpack .../185-pkg-config_0.29.2-1ubuntu3_amd64.deb ...
+Unpacking pkg-config (0.29.2-1ubuntu3) ...
+Selecting previously unselected package libmkl-dev:amd64.
+Preparing to unpack .../186-libmkl-dev_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-dev:amd64 (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libmkl-full-dev.
+Preparing to unpack .../187-libmkl-full-dev_2020.4.304-2ubuntu3_amd64.deb ...
+Unpacking libmkl-full-dev (2020.4.304-2ubuntu3) ...
+Selecting previously unselected package libsparsehash-dev.
+Preparing to unpack .../188-libsparsehash-dev_2.0.3-2_all.deb ...
+Unpacking libsparsehash-dev (2.0.3-2) ...
+Selecting previously unselected package libssl-dev:amd64.
+Preparing to unpack .../189-libssl-dev_3.0.2-0ubuntu1.30_amd64.deb ...
+Unpacking libssl-dev:amd64 (3.0.2-0ubuntu1.30) ...
+Selecting previously unselected package libtool.
+Preparing to unpack .../190-libtool_2.4.6-15build2_all.deb ...
+Unpacking libtool (2.4.6-15build2) ...
+Selecting previously unselected package nlohmann-json3-dev.
+Preparing to unpack .../191-nlohmann-json3-dev_3.10.5-2_all.deb ...
+Unpacking nlohmann-json3-dev (3.10.5-2) ...
+Selecting previously unselected package libjemalloc-dev.
+Preparing to unpack .../192-libjemalloc-dev_5.2.1-4ubuntu1_amd64.deb ...
+Unpacking libjemalloc-dev (5.2.1-4ubuntu1) ...
+Setting up libboost-chrono1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-system1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libpciaccess0:amd64 (0.16-3) ...
+Setting up libboost1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-atomic1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up ibverbs-providers:amd64 (39.0-1) ...
+Setting up libboost-iostreams1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-program-options1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-chrono1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libtcmalloc-minimal4:amd64 (2.9.1-0ubuntu3) ...
+Setting up libboost-stacktrace1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up m4 (1.4.18-5ubuntu2) ...
+Setting up libboost-nowide1.74.0 (1.74.0-14ubuntu3) ...
+Setting up libboost-filesystem1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libmkl-locale (2020.4.304-2ubuntu3) ...
+Setting up libboost-exception1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-exception-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libjemalloc2:amd64 (5.2.1-4ubuntu1) ...
+Setting up libmkl-vml-cmpt:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libaio-dev:amd64 (0.3.112-13build1) ...
+Setting up libsparsehash-dev (2.0.3-2) ...
+Setting up libmkl-mc:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libboost-program-options1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libmkl-avx512:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libnuma-dev:amd64 (2.0.14-3ubuntu2) ...
+Setting up libxnvctrl0:amd64 (510.47.03-0ubuntu1.22.04.1) ...
+Setting up libmkl-vml-avx512:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libjemalloc-dev (5.2.1-4ubuntu1) ...
+Setting up libmkl-vml-mc:amd64 (2020.4.304-2ubuntu3) ...
+Setting up autotools-dev (20220109.1) ...
+Setting up libblas3:amd64 (3.10.0-2ubuntu1) ...
+update-alternatives: using /usr/lib/x86_64-linux-gnu/blas/libblas.so.3 to provide /usr/lib/x86_64-linux-gnu/libblas.so.3 (libblas.so.3-x86_64-linux-gnu) in auto mode
+Setting up libjs-jquery-ui (1.13.1+dfsg-1) ...
+Setting up libboost-test1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-program-options-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libmkl-avx512-mic:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libboost-system1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-nowide1.74-dev (1.74.0-14ubuntu3) ...
+Setting up libmkl-tbb-thread:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libssl-dev:amd64 (3.0.2-0ubuntu1.30) ...
+Setting up libhwloc15:amd64 (2.7.0-2ubuntu1) ...
+Setting up libevent-core-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+Setting up libboost-context1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libevent-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+Setting up libboost-random1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up pkg-config (0.29.2-1ubuntu3) ...
+Setting up libboost1.74-tools-dev (1.74.0-14ubuntu3) ...
+Setting up git (1:2.34.1-1ubuntu1.20) ...
+Setting up libltdl7:amd64 (2.4.6-15build2) ...
+Setting up libgfortran5:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+Setting up autoconf (2.71-2) ...
+Setting up libboost-atomic1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-math1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up liblzma-dev:amd64 (5.2.5-2ubuntu1.2) ...
+Setting up libboost-serialization1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-atomic-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libboost-container1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libmkl-avx2:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libnl-3-dev:amd64 (3.5.0-0.1) ...
+Setting up libmkl-gnu-thread:amd64 (2020.4.304-2ubuntu3) ...
+Setting up ocl-icd-libopencl1:amd64 (2.2.14-3) ...
+Setting up libpsm2-2 (11.2.185-1) ...
+Setting up openmpi-common (4.1.2-2ubuntu1) ...
+Setting up libboost-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libboost-math1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libmkl-vml-avx512-mic:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libpsm-infinipath1 (3.3+20.604758e7-6.1) ...
+update-alternatives: using /usr/lib/libpsm1/libpsm_infinipath.so.1.16 to provide /usr/lib/x86_64-linux-gnu/libpsm_infinipath.so.1 (libpsm_infinipath.so.1) in auto mode
+Setting up libboost-filesystem1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up nlohmann-json3-dev (3.10.5-2) ...
+Setting up libmkl-def:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libboost-date-time1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libmkl-vml-mc3:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libboost-python1.74.0 (1.74.0-14ubuntu3) ...
+Setting up libboost-fiber1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-stacktrace1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-test1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-timer1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libmkl-vml-def:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libmkl-vml-mc2:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libboost-filesystem-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libblas-dev:amd64 (3.10.0-2ubuntu1) ...
+update-alternatives: using /usr/lib/x86_64-linux-gnu/blas/libblas.so to provide /usr/lib/x86_64-linux-gnu/libblas.so (libblas.so-x86_64-linux-gnu) in auto mode
+Setting up libgoogle-perftools4:amd64 (2.9.1-0ubuntu3) ...
+Setting up libmkl-avx:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libboost-thread1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libmkl-gf-lp64:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libicu70:amd64 (70.1-2ubuntu1.1) ...
+Setting up libboost-numpy1.74.0 (1.74.0-14ubuntu3) ...
+Setting up libevent-pthreads-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+Setting up libmkl-sequential:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libmkl-intel-thread:amd64 (2020.4.304-2ubuntu3) ...
+Setting up automake (1:1.16.5-1.3) ...
+update-alternatives: using /usr/bin/automake-1.16 to provide /usr/bin/automake (automake) in auto mode
+Setting up libmkl-gf-ilp64:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libmkl-vml-avx2:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libfabric1:amd64 (1.11.0-3) ...
+Setting up libmkl-mc3:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libevent-extra-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+Setting up libucx0:amd64 (1.12.1~rc2-1) ...
+Setting up liblapack3:amd64 (3.10.0-2ubuntu1) ...
+update-alternatives: using /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3 to provide /usr/lib/x86_64-linux-gnu/liblapack.so.3 (liblapack.so.3-x86_64-linux-gnu) in auto mode
+Setting up libmkl-intel-ilp64:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libunwind-dev:amd64 (1.3.2-2build2.1) ...
+Setting up libmkl-intel-lp64:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libmkl-vml-avx:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libtool (2.4.6-15build2) ...
+Setting up libboost-container1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-chrono-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libgfortran-11-dev:amd64 (11.4.0-1ubuntu1~22.04.3) ...
+Setting up libmkl-pgi-thread:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libboost-math-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libboost-coroutine1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libgoogle-perftools-dev:amd64 (2.9.1-0ubuntu3) ...
+Setting up libmkl-core:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libboost-system-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libevent-openssl-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+Setting up libboost-tools-dev (1.74.0.3ubuntu7) ...
+Setting up libhwloc-plugins:amd64 (2.7.0-2ubuntu1) ...
+Setting up libboost-nowide-dev (1.74.0.3ubuntu7) ...
+Setting up libboost-container-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libboost-python1.74-dev (1.74.0-14ubuntu3) ...
+Setting up libboost-python-dev (1.74.0.3ubuntu7) ...
+Setting up libmkl-meta-computational:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libboost-test-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libnl-route-3-dev:amd64 (3.5.0-0.1) ...
+Setting up libltdl-dev:amd64 (2.4.6-15build2) ...
+Setting up libmkl-computational-dev:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libboost-regex1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libevent-dev (2.1.12-stable-1ubuntu0.3) ...
+Setting up liblapack-dev:amd64 (3.10.0-2ubuntu1) ...
+update-alternatives: using /usr/lib/x86_64-linux-gnu/lapack/liblapack.so to provide /usr/lib/x86_64-linux-gnu/liblapack.so (liblapack.so-x86_64-linux-gnu) in auto mode
+Setting up libboost-random1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-timer1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-numpy1.74-dev (1.74.0-14ubuntu3) ...
+Setting up libboost-graph1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up icu-devtools (70.1-2ubuntu1.1) ...
+Setting up gfortran-11 (11.4.0-1ubuntu1~22.04.3) ...
+Setting up libboost-serialization1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-wave1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-stacktrace-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libhwloc-dev:amd64 (2.7.0-2ubuntu1) ...
+Setting up libboost-locale1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libmkl-meta-interface:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libicu-dev:amd64 (70.1-2ubuntu1.1) ...
+Setting up libboost-timer-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libboost-type-erasure1.74.0:amd64 (1.74.0-14ubuntu3) ...
+Setting up libmkl-meta-threading:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libboost-log1.74.0 (1.74.0-14ubuntu3) ...
+Setting up libboost-wave1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libpmix2:amd64 (4.1.2-2ubuntu1) ...
+Setting up libopenmpi3:amd64 (4.1.2-2ubuntu1) ...
+Setting up libboost-mpi1.74.0 (1.74.0-14ubuntu3) ...
+Setting up libboost-random-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libboost-wave-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libmkl-rt:amd64 (2020.4.304-2ubuntu3) ...
+update-alternatives: using /usr/lib/x86_64-linux-gnu/libmkl_rt.so to provide /usr/lib/x86_64-linux-gnu/libblas64.so.3 (libblas64.so.3-x86_64-linux-gnu) in auto mode
+update-alternatives: using /usr/lib/x86_64-linux-gnu/libmkl_rt.so to provide /usr/lib/x86_64-linux-gnu/liblapack64.so.3 (liblapack64.so.3-x86_64-linux-gnu) in auto mode
+Unselecting MKL if they were previously selected.
+Setting up libibverbs-dev:amd64 (39.0-1) ...
+Setting up libmkl-threading-dev:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libboost-date-time1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libmkl-interface-dev:amd64 (2020.4.304-2ubuntu3) ...
+Setting up libboost-numpy-dev (1.74.0.3ubuntu7) ...
+Setting up libboost-serialization-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libboost-date-time-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libboost-regex1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-thread1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libmkl-dev:amd64 (2020.4.304-2ubuntu3) ...
+update-alternatives: using /usr/lib/x86_64-linux-gnu/libmkl_rt.so to provide /usr/lib/x86_64-linux-gnu/libblas64.so (libblas64.so-x86_64-linux-gnu) in auto mode
+update-alternatives: using /usr/lib/x86_64-linux-gnu/libmkl_rt.so to provide /usr/lib/x86_64-linux-gnu/liblapack64.so (liblapack64.so-x86_64-linux-gnu) in auto mode
+Unselecting MKL if they were previously selected.
+Setting up libboost-graph-parallel1.74.0 (1.74.0-14ubuntu3) ...
+Setting up libboost-regex-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libpmix-dev:amd64 (4.1.2-2ubuntu1) ...
+Setting up openmpi-bin (4.1.2-2ubuntu1) ...
+update-alternatives: using /usr/bin/mpirun.openmpi to provide /usr/bin/mpirun (mpirun) in auto mode
+update-alternatives: using /usr/bin/mpicc.openmpi to provide /usr/bin/mpicc (mpi) in auto mode
+Setting up libboost-thread-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libboost-log1.74-dev (1.74.0-14ubuntu3) ...
+Setting up mpi-default-bin (1.14) ...
+Setting up libboost-context1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-iostreams1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-fiber1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-type-erasure1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-graph1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libmkl-full-dev (2020.4.304-2ubuntu3) ...
+Setting up libboost-locale1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-graph-parallel1.74-dev (1.74.0-14ubuntu3) ...
+Setting up libboost-coroutine1.74-dev:amd64 (1.74.0-14ubuntu3) ...
+Setting up libboost-coroutine-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libopenmpi-dev:amd64 (4.1.2-2ubuntu1) ...
+update-alternatives: using /usr/lib/x86_64-linux-gnu/openmpi/include to provide /usr/include/x86_64-linux-gnu/mpi (mpi-x86_64-linux-gnu) in auto mode
+Setting up libboost-log-dev (1.74.0.3ubuntu7) ...
+Setting up libboost-fiber-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libboost-graph-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libboost-mpi-python1.74.0 (1.74.0-14ubuntu3) ...
+Setting up libboost-locale-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libboost-context-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libboost-iostreams-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libboost-type-erasure-dev:amd64 (1.74.0.3ubuntu7) ...
+Setting up libboost-graph-parallel-dev (1.74.0.3ubuntu7) ...
+Setting up mpi-default-dev (1.14) ...
+Setting up libboost-mpi1.74-dev (1.74.0-14ubuntu3) ...
+Setting up libboost-mpi-python1.74-dev (1.74.0-14ubuntu3) ...
+Setting up libboost-mpi-python-dev (1.74.0.3ubuntu7) ...
+Setting up libboost-mpi-dev (1.74.0.3ubuntu7) ...
+Setting up libboost-all-dev (1.74.0.3ubuntu7) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.18) ...
+Processing triggers for man-db (2.10.2-1) ...
+Processing triggers for install-info (6.8-4build1) ...
+
+Running kernel seems to be up-to-date.
+
+The processor microcode seems to be up-to-date.
+
+Services to be restarted:
+ systemctl restart packagekit.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
++ sudo pip3 install --break-system-packages 'cmake>=3.29,<4'
++ sudo pip3 install 'cmake>=3.29,<4'
+Collecting cmake<4,>=3.29
+  Downloading cmake-3.31.10-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (27.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 27.8/27.8 MB 24.5 MB/s eta 0:00:00
+Installing collected packages: cmake
+Successfully installed cmake-3.31.10
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
++ hash -r
++ cmake --version
+cmake version 3.31.10
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
++ mkdir -p /home/cc/workspace
++ cd /home/cc/workspace
++ '[' -d libzmq ']'
++ git clone --depth 1 https://github.com/zeromq/libzmq/
+Cloning into 'libzmq'...
++ cd libzmq
++ ./autogen.sh
+autoreconf: export WARNINGS=
+autoreconf: Entering directory '.'
+autoreconf: configure.ac: not using Gettext
+autoreconf: running: aclocal -I config --force -I config
+autoreconf: configure.ac: tracing
+autoreconf: running: libtoolize --copy --force
+libtoolize: putting auxiliary files in AC_CONFIG_AUX_DIR, 'config'.
+libtoolize: copying file 'config/ltmain.sh'
+libtoolize: putting macros in AC_CONFIG_MACRO_DIRS, 'config'.
+libtoolize: copying file 'config/libtool.m4'
+libtoolize: copying file 'config/ltoptions.m4'
+libtoolize: copying file 'config/ltsugar.m4'
+libtoolize: copying file 'config/ltversion.m4'
+libtoolize: copying file 'config/lt~obsolete.m4'
+autoreconf: configure.ac: not using Intltool
+autoreconf: configure.ac: not using Gtkdoc
+autoreconf: running: aclocal -I config --force -I config
+autoreconf: running: /usr/bin/autoconf --include=config --force
+configure.ac:69: warning: The macro `AC_PROG_CC_C99' is obsolete.
+configure.ac:69: You should run autoupdate.
+./lib/autoconf/c.m4:1659: AC_PROG_CC_C99 is expanded from...
+lib/m4sugar/m4sh.m4:692: _AS_IF_ELSE is expanded from...
+lib/m4sugar/m4sh.m4:699: AS_IF is expanded from...
+m4/ax_check_compile_flag.m4:60: AX_CHECK_COMPILE_FLAG is expanded from...
+configure.ac:69: the top level
+configure.ac:80: warning: The macro `AC_LIBTOOL_WIN32_DLL' is obsolete.
+configure.ac:80: You should run autoupdate.
+config/ltoptions.m4:148: AC_LIBTOOL_WIN32_DLL is expanded from...
+configure.ac:80: the top level
+configure.ac:80: warning: AC_LIBTOOL_WIN32_DLL: Remove this warning and the call to _LT_SET_OPTION when you
+configure.ac:80: put the 'win32-dll' option into LT_INIT's first parameter.
+./lib/autoconf/general.m4:2434: AC_DIAGNOSE is expanded from...
+config/ltoptions.m4:148: AC_LIBTOOL_WIN32_DLL is expanded from...
+configure.ac:80: the top level
+configure.ac:81: warning: The macro `AC_PROG_LIBTOOL' is obsolete.
+configure.ac:81: You should run autoupdate.
+config/libtool.m4:99: AC_PROG_LIBTOOL is expanded from...
+configure.ac:81: the top level
+configure.ac:470: warning: The macro `AC_HEADER_STDC' is obsolete.
+configure.ac:470: You should run autoupdate.
+./lib/autoconf/headers.m4:704: AC_HEADER_STDC is expanded from...
+configure.ac:470: the top level
+configure.ac:499: warning: The macro `AC_TRY_RUN' is obsolete.
+configure.ac:499: You should run autoupdate.
+./lib/autoconf/general.m4:2997: AC_TRY_RUN is expanded from...
+lib/m4sugar/m4sh.m4:692: _AS_IF_ELSE is expanded from...
+lib/m4sugar/m4sh.m4:699: AS_IF is expanded from...
+./lib/autoconf/general.m4:2249: AC_CACHE_VAL is expanded from...
+./lib/autoconf/general.m4:2270: AC_CACHE_CHECK is expanded from...
+acinclude.m4:645: LIBZMQ_CHECK_EVENTFD_CLOEXEC is expanded from...
+lib/m4sugar/m4sh.m4:699: AS_IF is expanded from...
+./lib/autoconf/headers.m4:89: _AC_CHECK_HEADER_COMPILE is expanded from...
+./lib/autoconf/headers.m4:56: AC_CHECK_HEADER is expanded from...
+lib/m4sugar/m4sh.m4:651: AS_FOR is expanded from...
+./lib/autoconf/headers.m4:217: AC_CHECK_HEADERS is expanded from...
+configure.ac:499: the top level
+configure.ac:553: warning: The macro `AC_HEADER_TIME' is obsolete.
+configure.ac:553: You should run autoupdate.
+./lib/autoconf/headers.m4:743: AC_HEADER_TIME is expanded from...
+configure.ac:553: the top level
+configure.ac:838: warning: The macro `AC_TYPE_SIGNAL' is obsolete.
+configure.ac:838: You should run autoupdate.
+./lib/autoconf/types.m4:776: AC_TYPE_SIGNAL is expanded from...
+configure.ac:838: the top level
+configure.ac:993: warning: The macro `AC_TRY_RUN' is obsolete.
+configure.ac:993: You should run autoupdate.
+./lib/autoconf/general.m4:2997: AC_TRY_RUN is expanded from...
+lib/m4sugar/m4sh.m4:692: _AS_IF_ELSE is expanded from...
+lib/m4sugar/m4sh.m4:699: AS_IF is expanded from...
+./lib/autoconf/general.m4:2249: AC_CACHE_VAL is expanded from...
+./lib/autoconf/general.m4:2270: AC_CACHE_CHECK is expanded from...
+acinclude.m4:596: LIBZMQ_CHECK_SOCK_CLOEXEC is expanded from...
+configure.ac:993: the top level
+configure.ac:999: warning: The macro `AC_TRY_RUN' is obsolete.
+configure.ac:999: You should run autoupdate.
+./lib/autoconf/general.m4:2997: AC_TRY_RUN is expanded from...
+lib/m4sugar/m4sh.m4:692: _AS_IF_ELSE is expanded from...
+lib/m4sugar/m4sh.m4:699: AS_IF is expanded from...
+./lib/autoconf/general.m4:2249: AC_CACHE_VAL is expanded from...
+./lib/autoconf/general.m4:2270: AC_CACHE_CHECK is expanded from...
+acinclude.m4:620: LIBZMQ_CHECK_O_CLOEXEC is expanded from...
+configure.ac:999: the top level
+configure.ac:1005: warning: The macro `AC_TRY_RUN' is obsolete.
+configure.ac:1005: You should run autoupdate.
+./lib/autoconf/general.m4:2997: AC_TRY_RUN is expanded from...
+lib/m4sugar/m4sh.m4:692: _AS_IF_ELSE is expanded from...
+lib/m4sugar/m4sh.m4:699: AS_IF is expanded from...
+./lib/autoconf/general.m4:2249: AC_CACHE_VAL is expanded from...
+./lib/autoconf/general.m4:2270: AC_CACHE_CHECK is expanded from...
+acinclude.m4:702: LIBZMQ_CHECK_SO_BINDTODEVICE is expanded from...
+configure.ac:1005: the top level
+configure.ac:1012: warning: The macro `AC_TRY_RUN' is obsolete.
+configure.ac:1012: You should run autoupdate.
+./lib/autoconf/general.m4:2997: AC_TRY_RUN is expanded from...
+lib/m4sugar/m4sh.m4:692: _AS_IF_ELSE is expanded from...
+lib/m4sugar/m4sh.m4:699: AS_IF is expanded from...
+./lib/autoconf/general.m4:2249: AC_CACHE_VAL is expanded from...
+./lib/autoconf/general.m4:2270: AC_CACHE_CHECK is expanded from...
+acinclude.m4:729: LIBZMQ_CHECK_SO_KEEPALIVE is expanded from...
+configure.ac:1012: the top level
+configure.ac:1018: warning: The macro `AC_TRY_RUN' is obsolete.
+configure.ac:1018: You should run autoupdate.
+./lib/autoconf/general.m4:2997: AC_TRY_RUN is expanded from...
+lib/m4sugar/m4sh.m4:692: _AS_IF_ELSE is expanded from...
+lib/m4sugar/m4sh.m4:699: AS_IF is expanded from...
+./lib/autoconf/general.m4:2249: AC_CACHE_VAL is expanded from...
+./lib/autoconf/general.m4:2270: AC_CACHE_CHECK is expanded from...
+acinclude.m4:756: LIBZMQ_CHECK_TCP_KEEPCNT is expanded from...
+configure.ac:1018: the top level
+configure.ac:1024: warning: The macro `AC_TRY_RUN' is obsolete.
+configure.ac:1024: You should run autoupdate.
+./lib/autoconf/general.m4:2997: AC_TRY_RUN is expanded from...
+lib/m4sugar/m4sh.m4:692: _AS_IF_ELSE is expanded from...
+lib/m4sugar/m4sh.m4:699: AS_IF is expanded from...
+./lib/autoconf/general.m4:2249: AC_CACHE_VAL is expanded from...
+./lib/autoconf/general.m4:2270: AC_CACHE_CHECK is expanded from...
+acinclude.m4:786: LIBZMQ_CHECK_TCP_KEEPIDLE is expanded from...
+configure.ac:1024: the top level
+configure.ac:1030: warning: The macro `AC_TRY_RUN' is obsolete.
+configure.ac:1030: You should run autoupdate.
+./lib/autoconf/general.m4:2997: AC_TRY_RUN is expanded from...
+lib/m4sugar/m4sh.m4:692: _AS_IF_ELSE is expanded from...
+lib/m4sugar/m4sh.m4:699: AS_IF is expanded from...
+./lib/autoconf/general.m4:2249: AC_CACHE_VAL is expanded from...
+./lib/autoconf/general.m4:2270: AC_CACHE_CHECK is expanded from...
+acinclude.m4:816: LIBZMQ_CHECK_TCP_KEEPINTVL is expanded from...
+configure.ac:1030: the top level
+configure.ac:1036: warning: The macro `AC_TRY_RUN' is obsolete.
+configure.ac:1036: You should run autoupdate.
+./lib/autoconf/general.m4:2997: AC_TRY_RUN is expanded from...
+lib/m4sugar/m4sh.m4:692: _AS_IF_ELSE is expanded from...
+lib/m4sugar/m4sh.m4:699: AS_IF is expanded from...
+./lib/autoconf/general.m4:2249: AC_CACHE_VAL is expanded from...
+./lib/autoconf/general.m4:2270: AC_CACHE_CHECK is expanded from...
+acinclude.m4:846: LIBZMQ_CHECK_TCP_KEEPALIVE is expanded from...
+configure.ac:1036: the top level
+configure.ac:1042: warning: The macro `AC_TRY_RUN' is obsolete.
+configure.ac:1042: You should run autoupdate.
+./lib/autoconf/general.m4:2997: AC_TRY_RUN is expanded from...
+lib/m4sugar/m4sh.m4:692: _AS_IF_ELSE is expanded from...
+lib/m4sugar/m4sh.m4:699: AS_IF is expanded from...
+./lib/autoconf/general.m4:2249: AC_CACHE_VAL is expanded from...
+./lib/autoconf/general.m4:2270: AC_CACHE_CHECK is expanded from...
+acinclude.m4:876: LIBZMQ_CHECK_SO_PRIORITY is expanded from...
+configure.ac:1042: the top level
+configure.ac:1048: warning: The macro `AC_TRY_RUN' is obsolete.
+configure.ac:1048: You should run autoupdate.
+./lib/autoconf/general.m4:2997: AC_TRY_RUN is expanded from...
+lib/m4sugar/m4sh.m4:692: _AS_IF_ELSE is expanded from...
+lib/m4sugar/m4sh.m4:699: AS_IF is expanded from...
+./lib/autoconf/general.m4:2249: AC_CACHE_VAL is expanded from...
+./lib/autoconf/general.m4:2270: AC_CACHE_CHECK is expanded from...
+acinclude.m4:903: LIBZMQ_CHECK_GETRANDOM is expanded from...
+configure.ac:1048: the top level
+autoreconf: running: /usr/bin/autoheader --include=config --force
+autoreconf: running: automake --add-missing --copy --force-missing
+configure.ac:68: installing 'config/compile'
+configure.ac:79: installing 'config/config.guess'
+configure.ac:79: installing 'config/config.sub'
+configure.ac:14: installing 'config/install-sh'
+configure.ac:14: installing 'config/missing'
+Makefile.am: installing 'config/depcomp'
+parallel-tests: installing 'config/test-driver'
+autoreconf: Leaving directory '.'
++ ./configure --prefix=/usr/local --enable-drafts
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking whether UID '1000' is supported by ustar format... yes
+checking whether GID '1000' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking whether to enable maintainer-specific portions of Makefiles... yes
+checking whether make supports nested variables... (cached) yes
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking whether C compiler accepts -std=c11... yes
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... none needed
+checking dependency style of g++... gcc3
+checking for a sed that does not truncate output... /usr/bin/sed
+checking whether to build with code coverage support... no
+checking for a sed that does not truncate output... (cached) /usr/bin/sed
+checking for gawk... (cached) gawk
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking how to print strings... printf
+checking for a sed that does not truncate output... (cached) /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... dlltool
+checking how to associate runtime and link libraries... printf %s\n
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking for ranlib... ranlib
+checking command to parse /usr/bin/nm -B output from gcc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... mt
+checking if mt is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... yes
+checking how to run the C++ preprocessor... g++ -E
+checking for ld used by g++... /usr/bin/ld -m elf_x86_64
+checking if the linker (/usr/bin/ld -m elf_x86_64) is GNU ld... yes
+checking whether the g++ linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking for g++ option to produce PIC... -fPIC -DPIC
+checking if g++ PIC flag -fPIC -DPIC works... yes
+checking if g++ static flag -static works... yes
+checking if g++ supports -c -o file.o... yes
+checking if g++ supports -c -o file.o... (cached) yes
+checking whether the g++ linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking dynamic linker characteristics... (cached) GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking for valgrind... no
+checking linker version script flag... --version-script
+checking if version scripts can use complex wildcards... yes
+checking for working posix_memalign... yes
+checking whether g++ supports C++11 features by default... yes
+checking whether the C compiler works... yes
+checking whether we are using Intel C compiler... no
+checking whether we are using Sun Studio C compiler... no
+checking whether we are using clang C compiler... no
+checking whether we are using gcc >= 4 C compiler... yes
+checking whether the C++ compiler works... yes
+checking whether we are using Intel C++ compiler... no
+checking whether we are using Sun Studio C++ compiler... no
+checking whether we are using clang C++ compiler... no
+checking whether we are using gcc >= 4 C++ compiler... yes
+checking whether to enable debugging information... no
+checking whether to enable code coverage... no
+checking if TIPC is available and supports nonblocking connect... yes
+checking if vsock is available ... yes
+checking whether to enable TSan... no
+checking whether to enable ASan... no
+checking for pthread_create in -lpthread... yes
+checking for clock_gettime in -lrt... yes
+checking whether C++ compiler supports -fvisibility=hidden... yes
+checking whether C++ compiler supports dso visibility... yes
+checking for asciidoctor... no
+configure: WARNING: You are building an unreleased version of 0MQ and asciidoctor is not installed.
+configure: WARNING: Documentation will not be built and manual pages will not be installed.
+checking whether to build documentation... no
+checking whether to install manpages... no
+configure: Choosing I/O thread polling system from 'kqueue epoll devpoll pollset poll select'...
+configure: Using 'epoll' I/O thread polling system with CLOEXEC
+configure: Using 'poll' zmq_poll(er)_* API polling system
+configure: Building with zmq_ppoll
+checking for getconf... getconf
+configure: Using "64" bytes alignment for lock-free data structures
+checking for condition_variable... yes
+configure: Using "auto" condition variable implementation.
+checking for egrep... (cached) /usr/bin/grep -E
+checking for errno.h... yes
+checking for time.h... yes
+checking for unistd.h... (cached) yes
+checking for limits.h... yes
+checking for stddef.h... yes
+checking for stdlib.h... (cached) yes
+checking for string.h... (cached) yes
+checking for arpa/inet.h... yes
+checking for netinet/tcp.h... yes
+checking for netinet/in.h... yes
+checking for sys/socket.h... yes
+checking for sys/time.h... yes
+checking for ifaddrs.h... yes
+checking for sys/uio.h... yes
+checking for sys/eventfd.h... yes
+checking whether EFD_CLOEXEC is supported... yes
+checking for g++ options needed to detect all undeclared functions... none needed
+checking whether SO_PEERCRED is declared... yes
+checking whether LOCAL_PEERCRED is declared... no
+checking for _Bool... no
+checking for stdbool.h that conforms to C99... yes
+checking for an ANSI C-conforming const... yes
+checking for inline... inline
+checking for size_t... yes
+checking for ssize_t... yes
+checking for sys/time.h... (cached) yes
+checking for uint32_t... yes
+checking for working volatile... yes
+configure: Using built-in SHA1
+checking "with_norm_ext = no"... no
+checking how to enable additional warnings for C++ compiler... -Wall
+checking how to turn warnings to errors in C++ compiler... -Werror
+checking how to enable strict standards compliance in C++ compiler... -pedantic
+checking whether C++ compiler accepts -Watomic-alignment... no
+checking whether compiler supports __atomic_Xxx intrinsics... yes
+checking return type of signal handlers... void
+checking for perror... yes
+checking for gettimeofday... yes
+checking for clock_gettime... yes
+checking for memset... no
+checking for socket... yes
+checking for getifaddrs... yes
+checking for freeifaddrs... yes
+checking for mkdtemp... yes
+checking for accept4... yes
+checking for alloca.h... yes
+checking whether fork is available... yes
+checking whether strnlen is available... yes
+checking whether if_nametoindex is available... yes
+checking for libbsd... no
+configure: WARNING: Cannot find libbsd
+checking whether strlcpy is available... no
+checking whether signature of pthread_setname_np() has 1 argument... no
+checking whether signature of pthread_setname_np() has 2 arguments... yes
+checking whether signature of pthread_setname_np() has 3 arguments... no
+checking whether pthread_set_name_np() exists... no
+checking whether pthread_setaffinity_np() exists... no
+checking whether SOCK_CLOEXEC is supported... yes
+checking whether O_CLOEXEC is supported... yes
+checking whether SO_BINDTODEVICE is supported... yes
+checking whether SO_KEEPALIVE is supported... yes
+checking whether TCP_KEEPCNT is supported... yes
+checking whether TCP_KEEPIDLE is supported... yes
+checking whether TCP_KEEPINTVL is supported... yes
+checking whether TCP_KEEPALIVE is supported... no
+checking whether SO_PRIORITY is supported... yes
+checking whether getrandom is supported... yes
+checking for ./.git... yes
+configure: Building stable and legacy API + draft API
+checking for libunwind... yes
+checking for dladdr in -ldl... yes
+configure: Using radix tree implementation to manage subscriptions
+checking for clang-format... no
+checking whether C compiler accepts -Wtautological-constant-compare... no
+checking whether C++ compiler accepts -Wtautological-constant-compare... no
+checking whether C compiler accepts -ffat-lto-objects... yes
+checking whether C++ compiler accepts -ffat-lto-objects... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating src/libzmq.pc
+config.status: creating doc/Makefile
+config.status: creating builds/Makefile
+config.status: creating builds/deprecated-msvc/Makefile
+config.status: creating src/platform.hpp
+config.status: executing depfiles commands
+config.status: executing libtool commands
++ make -j48
+Making all in doc
+make[1]: Entering directory '/home/cc/workspace/libzmq/doc'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/home/cc/workspace/libzmq/doc'
+make[1]: Entering directory '/home/cc/workspace/libzmq'
+  CXX      perf/local_lat.o
+  CXX      src/libzmq_la-address.lo
+  CXX      src/libzmq_la-channel.lo
+  CXX      src/libzmq_la-clock.lo
+  CXX      src/libzmq_la-client.lo
+  CXX      src/libzmq_la-ctx.lo
+  CXX      src/libzmq_la-curve_client.lo
+  CXX      src/libzmq_la-curve_mechanism_base.lo
+  CXX      src/libzmq_la-curve_server.lo
+  CXX      src/libzmq_la-dealer.lo
+  CXX      src/libzmq_la-devpoll.lo
+  CXX      src/libzmq_la-dgram.lo
+  CXX      src/libzmq_la-endpoint.lo
+  CXX      src/libzmq_la-epoll.lo
+  CXX      src/libzmq_la-dish.lo
+  CXX      src/libzmq_la-dist.lo
+  CXX      src/libzmq_la-err.lo
+  CXX      src/libzmq_la-fq.lo
+  CXX      src/libzmq_la-gather.lo
+  CXX      src/libzmq_la-gssapi_mechanism_base.lo
+  CXX      src/libzmq_la-gssapi_client.lo
+  CXX      src/libzmq_la-gssapi_server.lo
+  CXX      src/libzmq_la-io_object.lo
+  CXX      src/libzmq_la-io_thread.lo
+  CXX      src/libzmq_la-ip.lo
+  CXX      src/libzmq_la-ip_resolver.lo
+  CXX      src/libzmq_la-ipc_address.lo
+  CXX      src/libzmq_la-ipc_connecter.lo
+  CXX      src/libzmq_la-ipc_listener.lo
+  CXX      src/libzmq_la-kqueue.lo
+  CXX      src/libzmq_la-lb.lo
+  CXX      src/libzmq_la-mailbox_safe.lo
+  CXX      src/libzmq_la-mailbox.lo
+  CXX      src/libzmq_la-mechanism.lo
+  CXX      src/libzmq_la-mechanism_base.lo
+  CXX      src/libzmq_la-metadata.lo
+  CXX      src/libzmq_la-msg.lo
+  CXX      src/libzmq_la-mtrie.lo
+  CXX      src/libzmq_la-norm_engine.lo
+  CXX      src/libzmq_la-null_mechanism.lo
+  CXX      src/libzmq_la-object.lo
+  CXX      src/libzmq_la-options.lo
+  CXX      src/libzmq_la-own.lo
+  CXX      src/libzmq_la-pair.lo
+  CXX      src/libzmq_la-peer.lo
+  CXX      src/libzmq_la-pgm_sender.lo
+  CXX      src/libzmq_la-pgm_socket.lo
+  CXX      src/libzmq_la-pgm_receiver.lo
+  CXX      src/libzmq_la-pipe.lo
+  CXX      src/libzmq_la-plain_client.lo
+  CXX      src/libzmq_la-plain_server.lo
+  CXX      src/libzmq_la-poll.lo
+  CXX      src/libzmq_la-poller_base.lo
+  CXX      src/libzmq_la-polling_util.lo
+  CXX      src/libzmq_la-pollset.lo
+  CXX      src/libzmq_la-precompiled.lo
+  CXX      src/libzmq_la-proxy.lo
+  CXX      src/libzmq_la-pub.lo
+  CXX      src/libzmq_la-pull.lo
+  CXX      src/libzmq_la-push.lo
+  CXX      src/libzmq_la-radio.lo
+  CXX      src/libzmq_la-radix_tree.lo
+  CXX      src/libzmq_la-random.lo
+  CXX      src/libzmq_la-raw_decoder.lo
+  CXX      src/libzmq_la-raw_encoder.lo
+  CXX      src/libzmq_la-raw_engine.lo
+  CXX      src/libzmq_la-reaper.lo
+  CXX      src/libzmq_la-rep.lo
+  CXX      src/libzmq_la-req.lo
+  CXX      src/libzmq_la-router.lo
+  CXX      src/libzmq_la-scatter.lo
+  CXX      src/libzmq_la-select.lo
+  CXX      src/libzmq_la-server.lo
+  CXX      src/libzmq_la-session_base.lo
+  CXX      src/libzmq_la-signaler.lo
+  CXX      src/libzmq_la-socket_base.lo
+  CXX      src/libzmq_la-socks.lo
+  CXX      src/libzmq_la-socks_connecter.lo
+  CXX      src/libzmq_la-stream.lo
+  CXX      src/libzmq_la-stream_connecter_base.lo
+  CXX      src/libzmq_la-stream_listener_base.lo
+  CXX      src/libzmq_la-stream_engine_base.lo
+  CXX      src/libzmq_la-sub.lo
+  CXX      src/libzmq_la-tcp.lo
+  CXX      src/libzmq_la-tcp_address.lo
+  CXX      src/libzmq_la-tcp_connecter.lo
+  CXX      src/libzmq_la-tcp_listener.lo
+  CXX      src/libzmq_la-thread.lo
+  CXX      src/libzmq_la-timers.lo
+  CXX      src/libzmq_la-tipc_address.lo
+  CXX      src/libzmq_la-tipc_connecter.lo
+  CXX      src/libzmq_la-tipc_listener.lo
+  CXX      src/libzmq_la-trie.lo
+  CXX      src/libzmq_la-udp_address.lo
+  CXX      src/libzmq_la-udp_engine.lo
+  CXX      src/libzmq_la-v1_decoder.lo
+  CXX      src/libzmq_la-v2_decoder.lo
+  CXX      src/libzmq_la-v1_encoder.lo
+  CXX      src/libzmq_la-v2_encoder.lo
+  CXX      src/libzmq_la-v3_1_encoder.lo
+  CXX      src/libzmq_la-vmci.lo
+  CXX      src/libzmq_la-vmci_address.lo
+  CXX      src/libzmq_la-vmci_connecter.lo
+  CXX      src/libzmq_la-vmci_listener.lo
+  CXX      src/libzmq_la-vsock_address.lo
+  CXX      src/libzmq_la-vsock_connecter.lo
+  CXX      src/libzmq_la-vsock_listener.lo
+  CXX      src/libzmq_la-xpub.lo
+  CXX      src/libzmq_la-xsub.lo
+  CXX      src/libzmq_la-zmq.lo
+  CXX      src/libzmq_la-zmq_utils.lo
+  CXX      src/libzmq_la-decoder_allocators.lo
+  CXX      src/libzmq_la-socket_poller.lo
+  CXX      src/libzmq_la-zap_client.lo
+  CXX      src/libzmq_la-zmtp_engine.lo
+  CXX      src/libzmq_la-ws_address.lo
+  CXX      src/libzmq_la-wss_address.lo
+  CXX      src/libzmq_la-ws_connecter.lo
+  CXX      src/libzmq_la-ws_decoder.lo
+  CXX      src/libzmq_la-ws_encoder.lo
+  CXX      src/libzmq_la-ws_engine.lo
+  CXX      src/libzmq_la-ws_listener.lo
+  CC       external/sha1/src_libzmq_la-sha1.lo
+  CXX      perf/remote_lat.o
+  CXX      perf/local_thr.o
+  CXX      perf/remote_thr.o
+  CXX      perf/inproc_lat.o
+  CXX      perf/inproc_thr.o
+  CXX      perf/proxy_thr.o
+  CXX      perf/benchmark_radix_tree-benchmark_radix_tree.o
+  CC       external/unity/unity.o
+  CXX      tests/libtestutil_a-testutil.o
+  CXX      tests/libtestutil_a-testutil_monitoring.o
+  CXX      tests/libtestutil_a-testutil_security.o
+  CXX      tests/libtestutil_a-testutil_unity.o
+  AR       tests/libtestutil.a
+ar: `u' modifier ignored since `D' is the default (see `U')
+  AR       external/unity/libunity.a
+ar: `u' modifier ignored since `D' is the default (see `U')
+  CXXLD    src/libzmq.la
+  CXXLD    perf/local_lat
+  CXXLD    perf/remote_lat
+  CXXLD    perf/remote_thr
+  CXXLD    perf/local_thr
+  CXXLD    perf/inproc_lat
+  CXXLD    perf/proxy_thr
+  CXXLD    perf/benchmark_radix_tree
+  CXXLD    perf/inproc_thr
+make[1]: Leaving directory '/home/cc/workspace/libzmq'
++ sudo make install
+Making install in doc
+make[1]: Entering directory '/home/cc/workspace/libzmq/doc'
+make[2]: Entering directory '/home/cc/workspace/libzmq/doc'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Leaving directory '/home/cc/workspace/libzmq/doc'
+make[1]: Leaving directory '/home/cc/workspace/libzmq/doc'
+make[1]: Entering directory '/home/cc/workspace/libzmq'
+make[2]: Entering directory '/home/cc/workspace/libzmq'
+ /usr/bin/mkdir -p '/usr/local/lib'
+ /bin/bash ./libtool   --mode=install /usr/bin/install -c   src/libzmq.la '/usr/local/lib'
+libtool: install: /usr/bin/install -c src/.libs/libzmq.so.5.2.6 /usr/local/lib/libzmq.so.5.2.6
+libtool: install: (cd /usr/local/lib && { ln -s -f libzmq.so.5.2.6 libzmq.so.5 || { rm -f libzmq.so.5 && ln -s libzmq.so.5.2.6 libzmq.so.5; }; })
+libtool: install: (cd /usr/local/lib && { ln -s -f libzmq.so.5.2.6 libzmq.so || { rm -f libzmq.so && ln -s libzmq.so.5.2.6 libzmq.so; }; })
+libtool: install: /usr/bin/install -c src/.libs/libzmq.lai /usr/local/lib/libzmq.la
+libtool: install: /usr/bin/install -c src/.libs/libzmq.a /usr/local/lib/libzmq.a
+libtool: install: chmod 644 /usr/local/lib/libzmq.a
+libtool: install: ranlib /usr/local/lib/libzmq.a
+libtool: finish: PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin:/sbin" ldconfig -n /usr/local/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/local/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+ /usr/bin/mkdir -p '/usr/local/include'
+ /usr/bin/install -c -m 644 include/zmq.h include/zmq_utils.h '/usr/local/include'
+ /usr/bin/mkdir -p '/usr/local/lib/pkgconfig'
+ /usr/bin/install -c -m 644 src/libzmq.pc '/usr/local/lib/pkgconfig'
+make[2]: Leaving directory '/home/cc/workspace/libzmq'
+make[1]: Leaving directory '/home/cc/workspace/libzmq'
++ sudo ldconfig
++ cd /home/cc/workspace
++ '[' -d parlaylib ']'
++ git clone --depth 1 https://github.com/cmuparlay/parlaylib
+Cloning into 'parlaylib'...
++ cd parlaylib
++ mkdir -p build
++ cd build
++ cmake ..
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- No build type specified. Defaulted to DEBUG.
+-- To specify a build type, add -DCMAKE_BUILD_TYPE=<DEBUG/RELEASE/RELWITHDEBINFO/MINSIZEREL>
+-- PARLAY VERSION 2.3.3
+-- ---------------------------- General configuration -----------------------------
+-- CMake Generator:                Unix Makefiles
+-- Compiler:                       GNU 11.4.0
+-- Build type:                     Debug
+-- CMAKE_CXX_FLAGS:                
+-- CMAKE_CXX_FLAGS_DEBUG:          -g
+-- CMAKE_CXX_FLAGS_RELEASE:        -O3 -DNDEBUG
+-- CMAKE_CXX_FLAGS_RELWITHDEBINFO: -O2 -g -DNDEBUG -fno-omit-frame-pointer
+-- CMAKE_EXE_LINKER_FLAGS          
+-- CMAKE_INSTALL_PREFIX:           /usr/local
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- -------------------------------- Library options ------------------------------
+-- Using Parlay scheduler. Switch with -DPARLAY_{CILKPLUS,OPENCILK,OPENMP,TBB}=On
+-- Elastic parallelism enabled. Disable with -DPARLAY_ELASTIC_PARALLELISM=Off
+-- ------------------------------- Static Analysis --------------------------------
+-- cppcheck:                     Disabled (enable with -DENABLE_CPPCHECK=On)
+-- clang-tidy:                   Disabled (enable with -DENABLE_CLANG_TIDY=On)
+-- include-what-you-use:         Disabled (enable with -DENABLE_IWYU=On)
+-- ---------------------------------- Unit Tests ----------------------------------
+-- testing: Disabled (enable with -DPARLAY_TEST=On)
+-- ---------------------------------- Benchmarks ----------------------------------
+-- benchmarks: Disabled (enable with -DPARLAY_BENCHMARK=On)
+-- ----------------------------------- Examples -----------------------------------
+-- examples: Disabled (enable with -DPARLAY_EXAMPLES=On)
+-- example data: Off (add -DPARLAY_EXAMPLE_DATA=On to download)
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/cc/workspace/parlaylib/build
++ sudo cmake --build . --target install
+Install the project...
+-- Install configuration: "Debug"
+-- Installing: /usr/local/share/parlay/cmake/ParlayTargets.cmake
+-- Installing: /usr/local/share/parlay/cmake/ParlayConfig.cmake
+-- Installing: /usr/local/share/parlay/cmake/ParlayConfigVersion.cmake
+-- Installing: /usr/local/include/parlay
+-- Installing: /usr/local/include/parlay/hash_table.h
+-- Installing: /usr/local/include/parlay/delayed.h
+-- Installing: /usr/local/include/parlay/alloc.h
+-- Installing: /usr/local/include/parlay/utilities.h
+-- Installing: /usr/local/include/parlay/monoid.h
+-- Installing: /usr/local/include/parlay/random.h
+-- Installing: /usr/local/include/parlay/delayed_sequence.h
+-- Installing: /usr/local/include/parlay/thread_specific.h
+-- Installing: /usr/local/include/parlay/sequence.h
+-- Installing: /usr/local/include/parlay/parallel.h
+-- Installing: /usr/local/include/parlay/primitives.h
+-- Installing: /usr/local/include/parlay/internal
+-- Installing: /usr/local/include/parlay/internal/block_delayed.h
+-- Installing: /usr/local/include/parlay/internal/posix
+-- Installing: /usr/local/include/parlay/internal/posix/file_map_impl_posix.h
+-- Installing: /usr/local/include/parlay/internal/uninitialized_storage.h
+-- Installing: /usr/local/include/parlay/internal/integer_sort.h
+-- Installing: /usr/local/include/parlay/internal/sequence_ops.h
+-- Installing: /usr/local/include/parlay/internal/sequence_base.h
+-- Installing: /usr/local/include/parlay/internal/pool_allocator.h
+-- Installing: /usr/local/include/parlay/internal/heap_tree.h
+-- Installing: /usr/local/include/parlay/internal/merge_sort.h
+-- Installing: /usr/local/include/parlay/internal/binary_search.h
+-- Installing: /usr/local/include/parlay/internal/memory_size.h
+-- Installing: /usr/local/include/parlay/internal/work_stealing_deque.h
+-- Installing: /usr/local/include/parlay/internal/debug_uninitialized.h
+-- Installing: /usr/local/include/parlay/internal/transpose.h
+-- Installing: /usr/local/include/parlay/internal/sample_sort.h
+-- Installing: /usr/local/include/parlay/internal/counting_sort.h
+-- Installing: /usr/local/include/parlay/internal/uninitialized_sequence.h
+-- Installing: /usr/local/include/parlay/internal/scheduler_plugins
+-- Installing: /usr/local/include/parlay/internal/scheduler_plugins/omp.h
+-- Installing: /usr/local/include/parlay/internal/scheduler_plugins/tbb.h
+-- Installing: /usr/local/include/parlay/internal/scheduler_plugins/opencilk.h
+-- Installing: /usr/local/include/parlay/internal/scheduler_plugins/cilkplus.h
+-- Installing: /usr/local/include/parlay/internal/scheduler_plugins/sequential.h
+-- Installing: /usr/local/include/parlay/internal/atomic_wait.h
+-- Installing: /usr/local/include/parlay/internal/stream_delayed.h
+-- Installing: /usr/local/include/parlay/internal/block_allocator.h
+-- Installing: /usr/local/include/parlay/internal/merge.h
+-- Installing: /usr/local/include/parlay/internal/delayed
+-- Installing: /usr/local/include/parlay/internal/delayed/map.h
+-- Installing: /usr/local/include/parlay/internal/delayed/zip.h
+-- Installing: /usr/local/include/parlay/internal/delayed/flatten.h
+-- Installing: /usr/local/include/parlay/internal/delayed/filter.h
+-- Installing: /usr/local/include/parlay/internal/delayed/scan.h
+-- Installing: /usr/local/include/parlay/internal/delayed/common.h
+-- Installing: /usr/local/include/parlay/internal/delayed/filter_op.h
+-- Installing: /usr/local/include/parlay/internal/delayed/terminal.h
+-- Installing: /usr/local/include/parlay/internal/get_time.h
+-- Installing: /usr/local/include/parlay/internal/thread_id_pool.h
+-- Installing: /usr/local/include/parlay/internal/collect_reduce.h
+-- Installing: /usr/local/include/parlay/internal/file_map.h
+-- Installing: /usr/local/include/parlay/internal/group_by.h
+-- Installing: /usr/local/include/parlay/internal/work_stealing_job.h
+-- Installing: /usr/local/include/parlay/internal/concurrency
+-- Installing: /usr/local/include/parlay/internal/concurrency/hazptr_stack.h
+-- Installing: /usr/local/include/parlay/internal/concurrency/acquire_retire.h
+-- Installing: /usr/local/include/parlay/internal/uninitialized_iterator.h
+-- Installing: /usr/local/include/parlay/internal/bucket_sort.h
+-- Installing: /usr/local/include/parlay/internal/windows
+-- Installing: /usr/local/include/parlay/internal/windows/file_map_impl_windows.h
+-- Installing: /usr/local/include/parlay/internal/quicksort.h
+-- Installing: /usr/local/include/parlay/relocation.h
+-- Installing: /usr/local/include/parlay/range.h
+-- Installing: /usr/local/include/parlay/worker_specific.h
+-- Installing: /usr/local/include/parlay/slice.h
+-- Installing: /usr/local/include/parlay/type_traits.h
+-- Installing: /usr/local/include/parlay/portability.h
+-- Installing: /usr/local/include/parlay/io.h
+-- Installing: /usr/local/include/parlay/scheduler.h
++ cd /home/cc/workspace
++ '[' -d Catch2 ']'
++ git clone --depth 1 https://github.com/catchorg/Catch2.git
+Cloning into 'Catch2'...
++ cd Catch2
++ cmake -B build -S . -DBUILD_TESTING=OFF
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test HAVE_FLAG__ffile_prefix_map__home_cc_workspace_Catch2__
+-- Performing Test HAVE_FLAG__ffile_prefix_map__home_cc_workspace_Catch2__ - Success
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/cc/workspace/Catch2/build
++ sudo cmake --build build -j48 --target install
+[  0%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/benchmark/catch_benchmark.cpp.o
+[  1%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/benchmark/catch_chronometer.cpp.o
+[  2%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/benchmark/detail/catch_analyse.cpp.o
+[  3%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/benchmark/detail/catch_stats.cpp.o
+[  4%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/benchmark/detail/catch_run_for_at_least.cpp.o
+[  6%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/generators/catch_generator_exception.cpp.o
+[  6%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/benchmark/detail/catch_benchmark_function.cpp.o
+[  7%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/generators/catch_generators.cpp.o
+[  9%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/generators/catch_generators_throw.cpp.o
+[  9%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/generators/catch_generators_random.cpp.o
+[ 10%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_automake.cpp.o
+[ 10%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_common_base.cpp.o
+[ 11%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_compact.cpp.o
+[ 12%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_console.cpp.o
+[ 13%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_cumulative_base.cpp.o
+[ 14%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_event_listener.cpp.o
+[ 15%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_helpers.cpp.o
+[ 16%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_json.cpp.o
+[ 17%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_junit.cpp.o
+[ 18%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_registrars.cpp.o
+[ 20%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_sonarqube.cpp.o
+[ 20%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_multi.cpp.o
+[ 21%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_streaming_base.cpp.o
+[ 21%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_tap.cpp.o
+[ 22%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_teamcity.cpp.o
+[ 23%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_xml.cpp.o
+[ 24%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_capture.cpp.o
+[ 25%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_config.cpp.o
+[ 27%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_generatortracker.cpp.o
+[ 27%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_exception.cpp.o
+[ 28%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_registry_hub.cpp.o
+[ 30%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_reporter.cpp.o
+[ 30%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_reporter_factory.cpp.o
+[ 30%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_testcase.cpp.o
+[ 32%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/catch_assertion_result.cpp.o
+[ 32%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/catch_approx.cpp.o
+[ 33%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/catch_config.cpp.o
+[ 34%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/catch_get_random_seed.cpp.o
+[ 36%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/catch_registry_hub.cpp.o
+[ 36%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/catch_message.cpp.o
+[ 38%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/catch_tag_alias_autoregistrar.cpp.o
+[ 39%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/catch_session.cpp.o
+[ 39%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/catch_test_case_info.cpp.o
+[ 40%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/catch_test_spec.cpp.o
+[ 40%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/catch_timer.cpp.o
+[ 41%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/catch_tostring.cpp.o
+[ 43%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/catch_translate_exception.cpp.o
+[ 43%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/catch_totals.cpp.o
+[ 44%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/catch_version.cpp.o
+[ 45%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_assertion_handler.cpp.o
+[ 46%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_case_insensitive_comparisons.cpp.o
+[ 47%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_clara.cpp.o
+[ 48%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_commandline.cpp.o
+[ 49%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_console_colour.cpp.o
+[ 50%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_context.cpp.o
+[ 50%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_debug_console.cpp.o
+[ 51%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_debugger.cpp.o
+[ 52%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_decomposer.cpp.o
+[ 53%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_enforce.cpp.o
+[ 54%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_enum_info.cpp.o
+[ 55%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_errno_guard.cpp.o
+[ 56%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_exception_translator_registry.cpp.o
+[ 57%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_fatal_condition_handler.cpp.o
+[ 58%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_floating_point_helpers.cpp.o
+[ 59%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_getenv.cpp.o
+[ 60%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_istream.cpp.o
+[ 60%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_jsonwriter.cpp.o
+[ 61%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_lazy_expr.cpp.o
+[ 62%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_leak_detector.cpp.o
+[ 63%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_list.cpp.o
+[ 64%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_message_info.cpp.o
+[ 67%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_polyfills.cpp.o
+[ 67%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_output_redirect.cpp.o
+[ 67%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_parse_numbers.cpp.o
+[ 68%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_random_number_generator.cpp.o
+[ 69%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_random_seed_generation.cpp.o
+[ 70%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_reporter_registry.cpp.o
+[ 70%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_reporter_spec_parser.cpp.o
+[ 71%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_reusable_string_stream.cpp.o
+[ 72%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_run_context.cpp.o
+[ 73%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_section.cpp.o
+[ 74%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_singletons.cpp.o
+[ 75%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_source_line_info.cpp.o
+[ 76%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_startup_exception_registry.cpp.o
+[ 77%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_stdstreams.cpp.o
+[ 78%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_string_manip.cpp.o
+[ 79%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_stringref.cpp.o
+[ 80%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_tag_alias_registry.cpp.o
+[ 80%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_test_case_info_hasher.cpp.o
+[ 81%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_test_case_registry_impl.cpp.o
+[ 82%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_test_case_tracker.cpp.o
+[ 83%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_test_failure_exception.cpp.o
+[ 84%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_test_registry.cpp.o
+[ 85%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_test_spec_parser.cpp.o
+[ 86%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_textflow.cpp.o
+[ 87%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_uncaught_exceptions.cpp.o
+[ 89%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_xmlwriter.cpp.o
+[ 89%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/internal/catch_wildcard_pattern.cpp.o
+[ 90%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers.cpp.o
+[ 90%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers_container_properties.cpp.o
+[ 91%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers_exception.cpp.o
+[ 92%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers_floating_point.cpp.o
+[ 94%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers_quantifiers.cpp.o
+[ 94%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers_predicate.cpp.o
+[ 96%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers_string.cpp.o
+[ 96%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers_templated.cpp.o
+[ 97%] Building CXX object src/CMakeFiles/Catch2.dir/catch2/matchers/internal/catch_matchers_impl.cpp.o
+[ 98%] Linking CXX static library libCatch2.a
+[ 98%] Built target Catch2
+[ 99%] Building CXX object src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.o
+[100%] Linking CXX static library libCatch2Main.a
+[100%] Built target Catch2WithMain
+Install the project...
+-- Install configuration: ""
+-- Installing: /usr/local/lib/libCatch2.a
+-- Installing: /usr/local/lib/libCatch2Main.a
+-- Installing: /usr/local/lib/cmake/Catch2/Catch2Targets.cmake
+-- Installing: /usr/local/lib/cmake/Catch2/Catch2Targets-noconfig.cmake
+-- Installing: /usr/local/include/catch2
+-- Installing: /usr/local/include/catch2/catch_version_macros.hpp
+-- Installing: /usr/local/include/catch2/interfaces
+-- Installing: /usr/local/include/catch2/interfaces/catch_interfaces_config.hpp
+-- Installing: /usr/local/include/catch2/interfaces/catch_interfaces_test_invoker.hpp
+-- Installing: /usr/local/include/catch2/interfaces/catch_interfaces_tag_alias_registry.hpp
+-- Installing: /usr/local/include/catch2/interfaces/catch_interfaces_capture.hpp
+-- Installing: /usr/local/include/catch2/interfaces/catch_interfaces_exception.hpp
+-- Installing: /usr/local/include/catch2/interfaces/catch_interfaces_all.hpp
+-- Installing: /usr/local/include/catch2/interfaces/catch_interfaces_testcase.hpp
+-- Installing: /usr/local/include/catch2/interfaces/catch_interfaces_reporter_factory.hpp
+-- Installing: /usr/local/include/catch2/interfaces/catch_interfaces_generatortracker.hpp
+-- Installing: /usr/local/include/catch2/interfaces/catch_interfaces_registry_hub.hpp
+-- Installing: /usr/local/include/catch2/interfaces/catch_interfaces_reporter.hpp
+-- Installing: /usr/local/include/catch2/catch_all.hpp
+-- Installing: /usr/local/include/catch2/catch_template_test_macros.hpp
+-- Installing: /usr/local/include/catch2/catch_section_info.hpp
+-- Installing: /usr/local/include/catch2/catch_version.hpp
+-- Installing: /usr/local/include/catch2/catch_message.hpp
+-- Installing: /usr/local/include/catch2/catch_totals.hpp
+-- Installing: /usr/local/include/catch2/catch_session.hpp
+-- Installing: /usr/local/include/catch2/catch_test_macros.hpp
+-- Installing: /usr/local/include/catch2/catch_config.hpp
+-- Installing: /usr/local/include/catch2/matchers
+-- Installing: /usr/local/include/catch2/matchers/catch_matchers_string.hpp
+-- Installing: /usr/local/include/catch2/matchers/catch_matchers_exception.hpp
+-- Installing: /usr/local/include/catch2/matchers/catch_matchers_range_equals.hpp
+-- Installing: /usr/local/include/catch2/matchers/catch_matchers_templated.hpp
+-- Installing: /usr/local/include/catch2/matchers/catch_matchers_vector.hpp
+-- Installing: /usr/local/include/catch2/matchers/catch_matchers.hpp
+-- Installing: /usr/local/include/catch2/matchers/catch_matchers_quantifiers.hpp
+-- Installing: /usr/local/include/catch2/matchers/catch_matchers_all.hpp
+-- Installing: /usr/local/include/catch2/matchers/internal
+-- Installing: /usr/local/include/catch2/matchers/internal/catch_matchers_impl.hpp
+-- Installing: /usr/local/include/catch2/matchers/catch_matchers_predicate.hpp
+-- Installing: /usr/local/include/catch2/matchers/catch_matchers_contains.hpp
+-- Installing: /usr/local/include/catch2/matchers/catch_matchers_container_properties.hpp
+-- Installing: /usr/local/include/catch2/matchers/catch_matchers_floating_point.hpp
+-- Installing: /usr/local/include/catch2/catch_assertion_info.hpp
+-- Installing: /usr/local/include/catch2/catch_tag_alias.hpp
+-- Installing: /usr/local/include/catch2/benchmark
+-- Installing: /usr/local/include/catch2/benchmark/catch_environment.hpp
+-- Installing: /usr/local/include/catch2/benchmark/catch_chronometer.hpp
+-- Installing: /usr/local/include/catch2/benchmark/catch_clock.hpp
+-- Installing: /usr/local/include/catch2/benchmark/catch_outlier_classification.hpp
+-- Installing: /usr/local/include/catch2/benchmark/catch_execution_plan.hpp
+-- Installing: /usr/local/include/catch2/benchmark/catch_optimizer.hpp
+-- Installing: /usr/local/include/catch2/benchmark/catch_benchmark_all.hpp
+-- Installing: /usr/local/include/catch2/benchmark/catch_constructor.hpp
+-- Installing: /usr/local/include/catch2/benchmark/detail
+-- Installing: /usr/local/include/catch2/benchmark/detail/catch_estimate_clock.hpp
+-- Installing: /usr/local/include/catch2/benchmark/detail/catch_repeat.hpp
+-- Installing: /usr/local/include/catch2/benchmark/detail/catch_timing.hpp
+-- Installing: /usr/local/include/catch2/benchmark/detail/catch_benchmark_function.hpp
+-- Installing: /usr/local/include/catch2/benchmark/detail/catch_stats.hpp
+-- Installing: /usr/local/include/catch2/benchmark/detail/catch_run_for_at_least.hpp
+-- Installing: /usr/local/include/catch2/benchmark/detail/catch_analyse.hpp
+-- Installing: /usr/local/include/catch2/benchmark/detail/catch_complete_invoke.hpp
+-- Installing: /usr/local/include/catch2/benchmark/detail/catch_measure.hpp
+-- Installing: /usr/local/include/catch2/benchmark/detail/catch_benchmark_stats_fwd.hpp
+-- Installing: /usr/local/include/catch2/benchmark/detail/catch_benchmark_stats.hpp
+-- Installing: /usr/local/include/catch2/benchmark/catch_benchmark.hpp
+-- Installing: /usr/local/include/catch2/benchmark/catch_estimate.hpp
+-- Installing: /usr/local/include/catch2/benchmark/catch_sample_analysis.hpp
+-- Installing: /usr/local/include/catch2/catch_get_random_seed.hpp
+-- Installing: /usr/local/include/catch2/catch_tostring.hpp
+-- Installing: /usr/local/include/catch2/catch_test_spec.hpp
+-- Installing: /usr/local/include/catch2/catch_case_sensitive.hpp
+-- Installing: /usr/local/include/catch2/internal
+-- Installing: /usr/local/include/catch2/internal/catch_is_permutation.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_void_type.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_errno_guard.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_unique_ptr.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_test_case_tracker.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_wildcard_pattern.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_getenv.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_stdstreams.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_thread_local.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_jsonwriter.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_uncaught_exceptions.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_stream_end_stop.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_assertion_handler.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_debugger.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_random_seed_generation.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_platform.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_random_integer_helpers.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_lifetimebound.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_optional.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_noncopyable.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_path_filter.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_singletons.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_config_static_analysis_support.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_fatal_condition_handler.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_config_wchar.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_clara.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_string_manip.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_deprecation_macro.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_tag_alias_registry.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_config_uncaught_exceptions.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_move_and_forward.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_config_android_logwrite.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_enforce.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_textflow.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_uniform_floating_point_distribution.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_windows_h_proxy.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_unreachable.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_output_redirect.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_test_case_registry_impl.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_test_macro_impl.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_context.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_commandline.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_enum_info.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_reporter_registry.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_preprocessor_remove_parens.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_container_nonmembers.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_xmlwriter.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_test_failure_exception.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_polyfills.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_list.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_decomposer.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_preprocessor_internal_stringify.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_console_colour.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_test_spec_parser.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_test_registry.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_console_width.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_source_line_info.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_startup_exception_registry.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_istream.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_section.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_test_case_info_hasher.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_case_insensitive_comparisons.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_meta.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_random_floating_point_helpers.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_reusable_string_stream.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_template_test_registry.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_uniform_integer_distribution.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_stringref.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_debug_console.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_floating_point_helpers.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_lazy_expr.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_config_prefix_messages.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_exception_translator_registry.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_reporter_spec_parser.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_random_number_generator.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_preprocessor.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_config_counter.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_message_info.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_run_context.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_sharding.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_unique_name.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_logical_traits.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_thread_support.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_result_type.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_leak_detector.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_to_string.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_parse_numbers.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_compiler_capabilities.hpp
+-- Installing: /usr/local/include/catch2/internal/catch_compare_traits.hpp
+-- Installing: /usr/local/include/catch2/catch_approx.hpp
+-- Installing: /usr/local/include/catch2/catch_test_case_info.hpp
+-- Installing: /usr/local/include/catch2/catch_timer.hpp
+-- Installing: /usr/local/include/catch2/catch_tag_alias_autoregistrar.hpp
+-- Installing: /usr/local/include/catch2/reporters
+-- Installing: /usr/local/include/catch2/reporters/catch_reporter_xml.hpp
+-- Installing: /usr/local/include/catch2/reporters/catch_reporter_sonarqube.hpp
+-- Installing: /usr/local/include/catch2/reporters/catch_reporter_streaming_base.hpp
+-- Installing: /usr/local/include/catch2/reporters/catch_reporter_compact.hpp
+-- Installing: /usr/local/include/catch2/reporters/catch_reporter_registrars.hpp
+-- Installing: /usr/local/include/catch2/reporters/catch_reporter_junit.hpp
+-- Installing: /usr/local/include/catch2/reporters/catch_reporter_json.hpp
+-- Installing: /usr/local/include/catch2/reporters/catch_reporter_helpers.hpp
+-- Installing: /usr/local/include/catch2/reporters/catch_reporter_cumulative_base.hpp
+-- Installing: /usr/local/include/catch2/reporters/catch_reporter_event_listener.hpp
+-- Installing: /usr/local/include/catch2/reporters/catch_reporter_teamcity.hpp
+-- Installing: /usr/local/include/catch2/reporters/catch_reporter_tap.hpp
+-- Installing: /usr/local/include/catch2/reporters/catch_reporter_automake.hpp
+-- Installing: /usr/local/include/catch2/reporters/catch_reporter_common_base.hpp
+-- Installing: /usr/local/include/catch2/reporters/catch_reporters_all.hpp
+-- Installing: /usr/local/include/catch2/reporters/catch_reporter_multi.hpp
+-- Installing: /usr/local/include/catch2/reporters/catch_reporter_console.hpp
+-- Installing: /usr/local/include/catch2/catch_test_run_info.hpp
+-- Installing: /usr/local/include/catch2/catch_translate_exception.hpp
+-- Installing: /usr/local/include/catch2/catch_assertion_result.hpp
+-- Installing: /usr/local/include/catch2/generators
+-- Installing: /usr/local/include/catch2/generators/catch_generators_adapters.hpp
+-- Installing: /usr/local/include/catch2/generators/catch_generators.hpp
+-- Installing: /usr/local/include/catch2/generators/catch_generators_all.hpp
+-- Installing: /usr/local/include/catch2/generators/catch_generator_exception.hpp
+-- Installing: /usr/local/include/catch2/generators/catch_generators_random.hpp
+-- Installing: /usr/local/include/catch2/generators/catch_generators_throw.hpp
+-- Installing: /usr/local/include/catch2/generators/catch_generators_range.hpp
+-- Up-to-date: /usr/local/include/catch2
+-- Installing: /usr/local/include/catch2/catch_user_config.hpp
+-- Installing: /usr/local/lib/cmake/Catch2/Catch2Config.cmake
+-- Installing: /usr/local/lib/cmake/Catch2/Catch2ConfigVersion.cmake
+-- Installing: /usr/local/share/doc/Catch2
+-- Installing: /usr/local/share/doc/Catch2/opensource-users.md
+-- Installing: /usr/local/share/doc/Catch2/cmake-integration.md
+-- Installing: /usr/local/share/doc/Catch2/release-notes.md
+-- Installing: /usr/local/share/doc/Catch2/contributing.md
+-- Installing: /usr/local/share/doc/Catch2/migrate-v2-to-v3.md
+-- Installing: /usr/local/share/doc/Catch2/usage-tips.md
+-- Installing: /usr/local/share/doc/Catch2/skipping-passing-failing.md
+-- Installing: /usr/local/share/doc/Catch2/Readme.md
+-- Installing: /usr/local/share/doc/Catch2/tutorial.md
+-- Installing: /usr/local/share/doc/Catch2/faq.md
+-- Installing: /usr/local/share/doc/Catch2/test-cases-and-sections.md
+-- Installing: /usr/local/share/doc/Catch2/commercial-users.md
+-- Installing: /usr/local/share/doc/Catch2/tostring.md
+-- Installing: /usr/local/share/doc/Catch2/reporter-events.md
+-- Installing: /usr/local/share/doc/Catch2/ci-and-misc.md
+-- Installing: /usr/local/share/doc/Catch2/limitations.md
+-- Installing: /usr/local/share/doc/Catch2/comparing-floating-point-numbers.md
+-- Installing: /usr/local/share/doc/Catch2/why-catch.md
+-- Installing: /usr/local/share/doc/Catch2/own-main.md
+-- Installing: /usr/local/share/doc/Catch2/logging.md
+-- Installing: /usr/local/share/doc/Catch2/reporters.md
+-- Installing: /usr/local/share/doc/Catch2/release-process.md
+-- Installing: /usr/local/share/doc/Catch2/list-of-examples.md
+-- Installing: /usr/local/share/doc/Catch2/configuration.md
+-- Installing: /usr/local/share/doc/Catch2/event-listeners.md
+-- Installing: /usr/local/share/doc/Catch2/other-macros.md
+-- Installing: /usr/local/share/doc/Catch2/filtering-execution-path.md
+-- Installing: /usr/local/share/doc/Catch2/test-fixtures.md
+-- Installing: /usr/local/share/doc/Catch2/thread-safety.md
+-- Installing: /usr/local/share/doc/Catch2/generators.md
+-- Installing: /usr/local/share/doc/Catch2/deprecations.md
+-- Installing: /usr/local/share/doc/Catch2/benchmarks.md
+-- Installing: /usr/local/share/doc/Catch2/assertions.md
+-- Installing: /usr/local/share/doc/Catch2/command-line.md
+-- Installing: /usr/local/share/doc/Catch2/matchers.md
+-- Installing: /usr/local/lib/cmake/Catch2/ParseAndAddCatchTests.cmake
+-- Installing: /usr/local/lib/cmake/Catch2/Catch.cmake
+-- Installing: /usr/local/lib/cmake/Catch2/CatchAddTests.cmake
+-- Installing: /usr/local/lib/cmake/Catch2/CatchShardTests.cmake
+-- Installing: /usr/local/lib/cmake/Catch2/CatchShardTestsImpl.cmake
+-- Installing: /usr/local/share/Catch2/gdbinit
+-- Installing: /usr/local/share/Catch2/lldbinit
+-- DESTDIR: 
+-- PREFIX: 
++ cd /home/cc/workspace
++ '[' -d spdlog ']'
++ git clone --depth 1 https://github.com/gabime/spdlog.git
+Cloning into 'spdlog'...
++ cd spdlog
++ mkdir -p build
++ cd build
++ cmake ..
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Build spdlog: 1.17.0
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Build type: Release
+-- Looking for fwrite_unlocked
+-- Looking for fwrite_unlocked - found
+-- Generating example(s)
+-- Generating install
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/cc/workspace/spdlog/build
++ sudo cmake --build . -j48 --target install
+[ 10%] Building CXX object CMakeFiles/spdlog.dir/src/stdout_sinks.cpp.o
+[ 20%] Building CXX object CMakeFiles/spdlog.dir/src/spdlog.cpp.o
+[ 30%] Building CXX object CMakeFiles/spdlog.dir/src/color_sinks.cpp.o
+[ 50%] Building CXX object CMakeFiles/spdlog.dir/src/bundled_fmtlib_format.cpp.o
+[ 50%] Building CXX object CMakeFiles/spdlog.dir/src/async.cpp.o
+[ 60%] Building CXX object CMakeFiles/spdlog.dir/src/cfg.cpp.o
+[ 70%] Building CXX object CMakeFiles/spdlog.dir/src/file_sinks.cpp.o
+[ 80%] Linking CXX static library libspdlog.a
+[ 80%] Built target spdlog
+[ 90%] Building CXX object example/CMakeFiles/example.dir/example.cpp.o
+[100%] Linking CXX executable example
+[100%] Built target example
+Install the project...
+-- Install configuration: "Release"
+-- Up-to-date: /usr/local/include
+-- Installing: /usr/local/include/spdlog
+-- Installing: /usr/local/include/spdlog/cfg
+-- Installing: /usr/local/include/spdlog/cfg/argv.h
+-- Installing: /usr/local/include/spdlog/cfg/helpers.h
+-- Installing: /usr/local/include/spdlog/cfg/helpers-inl.h
+-- Installing: /usr/local/include/spdlog/cfg/env.h
+-- Installing: /usr/local/include/spdlog/logger.h
+-- Installing: /usr/local/include/spdlog/spdlog.h
+-- Installing: /usr/local/include/spdlog/namespace.h
+-- Installing: /usr/local/include/spdlog/async_logger.h
+-- Installing: /usr/local/include/spdlog/stopwatch.h
+-- Installing: /usr/local/include/spdlog/spdlog-inl.h
+-- Installing: /usr/local/include/spdlog/async.h
+-- Installing: /usr/local/include/spdlog/pattern_formatter-inl.h
+-- Installing: /usr/local/include/spdlog/mdc.h
+-- Installing: /usr/local/include/spdlog/pattern_formatter.h
+-- Installing: /usr/local/include/spdlog/mdc-inl.h
+-- Installing: /usr/local/include/spdlog/rate_limit.h
+-- Installing: /usr/local/include/spdlog/logger-inl.h
+-- Installing: /usr/local/include/spdlog/common.h
+-- Installing: /usr/local/include/spdlog/common-inl.h
+-- Installing: /usr/local/include/spdlog/version.h
+-- Installing: /usr/local/include/spdlog/details
+-- Installing: /usr/local/include/spdlog/details/null_mutex.h
+-- Installing: /usr/local/include/spdlog/details/windows_include.h
+-- Installing: /usr/local/include/spdlog/details/file_helper.h
+-- Installing: /usr/local/include/spdlog/details/log_msg.h
+-- Installing: /usr/local/include/spdlog/details/fmt_helper.h
+-- Installing: /usr/local/include/spdlog/details/backtracer.h
+-- Installing: /usr/local/include/spdlog/details/mpmc_blocking_q.h
+-- Installing: /usr/local/include/spdlog/details/tcp_client-windows.h
+-- Installing: /usr/local/include/spdlog/details/log_msg-inl.h
+-- Installing: /usr/local/include/spdlog/details/udp_client-windows.h
+-- Installing: /usr/local/include/spdlog/details/thread_pool.h
+-- Installing: /usr/local/include/spdlog/details/log_msg_buffer.h
+-- Installing: /usr/local/include/spdlog/details/registry.h
+-- Installing: /usr/local/include/spdlog/details/console_globals.h
+-- Installing: /usr/local/include/spdlog/details/periodic_worker-inl.h
+-- Installing: /usr/local/include/spdlog/details/os-inl.h
+-- Installing: /usr/local/include/spdlog/details/backtracer-inl.h
+-- Installing: /usr/local/include/spdlog/details/tcp_client.h
+-- Installing: /usr/local/include/spdlog/details/os.h
+-- Installing: /usr/local/include/spdlog/details/udp_client.h
+-- Installing: /usr/local/include/spdlog/details/registry-inl.h
+-- Installing: /usr/local/include/spdlog/details/periodic_worker.h
+-- Installing: /usr/local/include/spdlog/details/synchronous_factory.h
+-- Installing: /usr/local/include/spdlog/details/circular_q.h
+-- Installing: /usr/local/include/spdlog/details/log_msg_buffer-inl.h
+-- Installing: /usr/local/include/spdlog/details/file_helper-inl.h
+-- Installing: /usr/local/include/spdlog/details/thread_pool-inl.h
+-- Installing: /usr/local/include/spdlog/sinks
+-- Installing: /usr/local/include/spdlog/sinks/wincolor_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/systemd_namespace_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/dist_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/ostream_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/android_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/udp_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/wincolor_sink-inl.h
+-- Installing: /usr/local/include/spdlog/sinks/base_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/ringbuffer_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/rotating_file_sink-inl.h
+-- Installing: /usr/local/include/spdlog/sinks/sink.h
+-- Installing: /usr/local/include/spdlog/sinks/tcp_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/hourly_file_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/mongo_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/basic_file_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/win_eventlog_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/ansicolor_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/syslog_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/rotating_file_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/systemd_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/loki_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/stdout_sinks.h
+-- Installing: /usr/local/include/spdlog/sinks/basic_file_sink-inl.h
+-- Installing: /usr/local/include/spdlog/sinks/stdout_color_sinks-inl.h
+-- Installing: /usr/local/include/spdlog/sinks/dup_filter_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/ansicolor_sink-inl.h
+-- Installing: /usr/local/include/spdlog/sinks/msvc_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/base_sink-inl.h
+-- Installing: /usr/local/include/spdlog/sinks/kafka_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/sink-inl.h
+-- Installing: /usr/local/include/spdlog/sinks/null_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/stdout_sinks-inl.h
+-- Installing: /usr/local/include/spdlog/sinks/qt_sinks.h
+-- Installing: /usr/local/include/spdlog/sinks/callback_sink.h
+-- Installing: /usr/local/include/spdlog/sinks/stdout_color_sinks.h
+-- Installing: /usr/local/include/spdlog/sinks/daily_file_sink.h
+-- Installing: /usr/local/include/spdlog/async_logger-inl.h
+-- Installing: /usr/local/include/spdlog/fwd.h
+-- Installing: /usr/local/include/spdlog/fmt
+-- Installing: /usr/local/include/spdlog/fmt/bin_to_hex.h
+-- Installing: /usr/local/include/spdlog/fmt/chrono.h
+-- Installing: /usr/local/include/spdlog/fmt/compile.h
+-- Installing: /usr/local/include/spdlog/fmt/ranges.h
+-- Installing: /usr/local/include/spdlog/fmt/xchar.h
+-- Installing: /usr/local/include/spdlog/fmt/fmt.h
+-- Installing: /usr/local/include/spdlog/fmt/std.h
+-- Installing: /usr/local/include/spdlog/fmt/ostr.h
+-- Installing: /usr/local/include/spdlog/formatter.h
+-- Installing: /usr/local/include/spdlog/tweakme.h
+-- Installing: /usr/local/lib/libspdlog.a
+-- Installing: /usr/local/include/spdlog/fmt/bundled/
+-- Installing: /usr/local/include/spdlog/fmt/bundled//core.h
+-- Installing: /usr/local/include/spdlog/fmt/bundled//chrono.h
+-- Installing: /usr/local/include/spdlog/fmt/bundled//compile.h
+-- Installing: /usr/local/include/spdlog/fmt/bundled//color.h
+-- Installing: /usr/local/include/spdlog/fmt/bundled//args.h
+-- Installing: /usr/local/include/spdlog/fmt/bundled//base.h
+-- Installing: /usr/local/include/spdlog/fmt/bundled//ostream.h
+-- Installing: /usr/local/include/spdlog/fmt/bundled//format-inl.h
+-- Installing: /usr/local/include/spdlog/fmt/bundled//os.h
+-- Installing: /usr/local/include/spdlog/fmt/bundled//fmt.license.rst
+-- Installing: /usr/local/include/spdlog/fmt/bundled//ranges.h
+-- Installing: /usr/local/include/spdlog/fmt/bundled//xchar.h
+-- Installing: /usr/local/include/spdlog/fmt/bundled//printf.h
+-- Installing: /usr/local/include/spdlog/fmt/bundled//std.h
+-- Installing: /usr/local/include/spdlog/fmt/bundled//format.h
+-- Installing: /usr/local/lib/pkgconfig/spdlog.pc
+-- Installing: /usr/local/lib/pkgconfig/spdlog_header_only.pc
+-- Installing: /usr/local/lib/cmake/spdlog/spdlogConfigTargets.cmake
+-- Installing: /usr/local/lib/cmake/spdlog/spdlogConfigTargets-release.cmake
+-- Installing: /usr/local/lib/cmake/spdlog/spdlogConfig.cmake
+-- Installing: /usr/local/lib/cmake/spdlog/spdlogConfigVersion.cmake
++ cd /home/cc/workspace
++ '[' -d rdma_anns ']'
++ git clone https://github.com/namanhboi/rdma_anns
+Cloning into 'rdma_anns'...
++ cd rdma_anns
++ git submodule update --init --recursive
+Submodule 'extern/DiskANN' (https://github.com/microsoft/DiskANN) registered for path 'extern/DiskANN'
+Submodule 'extern/ParlayANN' (https://github.com/cmuparlay/ParlayANN.git) registered for path 'extern/ParlayANN'
+Submodule 'extern/gp-ann' (https://github.com/namanhboi/gp-ann.git) registered for path 'extern/gp-ann'
+Submodule 'extern/liburing' (https://github.com/axboe/liburing.git) registered for path 'extern/liburing'
+Cloning into '/home/cc/workspace/rdma_anns/extern/DiskANN'...
+Cloning into '/home/cc/workspace/rdma_anns/extern/ParlayANN'...
+Cloning into '/home/cc/workspace/rdma_anns/extern/gp-ann'...
+Cloning into '/home/cc/workspace/rdma_anns/extern/liburing'...
+Submodule path 'extern/DiskANN': checked out '1f08328e25f2476286352bb93de19c158aef1fea'
+Submodule 'gperftools' (https://github.com/gperftools/gperftools.git) registered for path 'extern/DiskANN/gperftools'
+Cloning into '/home/cc/workspace/rdma_anns/extern/DiskANN/gperftools'...
+Submodule path 'extern/DiskANN/gperftools': checked out 'fe85bbdf4cb891a67a8e2109c1c22a33aa958c7e'
+Submodule path 'extern/ParlayANN': checked out '8db984232a37cfdd7b26bd0ee158f47c513cebc9'
+Submodule 'parlaylib' (https://github.com/cmuparlay/parlaylib.git) registered for path 'extern/ParlayANN/parlaylib'
+Cloning into '/home/cc/workspace/rdma_anns/extern/ParlayANN/parlaylib'...
+Submodule path 'extern/ParlayANN/parlaylib': checked out 'c655b8f3c127bd3c93918d1548db0ca5989cffa0'
+Submodule path 'extern/gp-ann': checked out '5d89c82ef4b94565d8589a36df5fb9f59b755988'
+Submodule 'external/KaMinPar' (git@github.com:KaHIP/KaMinPar.git) registered for path 'extern/gp-ann/external/KaMinPar'
+Submodule 'external/hnswlib' (https://github.com/nmslib/hnswlib.git) registered for path 'extern/gp-ann/external/hnswlib'
+Submodule 'external/message-queue' (git@github.com:niklas-uhl/message-queue.git) registered for path 'extern/gp-ann/external/message-queue'
+Submodule 'external/parlaylib' (git@github.com:cmuparlay/parlaylib.git) registered for path 'extern/gp-ann/external/parlaylib'
+Cloning into '/home/cc/workspace/rdma_anns/extern/gp-ann/external/KaMinPar'...
+Cloning into '/home/cc/workspace/rdma_anns/extern/gp-ann/external/hnswlib'...
+Cloning into '/home/cc/workspace/rdma_anns/extern/gp-ann/external/message-queue'...
+Cloning into '/home/cc/workspace/rdma_anns/extern/gp-ann/external/parlaylib'...
+Submodule path 'extern/gp-ann/external/KaMinPar': checked out 'a9e4b1f6d92b4110d4d4a31ee2e7dee5a0761b05'
+Submodule 'external/KaGen' (https://github.com/KarlsruheGraphGeneration/KaGen.git) registered for path 'extern/gp-ann/external/KaMinPar/external/KaGen'
+Submodule 'external/googletest' (https://github.com/google/googletest.git) registered for path 'extern/gp-ann/external/KaMinPar/external/googletest'
+Submodule 'external/kassert' (https://github.com/kamping-site/kassert.git) registered for path 'extern/gp-ann/external/KaMinPar/external/kassert'
+Cloning into '/home/cc/workspace/rdma_anns/extern/gp-ann/external/KaMinPar/external/KaGen'...
+Cloning into '/home/cc/workspace/rdma_anns/extern/gp-ann/external/KaMinPar/external/googletest'...
+Cloning into '/home/cc/workspace/rdma_anns/extern/gp-ann/external/KaMinPar/external/kassert'...
+Submodule path 'extern/gp-ann/external/KaMinPar/external/KaGen': checked out '3882802dd5a336775360157debbf589efd4a024f'
+Submodule 'extlib/libmorton' (https://github.com/Forceflow/libmorton.git) registered for path 'extern/gp-ann/external/KaMinPar/external/KaGen/extlib/libmorton'
+Submodule 'extlib/xxHash' (https://github.com/Cyan4973/xxHash.git) registered for path 'extern/gp-ann/external/KaMinPar/external/KaGen/extlib/xxHash'
+Cloning into '/home/cc/workspace/rdma_anns/extern/gp-ann/external/KaMinPar/external/KaGen/extlib/libmorton'...
+Cloning into '/home/cc/workspace/rdma_anns/extern/gp-ann/external/KaMinPar/external/KaGen/extlib/xxHash'...
+Submodule path 'extern/gp-ann/external/KaMinPar/external/KaGen/extlib/libmorton': checked out '6d22725504388864751603424060ab1eef1ab8a4'
+Submodule path 'extern/gp-ann/external/KaMinPar/external/KaGen/extlib/xxHash': checked out '6f9771f2c014a703f151ac646d5f8074b6236c84'
+Submodule path 'extern/gp-ann/external/KaMinPar/external/googletest': checked out '3b6d48e8d5c1d9b3f9f10ac030a94008bfaf032b'
+Submodule path 'extern/gp-ann/external/KaMinPar/external/kassert': checked out 'f0873f85ff046c6dee35a85148a51bfab73af44a'
+Submodule 'extern/doxygen-awesome-css' (https://github.com/jothepro/doxygen-awesome-css.git) registered for path 'extern/gp-ann/external/KaMinPar/external/kassert/extern/doxygen-awesome-css'
+Submodule 'extern/googletest' (https://github.com/google/googletest.git) registered for path 'extern/gp-ann/external/KaMinPar/external/kassert/extern/googletest'
+Cloning into '/home/cc/workspace/rdma_anns/extern/gp-ann/external/KaMinPar/external/kassert/extern/doxygen-awesome-css'...
+Cloning into '/home/cc/workspace/rdma_anns/extern/gp-ann/external/KaMinPar/external/kassert/extern/googletest'...
+Submodule path 'extern/gp-ann/external/KaMinPar/external/kassert/extern/doxygen-awesome-css': checked out '4bc3b30e1fce71f88624b397a9513a8b6d7fadd5'
+Submodule path 'extern/gp-ann/external/KaMinPar/external/kassert/extern/googletest': checked out 'af29db7ec28d6df1c7f0f745186884091e602e07'
+Submodule path 'extern/gp-ann/external/hnswlib': checked out '359b2ba87358224963986f709e593d799064ace6'
+Submodule path 'extern/gp-ann/external/message-queue': checked out 'f9b0856dde02248cc91a63077f7b6d5267004f25'
+Submodule path 'extern/gp-ann/external/parlaylib': checked out 'ea671f6fbae17e6d6cd25fe9b48134d3c0601787'
+Submodule path 'extern/liburing': checked out 'e999e1bae45a2a8bbac00396df5833500395b73b'
++ cd extern/liburing
++ ./configure
+prefix                             /usr
+includedir                         /usr/include
+libdir                             /usr/lib
+libdevdir                          /usr/lib
+relativelibdir                     
+mandir                             /usr/man
+datadir                            /usr/share
+libgcc_link_flag                   /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+stringop_overflow                  yes
+array_bounds                       yes
+__kernel_rwf_t                     yes
+__kernel_timespec                  yes
+open_how                           yes
+statx                              yes
+glibc_statx                        yes
+C++                                yes
+has_ucontext                       yes
+has_memfd_create                   yes
+NVMe uring command support         no
+futex waitv support                no
+io_uring discard command support   no
+has_idtype_t                       yes
+nolibc                             yes
+has_fanotify                       yes
+ublk_header                        no
+use sanitizer                      no
+use tsan                           no
+CC                                 gcc
+CXX                                g++
++ make -j48
+make[1]: Entering directory '/home/cc/workspace/rdma_anns/extern/liburing/src'
+     CC setup.ol
+     CC queue.ol
+     CC register.ol
+     CC syscall.ol
+     CC version.ol
+     CC nolibc.ol
+     CC ffi.ol
+     CC setup.os
+     CC queue.os
+     CC register.os
+     CC syscall.os
+     CC version.os
+     CC nolibc.os
+     CC ffi.os
+     CC liburing.so.2.13
+     AR liburing.a
+ar: creating liburing.a
+ RANLIB liburing.a
+     AR liburing-ffi.a
+ar: creating liburing-ffi.a
+     CC liburing-ffi.so.2.13
+ RANLIB liburing-ffi.a
+make[1]: Leaving directory '/home/cc/workspace/rdma_anns/extern/liburing/src'
+make[1]: Entering directory '/home/cc/workspace/rdma_anns/extern/liburing/test'
+     CC helpers.o
+     CC 232c93d07b74.t
+     CC 500f9fbadef8.t
+     CC 35fa71a030ca.t
+     CC 7ad0e4b2f83c.t
+     CC 8a9973408177.t
+     CC 917257daa0fe.t
+     CC a4c0b3decb33.t
+     CC a0908ae19763.t
+     CC accept.t
+     CC accept-link.t
+     CC accept-non-empty.t
+     CC accept-reuse.t
+     CC accept-test.t
+     CC across-fork.t
+     CC b19062a56726.t
+     CC b5837bd5311d.t
+     CC bind-listen.t
+     CC buf-ring.t
+     CC buf-ring-nommap.t
+     CC buf-ring-put.t
+     CC ce593a6c480a.t
+     CC close-opath.t
+     CC conn-unreach.t
+     CC connect.t
+     CC connect-rep.t
+     CC coredump.t
+     CC cmd-discard.t
+     CC cq-full.t
+     CC cq-overflow.t
+     CC cq-peek-batch.t
+     CC cq-ready.t
+     CC cq-size.t
+     CC d4ae271dfaae.t
+     CC d77a67ed5f27.t
+     CC defer.t
+     CC defer-taskrun.t
+     CC defer-tw-timeout.t
+     CC double-poll-crash.t
+     CC drop-submit.t
+     CC eeed8b54e0df.t
+     CC empty-eownerdead.t
+     CC eploop.t
+     CC epwait.t
+     CC eventfd.t
+     CC eventfd-disable.t
+     CC eventfd-reg.t
+     CC eventfd-ring.t
+     CC evfd-short-read.t
+     CC evloop.t
+     CC exec-target.t
+     CC exit-no-cleanup.t
+     CC fadvise.t
+     CC fallocate.t
+     CC fc2a85cb02ef.t
+     CC fd-install.t
+     CC fd-pass.t
+     CC fdinfo.t
+     CC fdinfo-sqpoll.t
+     CC fifo-nonblock-read.t
+     CC fifo-futex-poll.t
+     CC file-exit-unreg.t
+     CC file-register.t
+     CC files-exit-hang-poll.t
+     CC files-exit-hang-timeout.t
+     CC file-update.t
+     CC file-verify.t
+     CC fixed-buf-iter.t
+     CC fixed-buf-merge.t
+     CC fixed-hugepage.t
+     CC fixed-link.t
+     CC fixed-reuse.t
+     CC fixed-seg.t
+     CC fpos.t
+     CC fsnotify.t
+     CC fsync.t
+     CC futex.t
+     CC futex-kill.t
+     CC hardlink.t
+     CC ignore-single-mmap.t
+     CC init-mem.t
+     CC io-cancel.t
+     CC iopoll.t
+     CC iopoll-leak.t
+     CC iopoll-overflow.t
+     CC io_uring_enter.t
+     CC io_uring_passthrough.t
+     CC io_uring_register.t
+     CC io_uring_setup.t
+     CC iowait.t
+     CC kallsyms.t
+     CC lfs-openat.t
+     CC lfs-openat-write.t
+     CC link.t
+     CC link_drain.t
+     CC link-timeout.t
+     CC linked-defer-close.t
+     CC madvise.t
+     CC min-timeout.t
+     CC min-timeout-wait.t
+     CC mkdir.t
+     CC msg-ring.t
+     CC msg-ring-fd.t
+     CC msg-ring-flags.t
+     CC msg-ring-overflow.t
+     CC multicqes_drain.t
+     CC napi-test.t
+     CC no-mmap-inval.t
+     CC nop-all-sizes.t
+     CC nop.t
+     CC nop32.t
+     CC nop32-overflow.t
+     CC ooo-file-unreg.t
+     CC openat2.t
+     CC open-close.t
+     CC open-direct-link.t
+     CC open-direct-pick.t
+     CC personality.t
+     CC pipe.t
+     CC pipe-bug.t
+     CC pipe-eof.t
+     CC pipe-reuse.t
+     CC poll.t
+     CC poll-cancel.t
+     CC poll-cancel-all.t
+     CC poll-cancel-ton.t
+     CC poll-link.t
+     CC poll-many.t
+     CC poll-mshot-overflow.t
+     CC poll-mshot-update.t
+     CC poll-race.t
+     CC poll-race-mshot.t
+     CC poll-ring.t
+     CC poll-v-poll.t
+     CC pollfree.t
+     CC probe.t
+     CC read-before-exit.t
+     CC read-inc-file.t
+     CC read-mshot.t
+     CC read-mshot-empty.t
+     CC read-mshot-stdin.t
+     CC read-write.t
+     CC recv-bundle-short-ooo.t
+     CC recv-inc-ooo.t
+     CC recv-msgall.t
+     CC recv-msgall-stream.t
+     CC recv-mshot-fair.t
+     CC recv-multishot.t
+     CC reg-fd-only.t
+     CC reg-hint.t
+     CC reg-reg-ring.t
+     CC reg-wait.t
+     CC regbuf-clone.t
+     CC regbuf-merge.t
+     CC register-restrictions.t
+     CC rename.t
+     CC resize-rings.t
+     CC ringbuf-loop.t
+     CC ringbuf-read.t
+     CC ringbuf-status.t
+     CC ring-leak2.t
+     CC ring-leak.t
+     CC rsrc_tags.t
+     CC rw_merge_test.t
+     CC self.t
+     CC recvsend_bundle.t
+     CC recvsend_bundle-inc.t
+     CC send_recv.t
+     CC send_recvmsg.t
+     CC send-zerocopy.t
+     CC sendmsg_iov_clean.t
+     CC shared-wq.t
+     CC short-read.t
+     CC shutdown.t
+     CC sigfd-deadlock.t
+     CC single-issuer.t
+     CC skip-cqe.t
+     CC socket.t
+     CC socket-io-cmd.t
+     CC socket-getsetsock-cmd.t
+     CC socket-nb.t
+     CC socket-rw.t
+     CC socket-rw-eagain.t
+     CC socket-rw-offset.t
+     CC splice.t
+     CC sq-full.t
+     CC sqpoll-disable-exit.t
+     CC sqpoll-exec.t
+     CC sq-poll-dup.t
+     CC sqpoll-exit-hang.t
+     CC sq-poll-kthread.t
+     CC sq-poll-share.t
+     CC sqpoll-sleep.t
+     CC sq-space_left.t
+     CC sqwait.t
+     CC stdout.t
+     CC submit-and-wait.t
+     CC submit-link-fail.t
+     CC submit-reuse.t
+     CC symlink.t
+     CC sync-cancel.t
+     CC teardowns.t
+     CC thread-exit.t
+     CC timerfd-short-read.t
+     CC timeout.t
+     CC timeout-new.t
+     CC truncate.t
+     CC tty-write-dpoll.t
+     CC unlink.t
+     CC uring_cmd_ublk.t
+     CC version.t
+     CC waitid.t
+     CC wait-timeout.t
+     CC wakeup-hang.t
+     CC wq-aff.t
+     CC xattr.t
+     CC zcrx.t
+     CC vec-regbuf.t
+     CC timestamp.t
+     CC ring-query.t
+     CC mock_file.t
+     CC nolibc.t
+     CC statx.t
+     CXX sq-full-cpp.t
+make[1]: Leaving directory '/home/cc/workspace/rdma_anns/extern/liburing/test'
+make[1]: Entering directory '/home/cc/workspace/rdma_anns/extern/liburing/examples'
+     CC helpers.o
+     CC io_uring-close-test
+     CC io_uring-cp
+     CC io_uring-udp
+     CC io_uring-test
+     CC link-cp
+     CC napi-busy-poll-client
+     CC poll-bench
+     CC napi-busy-poll-server
+     CC reg-wait
+     CC send-zerocopy
+     CC rsrc-update-bench
+     CC proxy
+     CC zcrx
+     CC kdigest
+     CC ucontext-cp
+make[1]: Leaving directory '/home/cc/workspace/rdma_anns/extern/liburing/examples'
++ python3 -
+patched duplicate communicator
++ sed -i 's/static constexpr uint32_t MAX_L_SEARCH = 2048;/static constexpr uint32_t MAX_L_SEARCH = 512;/; s/^constexpr uint64_t MAX_PRE_ALLOC_ELEMENTS = 100000;/constexpr uint64_t MAX_PRE_ALLOC_ELEMENTS = 10000;/' include/state_send/types.h
++ sed -i 's/MAX_PRE_ALLOC_ELEMENTS =100000;/MAX_PRE_ALLOC_ELEMENTS =10000;/' include/communicator/region.h
++ cmake -S. -B build -DCMAKE_POSITION_INDEPENDENT_CODE=ON -DCMAKE_EXPORT_COMPILE_COMMANDS=1 -DTEST_UDL2=OFF -DTEST_UDL1=OFF -DDISK_FS_DISKANN_WRAPPER=OFF -DDISK_FS_DISTRIBUTED=ON -DDISK_KV=OFF -DIN_MEM=OFF -DPQ_KV=OFF -DPQ_FS=ON -DDATA_TYPE=uint8 -DTEST_COMPUTE_PIPELINE=OFF -DBALANCE_ALL=OFF -DCMAKE_BUILD_TYPE=RELEASE -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Warning (dev) at CMakeLists.txt:71 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: program_options
+-- Boost_FOUND: TRUE
+-- Boost_VERSION: 1.74.0
+-- Boost_INCLUDE_DIRS: /usr/include
+-- Boost_LIBRARY_DIRS: /usr/lib/x86_64-linux-gnu
+-- Boost_LIBRARIES: Boost::program_options
+-- The C compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- PARLAY VERSION 2.2.2
+-- ---------------------------- General configuration -----------------------------
+-- CMake Generator:                Unix Makefiles
+-- Compiler:                       GNU 11.4.0
+-- Build type:                     RELEASE
+-- CMAKE_CXX_FLAGS:                 -Wall -Wpedantic -Wunused
+-- CMAKE_CXX_FLAGS_DEBUG:          -g
+-- CMAKE_CXX_FLAGS_RELEASE:        -O3 -DNDEBUG -mtune=native -march=native -ffast-math
+-- CMAKE_CXX_FLAGS_RELWITHDEBINFO: -O2 -g -DNDEBUG -fno-omit-frame-pointer
+-- CMAKE_EXE_LINKER_FLAGS           -lm
+-- CMAKE_INSTALL_PREFIX:           /usr/local
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- -------------------------------- Library options ------------------------------
+-- Using Parlay scheduler. Switch with -DPARLAY_{CILKPLUS,OPENCILK,OPENMP,TBB}=On
+-- Elastic parallelism enabled. Disable with -DPARLAY_ELASTIC_PARALLELISM=Off
+-- ------------------------------- Static Analysis --------------------------------
+-- cppcheck:                     Disabled (enable with -DENABLE_CPPCHECK=On)
+-- clang-tidy:                   Disabled (enable with -DENABLE_CLANG_TIDY=On)
+-- include-what-you-use:         Disabled (enable with -DENABLE_IWYU=On)
+-- ---------------------------------- Unit Tests ----------------------------------
+-- testing: Disabled (enable with -DPARLAY_TEST=On)
+-- ---------------------------------- Benchmarks ----------------------------------
+-- benchmarks: Disabled (enable with -DPARLAY_BENCHMARK=On)
+-- ----------------------------------- Examples -----------------------------------
+-- examples: Disabled (enable with -DPARLAY_EXAMPLES=On)
+-- example data: Off (add -DPARLAY_EXAMPLE_DATA=On to download)
+-- KAssertion level: light
+-- Statistics: enabled
+-- Timers: disabled
+-- Timer barriers: enabled
+-- Data type summary:
+  {shm, dist}::NodeID    = std::uint32_t | {shm, dist}::EdgeID    = std::uint64_t
+  dist::GlobalNodeID     = std::uint64_t | dist::GlobalEdgeID     = std::uint64_t
+  shm::NodeWeight        =  std::int64_t | shm::EdgeWeight        =  std::int64_t
+  dist::NodeWeight       =  std::int32_t | dist::EdgeWeight       =  std::int32_t
+  dist::GlobalNodeWeight =  std::int64_t | dist::GlobalEdgeWeight =  std::int64_t
+  {shm, dist}::BlockID   = std::uint32_t
+  shm::BlockWeight       =  std::int64_t
+  dist::BlockWeight      =  std::int64_t
+-- Exception mode enabled.
+-- Assertion level set to 10.
+CMake Error at extern/gp-ann/external/KaMinPar/kaminpar-common/CMakeLists.txt:23 (find_package):
+  By not providing "FindTBB.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "TBB", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "TBB" with any of
+  the following names:
+
+    TBBConfig.cmake
+    tbb-config.cmake
+
+  Add the installation prefix of "TBB" to CMAKE_PREFIX_PATH or set "TBB_DIR"
+  to a directory containing one of the above files.  If "TBB" provides a
+  separate development package or SDK, be sure it has been installed.
+
+
+-- Configuring incomplete, errors occurred!
