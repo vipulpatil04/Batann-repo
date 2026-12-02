@@ -5,8 +5,8 @@ set -euxo pipefail
 export DEBIAN_FRONTEND=noninteractive
 J=$(nproc)
 
-sudo apt-get update -y
-sudo apt-get install -y autoconf automake libtool pkg-config make g++ git wget \
+sudo DEBIAN_FRONTEND=noninteractive apt-get update -y
+sudo DEBIAN_FRONTEND=noninteractive apt-get install -y autoconf automake libtool pkg-config make g++ git wget \
   libaio-dev libgoogle-perftools-dev libboost-all-dev libjemalloc-dev libssl-dev \
   nlohmann-json3-dev libsparsehash-dev python3-pip python3-venv libmkl-full-dev
 
