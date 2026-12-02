@@ -1,0 +1,1009 @@
+##### [1/4] build BatANN  Wed Dec  2 02:26:06 UTC 2026
+##### [2/4] download BIGANN-10M  Wed Dec  2 02:26:06 UTC 2026
++ D=/home/cc/data/bigann/10M
++ mkdir -p /home/cc/data/bigann/10M
++ cd /home/cc/data/bigann/10M
++ U=https://dl.fbaipublicfiles.com/billion-scale-ann-benchmarks
++ N=10000000
++ curl -fL -r 0-1280000007 -o base.10M.u8bin https://dl.fbaipublicfiles.com/billion-scale-ann-benchmarks/bigann/base.1B.u8bin
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0 1220M    0  355k    0     0   550k      0  0:37:52 --:--:--  0:37:52  549k  5 1220M    5 64.0M    0     0  38.6M      0  0:00:31  0:00:01  0:00:30 38.6M 11 1220M   11  135M    0     0  50.2M      0  0:00:24  0:00:02  0:00:22 50.2M 16 1220M   16  202M    0     0  55.5M      0  0:00:21  0:00:03  0:00:18 55.5M 22 1220M   22  270M    0     0  57.5M      0  0:00:21  0:00:04  0:00:17 57.5M 27 1220M   27  334M    0     0  59.2M      0  0:00:20  0:00:05  0:00:15 66.7M 33 1220M   33  405M    0     0  60.2M      0  0:00:20  0:00:06  0:00:14 67.3M 38 1220M   38  468M    0     0  61.1M      0  0:00:19  0:00:07  0:00:12 67.1M 43 1220M   43  536M    0     0  61.9M      0  0:00:19  0:00:08  0:00:11 66.6M 49 1220M   49  600M    0     0  62.1M      0  0:00:19  0:00:09  0:00:10 66.5M 54 1220M   54  670M    0     0  63.0M      0  0:00:19  0:00:10  0:00:09 67.3M 60 1220M   60  738M    0     0  63.3M      0  0:00:19  0:00:11  0:00:08 67.5M 65 1220M   65  805M    0     0  63.6M      0  0:00:19  0:00:12  0:00:07 67.4M 71 1220M   71  873M    0     0  64.0M      0  0:00:19  0:00:13  0:00:06 67.5M 77 1220M   77  945M    0     0  64.3M      0  0:00:18  0:00:14  0:00:04 68.3M 82 1220M   82 1005M    0     0  64.2M      0  0:00:19  0:00:15  0:00:04 66.7M 88 1220M   88 1079M    0     0  64.8M      0  0:00:18  0:00:16  0:00:02 68.3M 94 1220M   94 1147M    0     0  65.0M      0  0:00:18  0:00:17  0:00:01 68.5M 99 1220M   99 1215M    0     0  65.0M      0  0:00:18  0:00:18 --:--:-- 68.0M100 1220M  100 1220M    0     0  65.2M      0  0:00:18  0:00:18 --:--:-- 68.4M
++ python3 -c '
+import struct; f=open('\''base.10M.u8bin'\'','\''r+b'\''); f.write(struct.pack('\''<II'\'',10000000,128)); f.close()'
++ curl -fL -o query.public.10K.u8bin https://dl.fbaipublicfiles.com/billion-scale-ann-benchmarks/bigann/query.public.10K.u8bin
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 1250k  100 1250k    0     0  2757k      0 --:--:-- --:--:-- --:--:-- 2759k
++ curl -fL -o bigann-10M https://dl.fbaipublicfiles.com/billion-scale-ann-benchmarks/GT_10M/bigann-10M
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  1 7812k    1 85307    0     0   195k      0  0:00:39 --:--:--  0:00:39  195k100 7812k  100 7812k    0     0  11.6M      0 --:--:-- --:--:-- --:--:-- 11.5M
++ ls -la
+total 1259084
+drwxrwxr-x 2 cc cc       4096 Dec  2 02:26 .
+drwxrwxr-x 4 cc cc       4096 Dec  2 02:26 ..
+-rw-rw-r-- 1 cc cc 1280000008 Dec  2 02:26 base.10M.u8bin
+-rw-rw-r-- 1 cc cc    8000008 Dec  2 02:26 bigann-10M
+-rw-rw-r-- 1 cc cc    1280008 Dec  2 02:26 query.public.10K.u8bin
+##### [3/4] build index: 4 partitions  Wed Dec  2 02:26:26 UTC 2026
+== 1. Graph partitioning (Gottesbueren GP, built into BatANN) into 4 parts
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/base.10M.u8bin) returned: 0
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_ids_uint32.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_ids_uint32.bin does not exist
+10000000 128
+alloc + touch done. Took 2.95881
+Read took 0.437111
+Sketching rep 0
+Closest leaders on top level took 10.3653
+Finished sketching rep. It took 17.8351 seconds.
+Sketching rep 1
+Closest leaders on top level took 10.1907
+Finished sketching rep. It took 18.0687 seconds.
+Sketching rep 2
+Closest leaders on top level took 10.173
+Finished sketching rep. It took 18.03 seconds.
+Start bucket brute force
+Number of buckets to crunch 394881
+avg bucket size : 227.917
+quant 0 size :  17
+quant 0.01 size :  52
+quant 0.05 size :  60
+quant 0.1 size :  71
+quant 0.15 size :  82
+quant 0.5 size :  174
+quant 0.85 size :  377
+quant 0.9 size :  448
+quant 0.95 size :  576
+quant 0.99 size :  894
+quant 1 size :  4998
+Brute forcing buckets took 38.0832
+Nested edges took 0.135704
+flatten took 0.0706955
+group-by took 0.284716
+degree took 0.00713561
+prefix sum took 0.00766436
+push back took 0.00655646
+copy over took 0.0464087
+################################################################################
+#                _  __       __  __  _         ____                            #
+#               | |/ / __ _ |  \/  |(_) _ __  |  _ \  __ _  _ __               #
+#               | ' / / _` || |\/| || || '_ \ | |_) |/ _` || '__|              #
+#               | . \| (_| || |  | || || | | ||  __/| (_| || |                 #
+#               |_|\_\\__,_||_|  |_||_||_| |_||_|    \__,_||_|                 #
+#                                                                              #
+################################################################################
+Current commit hash:          a9e4b1f6d92b4110d4d4a31ee2e7dee5a0761b05
+Assertion level:              always+light
+Statistics:                   enabled
+Built on:                     vipul-batann
+Data type sizes:
+  Nodes IDs: 4 bytes | Node weights: 8 bytes
+  Edges IDs: 8 bytes | Edge weights: 8 bytes
+############################################################## Input Summary ###
+Execution mode:               48
+Seed:                         0
+Graph:                         [ordering: deg-buckets]
+  Number of nodes:             10000000 (unweighted)
+  Number of edges:            200000000 (unweighted)
+Number of blocks:             4
+Maximum block weight:         2525000 (2500000 + 1%)
+-------------------------------------------------------- Partitioning Scheme ---
+Partitioning mode:            deep
+  Deep initial part. mode:    async-parallel
+  Deep initial part. load:    1
+----------------------------------------------------------------- Coarsening ---
+Contraction limit:            2000
+Cluster weight limit:         epsilon-block-weight x 1
+Clustering algorithm:         lp
+  Number of iterations:       5
+  High degree threshold:      1000000
+  Max degree:                 200000
+  2-hop clustering:           match-threadwise, if |Vcoarse| > 0.500000 * |V|
+  Isolated nodes:             match-during-two-hop
+------------------------------------------------------- Initial Partitioning ---
+Adaptive algorithm selection: yes
+----------------------------------------------------------------- Refinement ---
+Refinement algorithms:        [greedy-balancer -> lp]
+Label propagation:
+  Number of iterations:       5
+############################################################### Partitioning ###
+Coarsening -> Level 1
+  Number of nodes: 765081 | Number of edges: 68023760
+  Maximum node weight: 2380 <= 25000
+
+Coarsening -> Level 2
+  Number of nodes: 6772 | Number of edges: 1908888
+  Maximum node weight: 25000 <= 33333
+
+==> Coarsening terminated with less than 96000 nodes.
+
+Initial partitioning:
+  Number of blocks: 4
+  Cut:              12144743
+  Imbalance:        0.0198944
+  Feasible:         no
+
+Uncoarsening -> Level 2
+  Running refinement on 4 blocks
+    Cut:       10616585
+    Imbalance: 0.0099992
+    Feasible:  1
+
+Uncoarsening -> Level 1
+  Running refinement on 4 blocks
+    Cut:       8312214
+    Imbalance: 0.0099996
+    Feasible:  1
+############################################################# Result Summary ###
+Global Timers: disabled
+
+Partition summary:
+  Number of blocks: 4
+  Edge cut:         8312214
+  Imbalance:        0.0099996
+  Feasible:         yes
+Partitioning with KaMinPar took 5.538528 seconds
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_ids_uint32.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_ids_uint32.bin does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_ids_uint32.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_ids_uint32.bin does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_ids_uint32.bin
+[utils.h:382:INFO] bin: #pts = 2425004, #dims = 1, size = 9700024B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_ids_uint32.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_ids_uint32.bin does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_ids_uint32.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_ids_uint32.bin does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_ids_uint32.bin
+[utils.h:382:INFO] bin: #pts = 2524999, #dims = 1, size = 10100004B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_ids_uint32.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_ids_uint32.bin does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_ids_uint32.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_ids_uint32.bin does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_ids_uint32.bin
+[utils.h:382:INFO] bin: #pts = 2524999, #dims = 1, size = 10100004B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_ids_uint32.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_ids_uint32.bin does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_ids_uint32.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_ids_uint32.bin does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_ids_uint32.bin
+[utils.h:382:INFO] bin: #pts = 2524998, #dims = 1, size = 10100000B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_ids_uint32.bin) returned: 0
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_ids_uint32.bin) returned: 0
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_ids_uint32.bin) returned: 0
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_ids_uint32.bin) returned: 0
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition_assignment.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition_assignment.bin does not exist
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 2425004, #dims = 1...
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 2524999, #dims = 1...
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 2524999, #dims = 1...
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 2524998, #dims = 1...
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition_assignment.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition_assignment.bin does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition_assignment.bin
+[utils.h:382:INFO] bin: #pts = 10000000, #dims = 1, size = 10000008B
+[utils.h:386:INFO] Finished writing bin.
+== 2. Global Vamana graph (ParlayANN) + per-partition graph files
+Processing partition: (number: 0)
+Dataset size is 10M
+Creating the global graph file here: /home/cc/data/bigann/10M/vamana_64_128_1.2
+Data: detected 10000000 points with dimension 128
+Building graph...
+number of passes = 1
+Pass 10% complete
+Pass 20% complete
+Pass 30% complete
+Pass 40% complete
+Pass 50% complete
+Pass 60% complete
+Pass 70% complete
+Pass 80% complete
+Pass 90% complete
+Pass 100% complete
+beam search time: total: 189.1027
+bidirect time: total: 3.4530
+prune time: total: 165.8641
+start index = 0
+Average visited: 174, Tail visited: 214
+Vamana graph built with 10000000 points and parameters R = 64, L = 128
+Graph has average degree 56 and maximum degree 64
+Graph built in 363.9 seconds
+Parlay time: 364.0084
+Writing graph with 10000000 points and max degree 64 to /home/cc/data/bigann/10M/vamana_64_128_1.2
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 2425004, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts2425004
+Graph: detected 10000000 points with max degree 64
+Total edges read from file: 560044047
+Done with creating graph files for statesend
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 2425004, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/data/bigann/10M/base.10M.u8bin. #points: 10000000. #dim: 128.
+Data: detected 2425004 points with dimension 128
+Building graph...
+number of passes = 1
+Pass 10% complete
+Pass 20% complete
+Pass 30% complete
+Pass 40% complete
+Pass 50% complete
+Pass 60% complete
+Pass 70% complete
+Pass 80% complete
+Pass 90% complete
+Pass 100% complete
+beam search time: total: 35.9734
+bidirect time: total: 1.0350
+prune time: total: 23.8270
+start index = 0
+Average visited: 169, Tail visited: 203
+Vamana graph built with 2425004 points and parameters R = 64, L = 128
+Graph has average degree 51.45 and maximum degree 64
+Graph built in 62.12 seconds
+Parlay time: 62.1371
+Writing graph with 2425004 points and max degree 64 to /home/cc/data/bigann/10M/graph_files//clusters_4/pipeann_10M_partition0_graph_parlayann
+[convert_parlayann_graph_file.cpp:25:INFO] num pts2425004
+Graph: detected 2425004 points with max degree 64
+Total edges read from file: 124770172
+Done with creating graph files for scatter gather
+Processing partition: (number: 1)
+Dataset size is 10M
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 2524999, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts2524999
+Graph: detected 10000000 points with max degree 64
+Total edges read from file: 560044047
+Done with creating graph files for statesend
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 2524999, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/data/bigann/10M/base.10M.u8bin. #points: 10000000. #dim: 128.
+Data: detected 2524999 points with dimension 128
+Building graph...
+number of passes = 1
+Pass 10% complete
+Pass 20% complete
+Pass 30% complete
+Pass 40% complete
+Pass 50% complete
+Pass 60% complete
+Pass 70% complete
+Pass 80% complete
+Pass 90% complete
+Pass 100% complete
+beam search time: total: 44.9573
+bidirect time: total: 1.2483
+prune time: total: 43.0379
+start index = 0
+Average visited: 173, Tail visited: 211
+Vamana graph built with 2524999 points and parameters R = 64, L = 128
+Graph has average degree 56.6 and maximum degree 64
+Graph built in 90.82 seconds
+Parlay time: 90.8435
+Writing graph with 2524999 points and max degree 64 to /home/cc/data/bigann/10M/graph_files//clusters_4/pipeann_10M_partition1_graph_parlayann
+[convert_parlayann_graph_file.cpp:25:INFO] num pts2524999
+Graph: detected 2524999 points with max degree 64
+Total edges read from file: 142915702
+Done with creating graph files for scatter gather
+Processing partition: (number: 2)
+Dataset size is 10M
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 2524999, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts2524999
+Graph: detected 10000000 points with max degree 64
+Total edges read from file: 560044047
+Done with creating graph files for statesend
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 2524999, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/data/bigann/10M/base.10M.u8bin. #points: 10000000. #dim: 128.
+Data: detected 2524999 points with dimension 128
+Building graph...
+number of passes = 1
+Pass 10% complete
+Pass 20% complete
+Pass 30% complete
+Pass 40% complete
+Pass 50% complete
+Pass 60% complete
+Pass 70% complete
+Pass 80% complete
+Pass 90% complete
+Pass 100% complete
+beam search time: total: 40.1947
+bidirect time: total: 1.0869
+prune time: total: 30.3112
+start index = 0
+Average visited: 170, Tail visited: 205
+Vamana graph built with 2524999 points and parameters R = 64, L = 128
+Graph has average degree 53.53 and maximum degree 64
+Graph built in 72.96 seconds
+Parlay time: 72.9813
+Writing graph with 2524999 points and max degree 64 to /home/cc/data/bigann/10M/graph_files//clusters_4/pipeann_10M_partition2_graph_parlayann
+[convert_parlayann_graph_file.cpp:25:INFO] num pts2524999
+Graph: detected 2524999 points with max degree 64
+Total edges read from file: 135170093
+Done with creating graph files for scatter gather
+Processing partition: (number: 3)
+Dataset size is 10M
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 2524998, #dims = 1...
+[create_partition_graph_file.cpp:32:INFO] num pts2524998
+Graph: detected 10000000 points with max degree 64
+Total edges read from file: 560044047
+Done with creating graph files for statesend
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 2524998, #dims = 1...
+[disk_utils.cpp:85:INFO] Loading base /home/cc/data/bigann/10M/base.10M.u8bin. #points: 10000000. #dim: 128.
+Data: detected 2524998 points with dimension 128
+Building graph...
+number of passes = 1
+Pass 10% complete
+Pass 20% complete
+Pass 30% complete
+Pass 40% complete
+Pass 50% complete
+Pass 60% complete
+Pass 70% complete
+Pass 80% complete
+Pass 90% complete
+Pass 100% complete
+beam search time: total: 45.7527
+bidirect time: total: 1.2349
+prune time: total: 47.9133
+start index = 0
+Average visited: 172, Tail visited: 211
+Vamana graph built with 2524998 points and parameters R = 64, L = 128
+Graph has average degree 57.72 and maximum degree 64
+Graph built in 96.26 seconds
+Parlay time: 96.2811
+Writing graph with 2524998 points and max degree 64 to /home/cc/data/bigann/10M/graph_files//clusters_4/pipeann_10M_partition3_graph_parlayann
+[convert_parlayann_graph_file.cpp:25:INFO] num pts2524998
+Graph: detected 2524998 points with max degree 64
+Total edges read from file: 145755155
+Done with creating graph files for scatter gather
+== 3. Disk indices + global PQ + head (mem) index
+Partition base file path is /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition0.bin
+Begin creating scatter gather index...
+[disk_utils.cpp:760:INFO] (Normalized, if required) file : /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition0.bin has: 2425004 points. Changing training set size to 242500 points
+[disk_utils.cpp:780:INFO] Generating PQ pivots with training data of size: 255951 num PQ chunks: 32
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin does not exist
+[partition_and_pq.cpp:324:INFO] Kmeans time: 177.513 Lloyds time: 177.422 Copy time: 0.29663
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 256, #dims = 128, size = 131080B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 128, #dims = 1, size = 520B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 33, #dims = 1, size = 140B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 4, #dims = 1, size = 40B
+[utils.h:386:INFO] Finished writing bin.
+[partition_and_pq.cpp:340:INFO] Saved pq pivot data to /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin of size 135836B.
+[cached_io.h:37:INFO] Opened: /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition0.bin, size: 310400520, cache_size: 67108864
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin) returned: 0
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 4, #dims = 1...
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 256, #dims = 128...
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 128, #dims = 1...
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 33, #dims = 1...
+[partition_and_pq.cpp:413:INFO] Loaded PQ pivot information
+[cached_io.h:37:INFO] Opened: /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition0.bin, size: 310400520, cache_size: 67108864
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 242501
+[aux_utils.cpp:578:INFO] Sector #0written
+[aux_utils.cpp:578:INFO] Sector #100000written
+[aux_utils.cpp:578:INFO] Sector #200000written
+[cached_io.h:141:INFO] Finished writing 993288192B
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 993288192B
+SCATTER_GATHER_SLICE_DATA is /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_SAMPLE_RATE_0.01_data.bin
+[partition_and_pq.cpp:59:INFO] Loading base /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition0.bin. #points: 2425004. #dim: 128.
+[partition_and_pq.cpp:93:INFO] Wrote 24224 points to sample file: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_SAMPLE_RATE_0.01_data.bin
+Building in-memory index with parameters: data_file: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_SAMPLE_RATE_0.01_data.bintags file: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_SAMPLE_RATE_0.01_ids.bin R: 32 L: 64 alpha: 1.2 index_path: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index #threads: 56, using distance metric: l2 [index.cpp:38:INFO] Getting distance function for metric: l2
+Opening bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_SAMPLE_RATE_0.01_ids.bin... 
+First tag is 218
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_SAMPLE_RATE_0.01_data.bin) returned: 0
+[index.cpp:627:INFO] Building index with normalize_cosine: 1
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_SAMPLE_RATE_0.01_data.bin ...
+[utils.h:231:INFO] Metadata: #pts = 24224, #dims = 128...
+[index.cpp:655:INFO] Loading only first 24224 from file.. 
+[utils.h:606:INFO] IndexBuildParameters with L: 64 R: 32 C: 750 alpha: 1.2 num_threads: 56 beam_width: 4 saturate_graph: 0
+0% of index build completed.[index.cpp:589:INFO] Starting final cleanup..
+[index.cpp:615:INFO] done. Link time: 0.985882s
+[index.cpp:681:INFO] Index built with degree: max:32 avg:26.1351 min:1 count(deg<2):1
+Indexing time: 1.02063
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index.data) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index.data does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index.data) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index.data does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index.data
+[utils.h:382:INFO] bin: #pts = 24224, #dims = 128, size = 3100680B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index.tags) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index.tags does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index.tags) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index.tags does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index.tags
+[utils.h:382:INFO] bin: #pts = 24224, #dims = 1, size = 96904B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index.del) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster0_mem.index.del does not exist
+[index.cpp:137:INFO] Time taken for save: 0.00772842s.
+Scatter-gather index creation complete!
+Mem index at /home/cc/data/bigann/10M/pipeann_10M_mem.index doesn't exist.
+Creating global memory index...
+[partition_and_pq.cpp:59:INFO] Loading base /home/cc/data/bigann/10M/base.10M.u8bin. #points: 10000000. #dim: 128.
+[partition_and_pq.cpp:93:INFO] Wrote 99726 points to sample file: /home/cc/data/bigann/10M/pipeann_10M_SAMPLE_RATE_0.01_data.bin
+Building in-memory index with parameters: data_file: /home/cc/data/bigann/10M/pipeann_10M_SAMPLE_RATE_0.01_data.bintags file: /home/cc/data/bigann/10M/pipeann_10M_SAMPLE_RATE_0.01_ids.bin R: 32 L: 64 alpha: 1.2 index_path: /home/cc/data/bigann/10M/pipeann_10M_mem.index #threads: 56, using distance metric: l2 [index.cpp:38:INFO] Getting distance function for metric: l2
+Opening bin file /home/cc/data/bigann/10M/pipeann_10M_SAMPLE_RATE_0.01_ids.bin... 
+First tag is 65
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_SAMPLE_RATE_0.01_data.bin) returned: 0
+[index.cpp:627:INFO] Building index with normalize_cosine: 1
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/pipeann_10M_SAMPLE_RATE_0.01_data.bin ...
+[utils.h:231:INFO] Metadata: #pts = 99726, #dims = 128...
+[index.cpp:655:INFO] Loading only first 99726 from file.. 
+[utils.h:606:INFO] IndexBuildParameters with L: 64 R: 32 C: 750 alpha: 1.2 num_threads: 56 beam_width: 4 saturate_graph: 0
+0% of index build completed.[index.cpp:589:INFO] Starting final cleanup..
+[index.cpp:615:INFO] done. Link time: 4.89141s
+[index.cpp:681:INFO] Index built with degree: max:32 avg:28.7778 min:2 count(deg<2):0
+Indexing time: 4.95934
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_mem.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/pipeann_10M_mem.index does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_mem.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/pipeann_10M_mem.index does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_mem.index.data) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/pipeann_10M_mem.index.data does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_mem.index.data) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/pipeann_10M_mem.index.data does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/pipeann_10M_mem.index.data
+[utils.h:382:INFO] bin: #pts = 99726, #dims = 128, size = 12764936B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_mem.index.tags) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/pipeann_10M_mem.index.tags does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_mem.index.tags) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/pipeann_10M_mem.index.tags does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/pipeann_10M_mem.index.tags
+[utils.h:382:INFO] bin: #pts = 99726, #dims = 1, size = 398912B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_mem.index.del) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/pipeann_10M_mem.index.del does not exist
+[index.cpp:137:INFO] Time taken for save: 0.0538459s.
+Creating global PQ data...
+[disk_utils.cpp:760:INFO] (Normalized, if required) file : /home/cc/data/bigann/10M/base.10M.u8bin has: 10000000 points. Changing training set size to 256000 points
+[disk_utils.cpp:780:INFO] Generating PQ pivots with training data of size: 256006 num PQ chunks: 32
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin does not exist
+[partition_and_pq.cpp:324:INFO] Kmeans time: 176.16 Lloyds time: 175.711 Copy time: 0.220899
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 256, #dims = 128, size = 131080B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 128, #dims = 1, size = 520B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 33, #dims = 1, size = 140B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 4, #dims = 1, size = 40B
+[utils.h:386:INFO] Finished writing bin.
+[partition_and_pq.cpp:340:INFO] Saved pq pivot data to /home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin of size 135836B.
+[cached_io.h:37:INFO] Opened: /home/cc/data/bigann/10M/base.10M.u8bin, size: 1280000008, cache_size: 67108864
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin) returned: 0
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 4, #dims = 1...
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 256, #dims = 128...
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 128, #dims = 1...
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 33, #dims = 1...
+[partition_and_pq.cpp:413:INFO] Loaded PQ pivot information
+Begin creating state send index...
+[cached_io.h:37:INFO] Opened: /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition0.bin, size: 310400520, cache_size: 67108864
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 242501
+[aux_utils.cpp:578:INFO] Sector #0written
+[aux_utils.cpp:578:INFO] Sector #100000written
+[aux_utils.cpp:578:INFO] Sector #200000written
+[cached_io.h:141:INFO] Finished writing 993288192B
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 993288192B
+Symlinked existing memory index
+Symlinked existing PQ files
+State send index complete
+Partition base file path is /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition1.bin
+Begin creating scatter gather index...
+[disk_utils.cpp:760:INFO] (Normalized, if required) file : /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition1.bin has: 2524999 points. Changing training set size to 252500 points
+[disk_utils.cpp:780:INFO] Generating PQ pivots with training data of size: 255714 num PQ chunks: 32
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin does not exist
+[partition_and_pq.cpp:324:INFO] Kmeans time: 180.234 Lloyds time: 179.82 Copy time: 0.468494
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 256, #dims = 128, size = 131080B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 128, #dims = 1, size = 520B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 33, #dims = 1, size = 140B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 4, #dims = 1, size = 40B
+[utils.h:386:INFO] Finished writing bin.
+[partition_and_pq.cpp:340:INFO] Saved pq pivot data to /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin of size 135836B.
+[cached_io.h:37:INFO] Opened: /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition1.bin, size: 323199880, cache_size: 67108864
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin) returned: 0
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 4, #dims = 1...
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 256, #dims = 128...
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 128, #dims = 1...
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 33, #dims = 1...
+[partition_and_pq.cpp:413:INFO] Loaded PQ pivot information
+[cached_io.h:37:INFO] Opened: /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition1.bin, size: 323199880, cache_size: 67108864
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 252500
+[aux_utils.cpp:578:INFO] Sector #0written
+[aux_utils.cpp:578:INFO] Sector #100000written
+[aux_utils.cpp:578:INFO] Sector #200000written
+[cached_io.h:141:INFO] Finished writing 1034244096B
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 1034244096B
+SCATTER_GATHER_SLICE_DATA is /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_SAMPLE_RATE_0.01_data.bin
+[partition_and_pq.cpp:59:INFO] Loading base /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition1.bin. #points: 2524999. #dim: 128.
+[partition_and_pq.cpp:93:INFO] Wrote 25270 points to sample file: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_SAMPLE_RATE_0.01_data.bin
+Building in-memory index with parameters: data_file: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_SAMPLE_RATE_0.01_data.bintags file: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_SAMPLE_RATE_0.01_ids.bin R: 32 L: 64 alpha: 1.2 index_path: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index #threads: 56, using distance metric: l2 [index.cpp:38:INFO] Getting distance function for metric: l2
+Opening bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_SAMPLE_RATE_0.01_ids.bin... 
+First tag is 140
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_SAMPLE_RATE_0.01_data.bin) returned: 0
+[index.cpp:627:INFO] Building index with normalize_cosine: 1
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_SAMPLE_RATE_0.01_data.bin ...
+[utils.h:231:INFO] Metadata: #pts = 25270, #dims = 128...
+[index.cpp:655:INFO] Loading only first 25270 from file.. 
+[utils.h:606:INFO] IndexBuildParameters with L: 64 R: 32 C: 750 alpha: 1.2 num_threads: 56 beam_width: 4 saturate_graph: 0
+0% of index build completed.[index.cpp:589:INFO] Starting final cleanup..
+[index.cpp:615:INFO] done. Link time: 1.474s
+[index.cpp:681:INFO] Index built with degree: max:32 avg:28.8033 min:2 count(deg<2):0
+Indexing time: 1.49453
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index.data) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index.data does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index.data) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index.data does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index.data
+[utils.h:382:INFO] bin: #pts = 25270, #dims = 128, size = 3234568B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index.tags) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index.tags does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index.tags) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index.tags does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index.tags
+[utils.h:382:INFO] bin: #pts = 25270, #dims = 1, size = 101088B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index.del) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster1_mem.index.del does not exist
+[index.cpp:137:INFO] Time taken for save: 0.0114013s.
+Scatter-gather index creation complete!
+Begin creating state send index...
+[cached_io.h:37:INFO] Opened: /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition1.bin, size: 323199880, cache_size: 67108864
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 252500
+[aux_utils.cpp:578:INFO] Sector #0written
+[aux_utils.cpp:578:INFO] Sector #100000written
+[aux_utils.cpp:578:INFO] Sector #200000written
+[cached_io.h:141:INFO] Finished writing 1034244096B
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 1034244096B
+Symlinked existing memory index
+Symlinked existing PQ files
+State send index complete
+Partition base file path is /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition2.bin
+Begin creating scatter gather index...
+[disk_utils.cpp:760:INFO] (Normalized, if required) file : /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition2.bin has: 2524999 points. Changing training set size to 252500 points
+[disk_utils.cpp:780:INFO] Generating PQ pivots with training data of size: 255714 num PQ chunks: 32
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin does not exist
+[partition_and_pq.cpp:324:INFO] Kmeans time: 177.856 Lloyds time: 177.047 Copy time: 0.438648
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 256, #dims = 128, size = 131080B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 128, #dims = 1, size = 520B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 33, #dims = 1, size = 140B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 4, #dims = 1, size = 40B
+[utils.h:386:INFO] Finished writing bin.
+[partition_and_pq.cpp:340:INFO] Saved pq pivot data to /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin of size 135836B.
+[cached_io.h:37:INFO] Opened: /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition2.bin, size: 323199880, cache_size: 67108864
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin) returned: 0
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 4, #dims = 1...
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 256, #dims = 128...
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 128, #dims = 1...
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 33, #dims = 1...
+[partition_and_pq.cpp:413:INFO] Loaded PQ pivot information
+[cached_io.h:37:INFO] Opened: /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition2.bin, size: 323199880, cache_size: 67108864
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 252500
+[aux_utils.cpp:578:INFO] Sector #0written
+[aux_utils.cpp:578:INFO] Sector #100000written
+[aux_utils.cpp:578:INFO] Sector #200000written
+[cached_io.h:141:INFO] Finished writing 1034244096B
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 1034244096B
+SCATTER_GATHER_SLICE_DATA is /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_SAMPLE_RATE_0.01_data.bin
+[partition_and_pq.cpp:59:INFO] Loading base /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition2.bin. #points: 2524999. #dim: 128.
+[partition_and_pq.cpp:93:INFO] Wrote 25278 points to sample file: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_SAMPLE_RATE_0.01_data.bin
+Building in-memory index with parameters: data_file: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_SAMPLE_RATE_0.01_data.bintags file: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_SAMPLE_RATE_0.01_ids.bin R: 32 L: 64 alpha: 1.2 index_path: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index #threads: 56, using distance metric: l2 [index.cpp:38:INFO] Getting distance function for metric: l2
+Opening bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_SAMPLE_RATE_0.01_ids.bin... 
+First tag is 1
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_SAMPLE_RATE_0.01_data.bin) returned: 0
+[index.cpp:627:INFO] Building index with normalize_cosine: 1
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_SAMPLE_RATE_0.01_data.bin ...
+[utils.h:231:INFO] Metadata: #pts = 25278, #dims = 128...
+[index.cpp:655:INFO] Loading only first 25278 from file.. 
+[utils.h:606:INFO] IndexBuildParameters with L: 64 R: 32 C: 750 alpha: 1.2 num_threads: 56 beam_width: 4 saturate_graph: 0
+0% of index build completed.[index.cpp:589:INFO] Starting final cleanup..
+[index.cpp:615:INFO] done. Link time: 1.21739s
+[index.cpp:681:INFO] Index built with degree: max:32 avg:27.2571 min:1 count(deg<2):2
+Indexing time: 1.23844
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index.data) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index.data does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index.data) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index.data does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index.data
+[utils.h:382:INFO] bin: #pts = 25278, #dims = 128, size = 3235592B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index.tags) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index.tags does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index.tags) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index.tags does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index.tags
+[utils.h:382:INFO] bin: #pts = 25278, #dims = 1, size = 101120B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index.del) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster2_mem.index.del does not exist
+[index.cpp:137:INFO] Time taken for save: 0.0147295s.
+Scatter-gather index creation complete!
+Begin creating state send index...
+[cached_io.h:37:INFO] Opened: /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition2.bin, size: 323199880, cache_size: 67108864
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 252500
+[aux_utils.cpp:578:INFO] Sector #0written
+[aux_utils.cpp:578:INFO] Sector #100000written
+[aux_utils.cpp:578:INFO] Sector #200000written
+[cached_io.h:141:INFO] Finished writing 1034244096B
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 1034244096B
+Symlinked existing memory index
+Symlinked existing PQ files
+State send index complete
+Partition base file path is /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition3.bin
+Begin creating scatter gather index...
+[disk_utils.cpp:760:INFO] (Normalized, if required) file : /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition3.bin has: 2524998 points. Changing training set size to 252500 points
+[disk_utils.cpp:780:INFO] Generating PQ pivots with training data of size: 255714 num PQ chunks: 32
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin does not exist
+[partition_and_pq.cpp:324:INFO] Kmeans time: 178.096 Lloyds time: 177.971 Copy time: 0.2919
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 256, #dims = 128, size = 131080B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 128, #dims = 1, size = 520B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 33, #dims = 1, size = 140B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin
+[utils.h:382:INFO] bin: #pts = 4, #dims = 1, size = 40B
+[utils.h:386:INFO] Finished writing bin.
+[partition_and_pq.cpp:340:INFO] Saved pq pivot data to /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin of size 135836B.
+[cached_io.h:37:INFO] Opened: /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition3.bin, size: 323199752, cache_size: 67108864
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin) returned: 0
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 4, #dims = 1...
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 256, #dims = 128...
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 128, #dims = 1...
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_pq_pivots.bin ...
+[utils.h:214:INFO] Metadata: #pts = 33, #dims = 1...
+[partition_and_pq.cpp:413:INFO] Loaded PQ pivot information
+[cached_io.h:37:INFO] Opened: /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition3.bin, size: 323199752, cache_size: 67108864
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 252500
+[aux_utils.cpp:578:INFO] Sector #0written
+[aux_utils.cpp:578:INFO] Sector #100000written
+[aux_utils.cpp:578:INFO] Sector #200000written
+[cached_io.h:141:INFO] Finished writing 1034244096B
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 1034244096B
+SCATTER_GATHER_SLICE_DATA is /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_SAMPLE_RATE_0.01_data.bin
+[partition_and_pq.cpp:59:INFO] Loading base /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition3.bin. #points: 2524998. #dim: 128.
+[partition_and_pq.cpp:93:INFO] Wrote 25176 points to sample file: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_SAMPLE_RATE_0.01_data.bin
+Building in-memory index with parameters: data_file: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_SAMPLE_RATE_0.01_data.bintags file: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_SAMPLE_RATE_0.01_ids.bin R: 32 L: 64 alpha: 1.2 index_path: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index #threads: 56, using distance metric: l2 [index.cpp:38:INFO] Getting distance function for metric: l2
+Opening bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_SAMPLE_RATE_0.01_ids.bin... 
+First tag is 20
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_SAMPLE_RATE_0.01_data.bin) returned: 0
+[index.cpp:627:INFO] Building index with normalize_cosine: 1
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_SAMPLE_RATE_0.01_data.bin ...
+[utils.h:231:INFO] Metadata: #pts = 25176, #dims = 128...
+[index.cpp:655:INFO] Loading only first 25176 from file.. 
+[utils.h:606:INFO] IndexBuildParameters with L: 64 R: 32 C: 750 alpha: 1.2 num_threads: 56 beam_width: 4 saturate_graph: 0
+0% of index build completed.[index.cpp:589:INFO] Starting final cleanup..
+[index.cpp:615:INFO] done. Link time: 1.56253s
+[index.cpp:681:INFO] Index built with degree: max:32 avg:29.4363 min:4 count(deg<2):0
+Indexing time: 1.58318
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index.data) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index.data does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index.data) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index.data does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index.data
+[utils.h:382:INFO] bin: #pts = 25176, #dims = 128, size = 3222536B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index.tags) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index.tags does not exist
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index.tags) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index.tags does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index.tags
+[utils.h:382:INFO] bin: #pts = 25176, #dims = 1, size = 100712B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index.del) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/clusters_4/pipeann_10M_cluster3_mem.index.del does not exist
+[index.cpp:137:INFO] Time taken for save: 0.0100721s.
+Scatter-gather index creation complete!
+Begin creating state send index...
+[cached_io.h:37:INFO] Opened: /home/cc/data/bigann/10M/base_files/global_partitions_4/pipeann_10M_partition3.bin, size: 323199752, cache_size: 67108864
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_disk.index) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_disk.index does not exist
+[cached_io.h:121:INFO] Opened: /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_disk.index, cache_size: 67108864
+[aux_utils.cpp:536:INFO] medoid: 0B
+[aux_utils.cpp:537:INFO] max_node_len: 388B
+[aux_utils.cpp:538:INFO] nnodes_per_sector: 10B
+[aux_utils.cpp:572:INFO] # sectors: 252500
+[aux_utils.cpp:578:INFO] Sector #0written
+[aux_utils.cpp:578:INFO] Sector #100000written
+[aux_utils.cpp:578:INFO] Sector #200000written
+[cached_io.h:141:INFO] Finished writing 1034244096B
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_disk.index) returned: 0
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_disk.index
+[utils.h:382:INFO] bin: #pts = 9, #dims = 1, size = 80B
+[utils.h:386:INFO] Finished writing bin.
+[aux_utils.cpp:715:INFO] Output file written.
+[cached_io.h:141:INFO] Finished writing 1034244096B
+Symlinked existing memory index
+Symlinked existing PQ files
+State send index complete
+== 4. Medoid file
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/base.10M.u8bin) returned: 0
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_ids_uint32.bin) returned: 0
+num_pts from /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_ids_uint32.bin 2425004
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_ids_uint32.bin) returned: 0
+num_pts from /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_ids_uint32.bin 2524999
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_ids_uint32.bin) returned: 0
+num_pts from /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_ids_uint32.bin 2524999
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_ids_uint32.bin) returned: 0
+num_pts from /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_ids_uint32.bin 2524998
+Memory mapping 1B point file: /home/cc/data/bigann/10M/base.10M.u8bin...
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_ids_uint32.bin ...
+[utils.h:214:INFO] Metadata: #pts = 2425004, #dims = 1...
+Partition 0 done. Medoid ID: 5805940
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_ids_uint32.bin ...
+[utils.h:214:INFO] Metadata: #pts = 2524999, #dims = 1...
+Partition 1 done. Medoid ID: 3714329
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_ids_uint32.bin ...
+[utils.h:214:INFO] Metadata: #pts = 2524999, #dims = 1...
+Partition 2 done. Medoid ID: 4174353
+[utils.h:244:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_ids_uint32.bin ...
+[utils.h:214:INFO] Metadata: #pts = 2524998, #dims = 1...
+Partition 3 done. Medoid ID: 5229685
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/medoids.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/medoids.bin does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/medoids.bin
+[utils.h:382:INFO] bin: #pts = 4, #dims = 128, size = 520B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition0_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 2425004, #dims = 1...
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition1_ids_uint32.bin ...
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition3_ids_uint32.bin ...
+[utils.h:259:INFO] Reading bin file /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition2_ids_uint32.bin ...
+[utils.h:231:INFO] Metadata: #pts = 2524999, #dims = 1...
+[utils.h:231:INFO] Metadata: #pts = 2524998, #dims = 1...
+[utils.h:231:INFO] Metadata: #pts = 2524999, #dims = 1...
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_cluster0_disk.index_medoids.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/pipeann_10M_cluster0_disk.index_medoids.bin does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/pipeann_10M_cluster0_disk.index_medoids.bin
+[utils.h:382:INFO] bin: #pts = 1, #dims = 1, size = 12B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_cluster1_disk.index_medoids.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/pipeann_10M_cluster1_disk.index_medoids.bin does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/pipeann_10M_cluster1_disk.index_medoids.bin
+[utils.h:382:INFO] bin: #pts = 1, #dims = 1, size = 12B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_cluster2_disk.index_medoids.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/pipeann_10M_cluster2_disk.index_medoids.bin does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/pipeann_10M_cluster2_disk.index_medoids.bin
+[utils.h:382:INFO] bin: #pts = 1, #dims = 1, size = 12B
+[utils.h:386:INFO] Finished writing bin.
+[utils.h:71:INFO]  Stat(/home/cc/data/bigann/10M/pipeann_10M_cluster3_disk.index_medoids.bin) returned: -1
+[utils.h:78:INFO] File /home/cc/data/bigann/10M/pipeann_10M_cluster3_disk.index_medoids.bin does not exist
+[utils.h:376:INFO] Writing bin: /home/cc/data/bigann/10M/pipeann_10M_cluster3_disk.index_medoids.bin
+[utils.h:382:INFO] bin: #pts = 1, #dims = 1, size = 12B
+[utils.h:386:INFO] Finished writing bin.
+== DONE. Index files:
+total 4048892
+drwxrwxr-x 2 cc cc       4096 Dec  2 03:16 .
+drwxrwxr-x 6 cc cc       4096 Dec  2 03:16 ..
+-rw-rw-r-- 1 cc cc  993288192 Dec  2 02:56 pipeann_10M_partition0_disk.index
+-rw-rw-r-- 1 cc cc    9700024 Dec  2 02:28 pipeann_10M_partition0_ids_uint32.bin
+lrwxrwxrwx 1 cc cc         46 Dec  2 02:56 pipeann_10M_partition0_mem.index -> /home/cc/data/bigann/10M/pipeann_10M_mem.index
+lrwxrwxrwx 1 cc cc         51 Dec  2 02:56 pipeann_10M_partition0_mem.index.data -> /home/cc/data/bigann/10M/pipeann_10M_mem.index.data
+lrwxrwxrwx 1 cc cc         51 Dec  2 02:56 pipeann_10M_partition0_mem.index.tags -> /home/cc/data/bigann/10M/pipeann_10M_mem.index.tags
+lrwxrwxrwx 1 cc cc         81 Dec  2 02:56 pipeann_10M_partition0_partition_assignment.bin -> /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition_assignment.bin
+lrwxrwxrwx 1 cc cc         54 Dec  2 02:56 pipeann_10M_partition0_pq_compressed.bin -> /home/cc/data/bigann/10M/pipeann_10M_pq_compressed.bin
+lrwxrwxrwx 1 cc cc         50 Dec  2 02:56 pipeann_10M_partition0_pq_pivots.bin -> /home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin
+-rw-rw-r-- 1 cc cc 1034244096 Dec  2 03:02 pipeann_10M_partition1_disk.index
+-rw-rw-r-- 1 cc cc   10100004 Dec  2 02:28 pipeann_10M_partition1_ids_uint32.bin
+lrwxrwxrwx 1 cc cc         46 Dec  2 03:02 pipeann_10M_partition1_mem.index -> /home/cc/data/bigann/10M/pipeann_10M_mem.index
+lrwxrwxrwx 1 cc cc         51 Dec  2 03:02 pipeann_10M_partition1_mem.index.data -> /home/cc/data/bigann/10M/pipeann_10M_mem.index.data
+lrwxrwxrwx 1 cc cc         51 Dec  2 03:02 pipeann_10M_partition1_mem.index.tags -> /home/cc/data/bigann/10M/pipeann_10M_mem.index.tags
+lrwxrwxrwx 1 cc cc         81 Dec  2 03:02 pipeann_10M_partition1_partition_assignment.bin -> /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition_assignment.bin
+lrwxrwxrwx 1 cc cc         54 Dec  2 03:02 pipeann_10M_partition1_pq_compressed.bin -> /home/cc/data/bigann/10M/pipeann_10M_pq_compressed.bin
+lrwxrwxrwx 1 cc cc         50 Dec  2 03:02 pipeann_10M_partition1_pq_pivots.bin -> /home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin
+-rw-rw-r-- 1 cc cc 1034244096 Dec  2 03:09 pipeann_10M_partition2_disk.index
+-rw-rw-r-- 1 cc cc   10100004 Dec  2 02:28 pipeann_10M_partition2_ids_uint32.bin
+lrwxrwxrwx 1 cc cc         46 Dec  2 03:09 pipeann_10M_partition2_mem.index -> /home/cc/data/bigann/10M/pipeann_10M_mem.index
+lrwxrwxrwx 1 cc cc         51 Dec  2 03:09 pipeann_10M_partition2_mem.index.data -> /home/cc/data/bigann/10M/pipeann_10M_mem.index.data
+lrwxrwxrwx 1 cc cc         51 Dec  2 03:09 pipeann_10M_partition2_mem.index.tags -> /home/cc/data/bigann/10M/pipeann_10M_mem.index.tags
+lrwxrwxrwx 1 cc cc         81 Dec  2 03:09 pipeann_10M_partition2_partition_assignment.bin -> /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition_assignment.bin
+lrwxrwxrwx 1 cc cc         54 Dec  2 03:09 pipeann_10M_partition2_pq_compressed.bin -> /home/cc/data/bigann/10M/pipeann_10M_pq_compressed.bin
+lrwxrwxrwx 1 cc cc         50 Dec  2 03:09 pipeann_10M_partition2_pq_pivots.bin -> /home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin
+-rw-rw-r-- 1 cc cc 1034244096 Dec  2 03:16 pipeann_10M_partition3_disk.index
+-rw-rw-r-- 1 cc cc   10100000 Dec  2 02:28 pipeann_10M_partition3_ids_uint32.bin
+lrwxrwxrwx 1 cc cc         46 Dec  2 03:16 pipeann_10M_partition3_mem.index -> /home/cc/data/bigann/10M/pipeann_10M_mem.index
+lrwxrwxrwx 1 cc cc         51 Dec  2 03:16 pipeann_10M_partition3_mem.index.data -> /home/cc/data/bigann/10M/pipeann_10M_mem.index.data
+lrwxrwxrwx 1 cc cc         51 Dec  2 03:16 pipeann_10M_partition3_mem.index.tags -> /home/cc/data/bigann/10M/pipeann_10M_mem.index.tags
+lrwxrwxrwx 1 cc cc         81 Dec  2 03:16 pipeann_10M_partition3_partition_assignment.bin -> /home/cc/data/bigann/10M/global_partitions_4/pipeann_10M_partition_assignment.bin
+lrwxrwxrwx 1 cc cc         54 Dec  2 03:16 pipeann_10M_partition3_pq_compressed.bin -> /home/cc/data/bigann/10M/pipeann_10M_pq_compressed.bin
+lrwxrwxrwx 1 cc cc         50 Dec  2 03:16 pipeann_10M_partition3_pq_pivots.bin -> /home/cc/data/bigann/10M/pipeann_10M_pq_pivots.bin
+-rw-rw-r-- 1 cc cc   10000008 Dec  2 02:28 pipeann_10M_partition_assignment.bin
+##### [4/4] experiments  Wed Dec  2 03:16:24 UTC 2026
+=== STATE_SEND (4 servers + 1 client) ===
+     L   I/O Width         QPS  AvgLat(us)     P99 Lat   Mean Hops  Mean inter    Mean IOs   Mean cmps   Recall@10
+    20           8    41887.83    95544.38   212036.00        6.78        1.47       33.39     1839.71       88.34
+    40           8    31509.66   152059.61   297983.00        9.84        1.80       50.28     2709.86       95.21
+    80           8    19603.84   276567.07   483142.00       17.76        2.57       87.80     4605.82       98.41
+   160           8    10325.63   611435.09   951939.00       36.27        4.38      166.15     8450.29       99.49
+   320           8     4767.40  1364189.27  2082515.00       76.80        8.40      324.51    15923.25       99.86
+=== SCATTER_GATHER (4 servers + 1 client) ===
+     L   I/O Width         QPS  AvgLat(us)     P99 Lat   Mean Hops  Mean inter    Mean IOs   Mean cmps   Recall@10
+    20           8    14735.75   304797.77   574080.00       22.99        0.00      143.55     7267.32       91.46
+    40           8    10740.68   422395.81   819615.00       30.95        0.00      212.11    10503.40       96.76
+    80           8     6746.35   695133.72  1360090.00       48.74        0.00      361.25    17469.86       98.92
+   160           8     3575.72  1379978.09  2683505.00       87.05        0.00      673.12    31709.16       99.68
+   320           8     1545.75  3215232.49  6359482.00      165.87        0.00     1305.22    59637.06       99.92
+##### DONE Wed Dec  2 03:18:26 UTC 2026. Results in /home/cc/batann-dynamic/results/bigann10M_repro
